@@ -1,0 +1,472 @@
+[
+  {
+    "id": "gt-1",
+    "variant": "general",
+    "title": "General Training Reading — Test 1",
+    "passages": [
+      {
+        "id": "s1",
+        "title": "Section 1 — Social survival",
+        "intro": "You should spend about 20 minutes on Questions 1–13.",
+        "paragraphs": [
+          "GREENFIELD COMMUNITY LIBRARY\nThe library is open from 9 a.m. to 6 p.m. Monday to Friday, and from 10 a.m. to 1 p.m. on Saturday. We are closed all day Sunday.\nMembership is free for anyone who lives, works or studies in the Greenfield area. To join, bring a document showing your current address, such as a recent utility bill. Children under 16 must be signed up by a parent or guardian.\nMembers may borrow up to twelve items at a time. Books may be kept for three weeks; DVDs and magazines must be returned within one week. Items can be renewed twice online, unless another member has reserved them.\nA fine of 20 pence per day is charged on late books. Please note that we no longer accept cash: fines may be paid by card at the desk or through the library website. The Children's Story Hour takes place every Thursday at 4 p.m. and is free to attend.",
+          "HOLIDAY COTTAGES TO LET\nA — Rose Cottage. A cosy cottage for two, just a five-minute walk from a sandy beach. Recently redecorated, with a modern kitchen and fast broadband included. Sorry, no pets. Non-smoking throughout.\nB — Hilltop Barn. A spacious converted barn sleeping up to eight, set in open countryside three miles from the nearest village. Two well-behaved dogs are welcome. Guests can relax in the outdoor hot tub after a day's walking. A car is essential.\nC — Mill House. A characterful stone house in the heart of a lively village, a short stroll from two shops and a traditional pub. Warm up beside the open fire on cooler evenings. Please note there is no internet access at the property.",
+          "RIVERSIDE LEISURE CENTRE — POOL INFORMATION\nThe main pool is open to the public from 6 a.m. to 9 p.m. on weekdays. At weekends it opens one hour later, at 7 a.m. The small teaching pool is reserved for lessons and parent-and-baby sessions and is not available for general swimming.\nChildren under the age of eight must be accompanied in the water by an adult at all times. Each adult may supervise a maximum of two young children.\nSwimming hats are not compulsory, but we ask that long hair be tied back. Outdoor shoes must be removed before entering the changing rooms. Lockers require a refundable £1 coin. Lost property is kept for one month only."
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "number": 1,
+            "type": "gap",
+            "prompt": "On Saturdays the library closes at ____.",
+            "answer": "1 p.m.",
+            "accept": ["1pm", "1 pm", "13:00", "1 o'clock", "1pm.", "1 p.m"],
+            "maxWords": 2,
+            "explanation": "The notice states the library opens 'from 10 a.m. to 1 p.m. on Saturday', so it closes at 1 p.m."
+          },
+          {
+            "id": "q2",
+            "number": 2,
+            "type": "gap",
+            "prompt": "To join, new members must bring a document showing their current ____.",
+            "answer": "address",
+            "accept": [],
+            "maxWords": 1,
+            "explanation": "The text says 'bring a document showing your current address, such as a recent utility bill'."
+          },
+          {
+            "id": "q3",
+            "number": 3,
+            "type": "gap",
+            "prompt": "Members can borrow a maximum of ____ items at a time.",
+            "answer": "twelve",
+            "accept": ["12"],
+            "maxWords": 1,
+            "explanation": "'Members may borrow up to twelve items at a time.'"
+          },
+          {
+            "id": "q4",
+            "number": 4,
+            "type": "gap",
+            "prompt": "DVDs and magazines must be returned within ____.",
+            "answer": "one week",
+            "accept": ["1 week", "a week", "one week."],
+            "maxWords": 2,
+            "explanation": "'DVDs and magazines must be returned within one week.'"
+          },
+          {
+            "id": "q5",
+            "number": 5,
+            "type": "gap",
+            "prompt": "Late books are charged a fine of ____ per day.",
+            "answer": "20 pence",
+            "accept": ["20p", "twenty pence", "20 p"],
+            "maxWords": 2,
+            "explanation": "'A fine of 20 pence per day is charged on late books.'"
+          },
+          {
+            "id": "q6",
+            "number": 6,
+            "type": "matching",
+            "prompt": "Which cottage welcomes guests who are bringing a dog?",
+            "options": ["A", "B", "C"],
+            "answer": "B",
+            "explanation": "Hilltop Barn (B) states 'Two well-behaved dogs are welcome.' Rose Cottage says 'no pets'."
+          },
+          {
+            "id": "q7",
+            "number": 7,
+            "type": "matching",
+            "prompt": "Which cottage is within walking distance of shops?",
+            "options": ["A", "B", "C"],
+            "answer": "C",
+            "explanation": "Mill House (C) is 'a short stroll from two shops and a traditional pub'."
+          },
+          {
+            "id": "q8",
+            "number": 8,
+            "type": "matching",
+            "prompt": "Which cottage has no internet connection?",
+            "options": ["A", "B", "C"],
+            "answer": "C",
+            "explanation": "Mill House (C) states 'there is no internet access at the property', whereas Rose Cottage includes 'fast broadband'."
+          },
+          {
+            "id": "q9",
+            "number": 9,
+            "type": "matching",
+            "prompt": "Which cottage is nearest to the sea?",
+            "options": ["A", "B", "C"],
+            "answer": "A",
+            "explanation": "Rose Cottage (A) is 'just a five-minute walk from a sandy beach'."
+          },
+          {
+            "id": "q10",
+            "number": 10,
+            "type": "tfng",
+            "prompt": "The main pool opens earlier on weekdays than at weekends.",
+            "answer": "TRUE",
+            "explanation": "On weekdays it opens at 6 a.m.; at weekends it opens one hour later, at 7 a.m."
+          },
+          {
+            "id": "q11",
+            "number": 11,
+            "type": "tfng",
+            "prompt": "The teaching pool may be used for general public swimming.",
+            "answer": "FALSE",
+            "explanation": "The teaching pool 'is reserved for lessons and parent-and-baby sessions and is not available for general swimming'."
+          },
+          {
+            "id": "q12",
+            "number": 12,
+            "type": "tfng",
+            "prompt": "Swimmers are required to wear a swimming hat.",
+            "answer": "FALSE",
+            "explanation": "'Swimming hats are not compulsory', though long hair must be tied back."
+          },
+          {
+            "id": "q13",
+            "number": 13,
+            "type": "tfng",
+            "prompt": "The centre offers swimming lessons for adults.",
+            "answer": "NOT GIVEN",
+            "explanation": "The notice mentions lessons and parent-and-baby sessions in the teaching pool, but says nothing about lessons for adults."
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "title": "Section 2 — Workplace survival",
+        "intro": "You should spend about 20 minutes on Questions 14–26.",
+        "paragraphs": [
+          "STAFF HANDBOOK: LEAVE AND WORKING HOURS (extract)\nAnnual leave\nFull-time employees are entitled to 25 days of paid holiday each year, in addition to public holidays. Part-time staff receive a proportion of this based on the hours they work. The leave year runs from 1 January to 31 December. Up to five unused days may be carried over into the following year, but these must be taken before 31 March or they will be lost.\nAll holiday requests must be submitted through the online system at least two weeks in advance and approved by your line manager. During the busy summer period (June to August), no more than two members of any team may be on leave at the same time.\nSickness\nIf you are unable to come to work because of illness, you must telephone your manager before 9.30 a.m. on the first day. For absences of more than seven calendar days, a medical certificate from a doctor is required. The company pays full salary for up to 20 days of certified sickness in any twelve-month period.\nBreaks\nEmployees working more than six hours a day are entitled to an unpaid break of 45 minutes.",
+          "NOTICE: FIRE SAFETY TRAINING\nAll employees are required to complete fire safety training once every two years. This year's sessions will be held in Meeting Room 3 on the following dates: Tuesday 14 April and Thursday 16 April, each starting at 2 p.m. and lasting approximately 90 minutes.\nPlease sign up for ONE session only by adding your name to the list on the noticeboard outside the staff kitchen. Places are limited to fifteen people per session and are allocated on a first-come, first-served basis.\nThe training will be led by an external instructor and covers the use of fire extinguishers, evacuation procedures and the role of fire wardens. There will be a short practical exercise outdoors, so please dress appropriately for the weather.\nEmployees who cannot attend either date must contact the Facilities team to arrange alternative training before the end of May. A certificate will be issued on completion and added to your personnel record."
+        ],
+        "questions": [
+          {
+            "id": "q14",
+            "number": 14,
+            "type": "gap",
+            "prompt": "Full-time staff are entitled to ____ days of paid holiday a year, on top of public holidays.",
+            "answer": "25",
+            "accept": ["twenty-five", "twenty five"],
+            "maxWords": 1,
+            "explanation": "'Full-time employees are entitled to 25 days of paid holiday each year, in addition to public holidays.'"
+          },
+          {
+            "id": "q15",
+            "number": 15,
+            "type": "gap",
+            "prompt": "A maximum of ____ unused leave days may be carried over into the next year.",
+            "answer": "five",
+            "accept": ["5"],
+            "maxWords": 1,
+            "explanation": "'Up to five unused days may be carried over into the following year.'"
+          },
+          {
+            "id": "q16",
+            "number": 16,
+            "type": "gap",
+            "prompt": "Any leave carried over must be taken before ____.",
+            "answer": "31 March",
+            "accept": ["31st March", "March 31", "31 march"],
+            "maxWords": 2,
+            "explanation": "Carried-over days 'must be taken before 31 March or they will be lost'."
+          },
+          {
+            "id": "q17",
+            "number": 17,
+            "type": "tfng",
+            "prompt": "Full-time and part-time employees receive the same number of annual leave days.",
+            "answer": "FALSE",
+            "explanation": "Part-time staff 'receive a proportion' of the full-time entitlement based on the hours they work, so they receive fewer days."
+          },
+          {
+            "id": "q18",
+            "number": 18,
+            "type": "tfng",
+            "prompt": "The company provides extra paid leave to employees who have young children.",
+            "answer": "NOT GIVEN",
+            "explanation": "The extract covers annual leave, sickness and breaks, but says nothing about additional leave for staff with children."
+          },
+          {
+            "id": "q19",
+            "number": 19,
+            "type": "tfng",
+            "prompt": "An employee who is ill must telephone their manager before 9.30 a.m. on the first day of absence.",
+            "answer": "TRUE",
+            "explanation": "'If you are unable to come to work because of illness, you must telephone your manager before 9.30 a.m. on the first day.'"
+          },
+          {
+            "id": "q20",
+            "number": 20,
+            "type": "tfng",
+            "prompt": "A medical certificate is needed only when a sickness absence lasts more than seven days.",
+            "answer": "TRUE",
+            "explanation": "'For absences of more than seven calendar days, a medical certificate from a doctor is required.'"
+          },
+          {
+            "id": "q21",
+            "number": 21,
+            "type": "mcq",
+            "prompt": "How often must employees complete fire safety training?",
+            "options": ["Every year", "Every two years", "Every six months", "Only once while employed"],
+            "answer": "Every two years",
+            "explanation": "'All employees are required to complete fire safety training once every two years.'"
+          },
+          {
+            "id": "q22",
+            "number": 22,
+            "type": "mcq",
+            "prompt": "How should employees reserve a place on a session?",
+            "options": ["By emailing the Facilities team", "By adding their name to a list on the noticeboard", "By registering on the company website", "By telephoning the instructor"],
+            "answer": "By adding their name to a list on the noticeboard",
+            "explanation": "'Please sign up for ONE session only by adding your name to the list on the noticeboard outside the staff kitchen.'"
+          },
+          {
+            "id": "q23",
+            "number": 23,
+            "type": "mcq",
+            "prompt": "What are participants advised to do to prepare?",
+            "options": ["Bring their own fire extinguisher", "Read a safety manual in advance", "Dress suitably for outdoor conditions", "Arrive one hour early"],
+            "answer": "Dress suitably for outdoor conditions",
+            "explanation": "'There will be a short practical exercise outdoors, so please dress appropriately for the weather.'"
+          },
+          {
+            "id": "q24",
+            "number": 24,
+            "type": "gap",
+            "prompt": "Each session is limited to ____ people.",
+            "answer": "fifteen",
+            "accept": ["15"],
+            "maxWords": 1,
+            "explanation": "'Places are limited to fifteen people per session.'"
+          },
+          {
+            "id": "q25",
+            "number": 25,
+            "type": "gap",
+            "prompt": "Each session lasts approximately ____ minutes.",
+            "answer": "90",
+            "accept": ["ninety"],
+            "maxWords": 1,
+            "explanation": "The sessions start at 2 p.m. 'and lasting approximately 90 minutes'."
+          },
+          {
+            "id": "q26",
+            "number": 26,
+            "type": "gap",
+            "prompt": "Staff who cannot attend either date must contact the ____ team to arrange alternative training.",
+            "answer": "Facilities",
+            "accept": ["facilities"],
+            "maxWords": 1,
+            "explanation": "'Employees who cannot attend either date must contact the Facilities team to arrange alternative training.'"
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "title": "Section 3 — General reading",
+        "intro": "You should spend about 20 minutes on Questions 27–40.",
+        "paragraphs": [
+          "THE RETURN OF THE ALLOTMENT",
+          "A  Across many towns and cities, a quiet patch of cultivated ground has become a surprisingly fashionable place to spend a weekend. The allotment — a small rented plot where ordinary people grow fruit, vegetables and flowers — has existed for well over a century, yet it is enjoying a level of popularity today that few would have predicted a generation ago. Once dismissed as a hobby for retired men, the allotment now attracts young families, students and office workers in roughly equal numbers.",
+          "B  The idea of setting aside land for poorer people to cultivate dates back to a period of great upheaval in the countryside. As common fields were fenced off and absorbed into large private estates during the eighteenth and nineteenth centuries, many rural labourers lost the small areas on which they had traditionally grown food. In response, charities and sympathetic landowners began to provide 'allotments' of land so that families could feed themselves. The practice was eventually recognised in law: an Act passed in 1908 obliged local councils to supply plots wherever there was demand, a duty that remains in force today.",
+          "C  The two world wars transformed the allotment from a charitable gesture into a national necessity. With imported food in short supply, the government urged citizens to turn every available scrap of land — parks, railway embankments, even the grounds of grand houses — over to vegetables. The famous 'Dig for Victory' campaign of the 1940s saw the number of plots rise to around 1.5 million. Growing one's own food was presented not as a pastime but as a patriotic duty, and posters reminded the public that every lettuce raised at home freed up a ship for the war effort.",
+          "D  Peace brought a long decline. As the economy recovered in the 1950s and 1960s, new housing estates spread over land that had once held plots. Refrigeration and the rise of the supermarket made a wide range of vegetables available all year round, and fewer households felt the need to grow their own. Councils, short of money and under pressure to build, sold off many allotment sites, and by the 1970s the number of plots had fallen to a small fraction of its wartime peak.",
+          "E  Modern enthusiasm owes much to a growing awareness of the links between gardening and health. Researchers have found that regular time spent digging, weeding and planting lowers blood pressure and reduces the symptoms of stress and mild depression. For older people in particular, the gentle but sustained physical activity of tending a plot can help maintain strength and balance. Some doctors now actively encourage patients to take up gardening as a way of improving both mood and fitness.",
+          "F  An allotment is also valuable for reasons that have nothing to do with the gardener. A patch of well-tended plots, with its mixture of flowers, vegetables, compost heaps and untidy corners, supports a remarkable variety of wildlife. Bees and other pollinating insects thrive there, as do hedgehogs, frogs and the song birds that struggle to survive in neat suburban gardens. In densely built-up areas, allotments act as green corridors, allowing creatures to move safely through the city from one open space to another.",
+          "G  Yet the future is far from secure. Demand now vastly exceeds supply: in some cities, a person who applies for a plot may wait ten years or more before one becomes available. Maintaining sites is expensive, and councils that are short of cash are sometimes tempted to sell valuable urban land to property developers. Campaigners argue that allotments should be protected by law as firmly as public parks are. Whether that protection is granted may well determine whether the current revival proves lasting or turns out to be merely a passing fashion."
+        ],
+        "questions": [
+          {
+            "id": "q27",
+            "number": 27,
+            "type": "heading",
+            "prompt": "Paragraph B",
+            "options": [
+              "i A legal right is established",
+              "ii Declining interest in a changing society",
+              "iii Good for both body and mind",
+              "iv The origins of a movement",
+              "v Feeding a nation in wartime",
+              "vi More than just a place to grow food",
+              "vii Long waits and an uncertain future",
+              "viii How to apply for a plot",
+              "ix The rising cost of fresh food"
+            ],
+            "answer": "iv The origins of a movement",
+            "explanation": "Paragraph B traces how allotments began, with labourers losing land during enclosure and charities providing plots in response — the origins of the practice."
+          },
+          {
+            "id": "q28",
+            "number": 28,
+            "type": "heading",
+            "prompt": "Paragraph C",
+            "options": [
+              "i A legal right is established",
+              "ii Declining interest in a changing society",
+              "iii Good for both body and mind",
+              "iv The origins of a movement",
+              "v Feeding a nation in wartime",
+              "vi More than just a place to grow food",
+              "vii Long waits and an uncertain future",
+              "viii How to apply for a plot",
+              "ix The rising cost of fresh food"
+            ],
+            "answer": "v Feeding a nation in wartime",
+            "explanation": "Paragraph C is about the role of allotments during the two world wars and the 'Dig for Victory' campaign, when home-grown food was a national necessity."
+          },
+          {
+            "id": "q29",
+            "number": 29,
+            "type": "heading",
+            "prompt": "Paragraph D",
+            "options": [
+              "i A legal right is established",
+              "ii Declining interest in a changing society",
+              "iii Good for both body and mind",
+              "iv The origins of a movement",
+              "v Feeding a nation in wartime",
+              "vi More than just a place to grow food",
+              "vii Long waits and an uncertain future",
+              "viii How to apply for a plot",
+              "ix The rising cost of fresh food"
+            ],
+            "answer": "ii Declining interest in a changing society",
+            "explanation": "Paragraph D describes the post-war fall in demand as housing, refrigeration and supermarkets changed how people obtained food."
+          },
+          {
+            "id": "q30",
+            "number": 30,
+            "type": "heading",
+            "prompt": "Paragraph E",
+            "options": [
+              "i A legal right is established",
+              "ii Declining interest in a changing society",
+              "iii Good for both body and mind",
+              "iv The origins of a movement",
+              "v Feeding a nation in wartime",
+              "vi More than just a place to grow food",
+              "vii Long waits and an uncertain future",
+              "viii How to apply for a plot",
+              "ix The rising cost of fresh food"
+            ],
+            "answer": "iii Good for both body and mind",
+            "explanation": "Paragraph E covers the physical and mental health benefits of gardening — lower blood pressure, less stress, and better fitness and mood."
+          },
+          {
+            "id": "q31",
+            "number": 31,
+            "type": "heading",
+            "prompt": "Paragraph F",
+            "options": [
+              "i A legal right is established",
+              "ii Declining interest in a changing society",
+              "iii Good for both body and mind",
+              "iv The origins of a movement",
+              "v Feeding a nation in wartime",
+              "vi More than just a place to grow food",
+              "vii Long waits and an uncertain future",
+              "viii How to apply for a plot",
+              "ix The rising cost of fresh food"
+            ],
+            "answer": "vi More than just a place to grow food",
+            "explanation": "Paragraph F explains the value of allotments for wildlife and as green corridors — benefits beyond growing food for the gardener."
+          },
+          {
+            "id": "q32",
+            "number": 32,
+            "type": "heading",
+            "prompt": "Paragraph G",
+            "options": [
+              "i A legal right is established",
+              "ii Declining interest in a changing society",
+              "iii Good for both body and mind",
+              "iv The origins of a movement",
+              "v Feeding a nation in wartime",
+              "vi More than just a place to grow food",
+              "vii Long waits and an uncertain future",
+              "viii How to apply for a plot",
+              "ix The rising cost of fresh food"
+            ],
+            "answer": "vii Long waits and an uncertain future",
+            "explanation": "Paragraph G describes long waiting lists and the threat that councils may sell off land, leaving the revival's future uncertain."
+          },
+          {
+            "id": "q33",
+            "number": 33,
+            "type": "tfng",
+            "prompt": "Allotments today are popular with people of a range of ages and backgrounds.",
+            "answer": "TRUE",
+            "explanation": "Paragraph A says the allotment 'now attracts young families, students and office workers in roughly equal numbers'."
+          },
+          {
+            "id": "q34",
+            "number": 34,
+            "type": "tfng",
+            "prompt": "Vegetables sold in supermarkets in the 1960s were of poorer quality than home-grown produce.",
+            "answer": "NOT GIVEN",
+            "explanation": "Paragraph D says supermarkets made vegetables available all year round, but makes no comparison of quality with home-grown produce."
+          },
+          {
+            "id": "q35",
+            "number": 35,
+            "type": "tfng",
+            "prompt": "The number of allotment plots during the Second World War was lower than it had been in the nineteenth century.",
+            "answer": "FALSE",
+            "explanation": "Paragraph C states the wartime 'Dig for Victory' campaign saw plots rise to around 1.5 million — a peak, not a low point."
+          },
+          {
+            "id": "q36",
+            "number": 36,
+            "type": "tfng",
+            "prompt": "Campaigners believe allotments should be given the same legal protection as public parks.",
+            "answer": "TRUE",
+            "explanation": "Paragraph G says campaigners argue that allotments 'should be protected by law as firmly as public parks are'."
+          },
+          {
+            "id": "q37",
+            "number": 37,
+            "type": "gap",
+            "prompt": "The 1908 Act required local councils to provide plots wherever there was ____.",
+            "answer": "demand",
+            "accept": [],
+            "maxWords": 1,
+            "explanation": "Paragraph B: the Act 'obliged local councils to supply plots wherever there was demand'."
+          },
+          {
+            "id": "q38",
+            "number": 38,
+            "type": "gap",
+            "prompt": "During the 1940s campaign, the number of plots rose to about ____.",
+            "answer": "1.5 million",
+            "accept": ["1,500,000", "one and a half million", "1.5m"],
+            "maxWords": 2,
+            "explanation": "Paragraph C: the campaign 'saw the number of plots rise to around 1.5 million'."
+          },
+          {
+            "id": "q39",
+            "number": 39,
+            "type": "gap",
+            "prompt": "Research shows that regular gardening lowers ____ and reduces stress.",
+            "answer": "blood pressure",
+            "accept": ["one's blood pressure"],
+            "maxWords": 2,
+            "explanation": "Paragraph E: gardening 'lowers blood pressure and reduces the symptoms of stress and mild depression'."
+          },
+          {
+            "id": "q40",
+            "number": 40,
+            "type": "gap",
+            "prompt": "In built-up areas, allotments act as green ____ that let wildlife move safely through the city.",
+            "answer": "corridors",
+            "accept": ["corridor"],
+            "maxWords": 1,
+            "explanation": "Paragraph F: allotments 'act as green corridors, allowing creatures to move safely through the city'."
+          }
+        ]
+      }
+    ]
+  }
+]

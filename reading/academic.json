@@ -1,0 +1,992 @@
+[
+  {
+    "id": "ac-1",
+    "variant": "academic",
+    "title": "Academic Reading — Test 1",
+    "passages": [
+      {
+        "id": "p1",
+        "title": "Measuring the Hours: The Rise of the Mechanical Clock",
+        "intro": "You should spend about 20 minutes on Questions 1–13.",
+        "paragraphs": [
+          "For most of human history, the passage of time was read from the natural world. The movement of the sun across the sky, the lengthening and shortening of shadows, and the gradual drip of water through a vessel all served as instruments of timekeeping. Such methods were adequate for societies whose rhythms followed daylight and the seasons, but they shared a fundamental weakness: they depended on conditions that could not be guaranteed. A sundial was useless beneath cloud or after dusk, and a water clock, or clepsydra, ran faster in warm weather than in cold. The search for a device that measured time by a steady, self-governing motion would occupy inventors for centuries.",
+          "The breakthrough came in medieval Europe with a mechanism known as the verge-and-foliot escapement. Rather than relying on a flowing substance, it used a falling weight whose descent was checked, moment by moment, by a toothed wheel that was alternately held and released. The regular interruption produced the familiar ticking of a clock and, crucially, divided time into equal, countable units. The identity of the inventor is unknown, and no single document records the moment of discovery; the device simply appears, already in use, in records from the late thirteenth century.",
+          "The earliest mechanical clocks were not built for ordinary citizens but for religious communities. Monastic life was governed by a strict timetable of prayer, and the duty of waking the community and summoning it to worship at fixed hours fell to a single monk, who was liable to oversleep. A machine that could sound an alarm at an appointed time removed this uncertainty. Indeed, the English word \"clock\" derives from a term meaning bell, a reminder that the first clocks were valued less for displaying the time on a dial than for ringing it aloud.",
+          "From the cloister the clock moved into the marketplace. During the fourteenth century, towns across Europe began to install large clocks in their public squares and church towers, often at considerable expense. These were objects of civic pride as much as instruments of utility; a town that could afford an elaborate clock, perhaps one that staged a mechanical procession of figures on the hour, advertised its wealth and sophistication to visitors and rivals alike. The accuracy of these early public clocks was poor by modern standards, frequently losing or gaining as much as a quarter of an hour each day, yet they reshaped urban life by giving a community a single, shared measure of time.",
+          "A dramatic improvement in precision arrived in 1656, when the Dutch scientist Christiaan Huygens applied the pendulum to clockwork. A pendulum of a given length swings with a remarkably constant period, and harnessing this property reduced a clock's daily error from minutes to a matter of seconds. For the first time it became worthwhile to add a minute hand, a refinement that earlier mechanisms could not have justified. The pendulum clock dominated precise timekeeping for nearly three hundred years.",
+          "One problem, however, resisted the pendulum: a swinging weight is disturbed by motion, and so a pendulum clock was useless aboard a rolling ship. This mattered enormously, because a reliable clock was the key to finding a vessel's position east or west — its longitude — at sea. The British government offered a substantial financial reward to anyone who could solve the problem. It was eventually claimed by John Harrison, a self-taught carpenter, who over several decades built a succession of spring-driven marine timekeepers that kept accurate time despite the ship's movement, transforming the safety of long-distance navigation.",
+          "The spread of accurate clocks carried consequences that reached far beyond navigation. As machines rather than the sun came to define the working day, labour was increasingly measured and paid by the hour, and punctuality became a social virtue. Factories, schools and railways all came to depend on the assumption that everyone was keeping the same time. In this sense the mechanical clock did not merely record the hours; it quietly imposed a new discipline on the societies that adopted it. Few inventions have so thoroughly reshaped everyday behaviour while attracting so little notice, and the modern habit of glancing at a watch or a phone to check the hour is a direct inheritance of that long and largely forgotten transformation."
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "number": 1,
+            "type": "heading",
+            "prompt": "Paragraph B",
+            "options": [
+              "i A mechanism that measured time in equal parts",
+              "ii Clocks as expressions of a town's status",
+              "iii The challenge of keeping time at sea",
+              "iv A religious origin for the first clocks",
+              "v How precise time changed the rhythm of society",
+              "vi A leap in accuracy from a swinging weight",
+              "vii Competition between rival inventors",
+              "viii The decline of the public clock"
+            ],
+            "answer": "i A mechanism that measured time in equal parts",
+            "explanation": "Paragraph B describes the verge-and-foliot escapement, which 'divided time into equal, countable units'."
+          },
+          {
+            "id": "q2",
+            "number": 2,
+            "type": "heading",
+            "prompt": "Paragraph C",
+            "options": [
+              "i A mechanism that measured time in equal parts",
+              "ii Clocks as expressions of a town's status",
+              "iii The challenge of keeping time at sea",
+              "iv A religious origin for the first clocks",
+              "v How precise time changed the rhythm of society",
+              "vi A leap in accuracy from a swinging weight",
+              "vii Competition between rival inventors",
+              "viii The decline of the public clock"
+            ],
+            "answer": "iv A religious origin for the first clocks",
+            "explanation": "Paragraph C states the earliest clocks were built 'for religious communities' to summon monks to prayer."
+          },
+          {
+            "id": "q3",
+            "number": 3,
+            "type": "heading",
+            "prompt": "Paragraph D",
+            "options": [
+              "i A mechanism that measured time in equal parts",
+              "ii Clocks as expressions of a town's status",
+              "iii The challenge of keeping time at sea",
+              "iv A religious origin for the first clocks",
+              "v How precise time changed the rhythm of society",
+              "vi A leap in accuracy from a swinging weight",
+              "vii Competition between rival inventors",
+              "viii The decline of the public clock"
+            ],
+            "answer": "ii Clocks as expressions of a town's status",
+            "explanation": "Paragraph D says public clocks were 'objects of civic pride' advertising a town's 'wealth and sophistication'."
+          },
+          {
+            "id": "q4",
+            "number": 4,
+            "type": "heading",
+            "prompt": "Paragraph E",
+            "options": [
+              "i A mechanism that measured time in equal parts",
+              "ii Clocks as expressions of a town's status",
+              "iii The challenge of keeping time at sea",
+              "iv A religious origin for the first clocks",
+              "v How precise time changed the rhythm of society",
+              "vi A leap in accuracy from a swinging weight",
+              "vii Competition between rival inventors",
+              "viii The decline of the public clock"
+            ],
+            "answer": "vi A leap in accuracy from a swinging weight",
+            "explanation": "Paragraph E describes Huygens applying the pendulum (a swinging weight), cutting daily error to seconds."
+          },
+          {
+            "id": "q5",
+            "number": 5,
+            "type": "heading",
+            "prompt": "Paragraph F",
+            "options": [
+              "i A mechanism that measured time in equal parts",
+              "ii Clocks as expressions of a town's status",
+              "iii The challenge of keeping time at sea",
+              "iv A religious origin for the first clocks",
+              "v How precise time changed the rhythm of society",
+              "vi A leap in accuracy from a swinging weight",
+              "vii Competition between rival inventors",
+              "viii The decline of the public clock"
+            ],
+            "answer": "iii The challenge of keeping time at sea",
+            "explanation": "Paragraph F is about the failure of pendulum clocks on ships and Harrison's marine timekeepers."
+          },
+          {
+            "id": "q6",
+            "number": 6,
+            "type": "heading",
+            "prompt": "Paragraph G",
+            "options": [
+              "i A mechanism that measured time in equal parts",
+              "ii Clocks as expressions of a town's status",
+              "iii The challenge of keeping time at sea",
+              "iv A religious origin for the first clocks",
+              "v How precise time changed the rhythm of society",
+              "vi A leap in accuracy from a swinging weight",
+              "vii Competition between rival inventors",
+              "viii The decline of the public clock"
+            ],
+            "answer": "v How precise time changed the rhythm of society",
+            "explanation": "Paragraph G explains that clocks reshaped work, punctuality and institutions, imposing 'a new discipline' on society."
+          },
+          {
+            "id": "q7",
+            "number": 7,
+            "type": "gap",
+            "prompt": "A water clock was also known as a ____.",
+            "answer": "clepsydra",
+            "accept": ["a clepsydra"],
+            "maxWords": 1,
+            "explanation": "Paragraph A: 'a water clock, or clepsydra'."
+          },
+          {
+            "id": "q8",
+            "number": 8,
+            "type": "gap",
+            "prompt": "The ticking of early clocks was produced by a mechanism called the verge-and-foliot ____.",
+            "answer": "escapement",
+            "accept": ["escapements"],
+            "maxWords": 1,
+            "explanation": "Paragraph B names 'the verge-and-foliot escapement'."
+          },
+          {
+            "id": "q9",
+            "number": 9,
+            "type": "gap",
+            "prompt": "The word 'clock' comes from a word that originally meant ____.",
+            "answer": "bell",
+            "accept": ["a bell", "bells"],
+            "maxWords": 1,
+            "explanation": "Paragraph C: the word 'clock' derives from 'a term meaning bell'."
+          },
+          {
+            "id": "q10",
+            "number": 10,
+            "type": "gap",
+            "prompt": "Some elaborate town clocks displayed a mechanical ____ of figures every hour.",
+            "answer": "procession",
+            "accept": ["processions"],
+            "maxWords": 1,
+            "explanation": "Paragraph D: a clock 'that staged a mechanical procession of figures on the hour'."
+          },
+          {
+            "id": "q11",
+            "number": 11,
+            "type": "gap",
+            "prompt": "In 1656, Huygens improved clocks by applying the ____ to clockwork.",
+            "answer": "pendulum",
+            "accept": ["a pendulum"],
+            "maxWords": 1,
+            "explanation": "Paragraph E: 'Huygens applied the pendulum to clockwork'."
+          },
+          {
+            "id": "q12",
+            "number": 12,
+            "type": "gap",
+            "prompt": "Huygens's improvement made it worthwhile to add a ____ to the clock face.",
+            "answer": "minute hand",
+            "accept": ["a minute hand"],
+            "maxWords": 2,
+            "explanation": "Paragraph E: 'it became worthwhile to add a minute hand'."
+          },
+          {
+            "id": "q13",
+            "number": 13,
+            "type": "gap",
+            "prompt": "Harrison built spring-driven marine ____ that worked despite a ship's movement.",
+            "answer": "timekeepers",
+            "accept": ["timekeeper"],
+            "maxWords": 1,
+            "explanation": "Paragraph F: 'spring-driven marine timekeepers that kept accurate time despite the ship's movement'."
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "Bringing Nature Back to the City",
+        "intro": "You should spend about 20 minutes on Questions 14–26.",
+        "paragraphs": [
+          "For more than a century, the dominant approach to urban nature was one of control. Parks were laid out in geometric patterns, verges were mown to a uniform length, and any plant that arrived uninvited was dismissed as a weed. In recent years, however, a growing number of city authorities have begun to experiment with the opposite philosophy, allowing patches of land to grow wild and encouraging the return of species that urban development had driven out. This movement, loosely termed urban rewilding, treats the city not as the enemy of nature but as a potential habitat in its own right. Supporters point to a striking statistic: in many industrialised nations, private gardens and public green spaces together cover a greater area than all the country's formal nature reserves combined, so the way these everyday spaces are managed is far from a trivial matter.",
+          "The ecological case for rewilding rests on the concept of biodiversity — the variety of living things within a given area. A closely mown lawn, though green, supports very few species; a meadow left to flower may host hundreds of insects, which in turn feed birds and small mammals. Dr Elena Marsh, an ecologist who has studied disused railway land in northern England, argues that such neglected sites are frequently richer in wildlife than the carefully tended gardens that surround them. Precisely because they are ignored, she notes, they escape the chemicals and the relentless tidying that elsewhere suppress life. The distinction matters because conservation has traditionally concentrated on remote wilderness, overlooking the ecological potential of the ordinary places where most people actually live.",
+          "Rewilding need not require large areas of open ground. One of its most visible forms in dense cities is the green roof, in which the flat top of a building is covered with soil and planting. Green roofs cool the buildings beneath them, absorb rainfall that would otherwise overwhelm drains, and provide stepping stones of habitat for insects moving across the urban landscape. The architect Tomas Reyes, who has designed several such roofs in southern Europe, points out that their benefits are chiefly practical: he regards the wildlife they attract as welcome, but secondary to the savings they deliver on cooling and drainage. Even so, a single well-planted roof may be colonised within a season by bees, beetles and spiders that would never otherwise reach the upper storeys of a building.",
+          "Not everyone has welcomed the trend. Residents accustomed to neat verges and clipped hedges sometimes complain that rewilded areas look merely untidy or neglected, and local authorities have learned that public support cannot be taken for granted. A frequently cited solution is to mow a narrow strip along the edge of a wild area, signalling that the long grass behind it is intentional rather than the result of a cut budget. Sociologist Priya Nair, who has surveyed attitudes in several British towns, found that this simple gesture of visible care substantially increased residents' tolerance of wilder planting.",
+          "There are, too, genuine tensions to manage. Some of the plants that colonise neglected urban land are non-native species that can spread aggressively and crowd out others, and a policy of simply leaving land alone may in time reduce the diversity it was meant to protect. Rewilding, its more careful advocates insist, is therefore not the same as abandonment; it may require ongoing intervention — removing a dominant plant here, introducing a missing one there — to keep a site varied. The word \"wild\" can be misleading, for the healthiest urban ecosystems are often those that are quietly and continually managed.",
+          "Whether rewilding can deliver benefits on a scale that matters for the wider climate remains uncertain. A single green roof or flowering verge makes a negligible difference to a city's carbon emissions, and no serious researcher claims otherwise. The strongest arguments in its favour are local and human: cooler streets, reduced flooding, and the documented improvement in mental health that comes from contact with nature. For many of those who champion it, that improvement in the daily experience of city life is reason enough. Critics add a note of caution, warning that rewilding should not be allowed to distract from the deeper structural changes that reducing a city's emissions will ultimately demand."
+        ],
+        "questions": [
+          {
+            "id": "q14",
+            "number": 14,
+            "type": "tfng",
+            "prompt": "The traditional approach to urban nature emphasised control and tidiness.",
+            "answer": "TRUE",
+            "explanation": "Paragraph A: the dominant approach 'was one of control', with verges mown to a uniform length."
+          },
+          {
+            "id": "q15",
+            "number": 15,
+            "type": "tfng",
+            "prompt": "A mown lawn supports a greater variety of species than a flowering meadow.",
+            "answer": "FALSE",
+            "explanation": "Paragraph B says a mown lawn 'supports very few species' while a flowering meadow may host hundreds of insects — the opposite."
+          },
+          {
+            "id": "q16",
+            "number": 16,
+            "type": "tfng",
+            "prompt": "Dr Marsh found that neglected railway sites were often richer in wildlife than nearby gardens.",
+            "answer": "TRUE",
+            "explanation": "Paragraph B: Marsh argues such neglected sites are 'frequently richer in wildlife than the carefully tended gardens that surround them'."
+          },
+          {
+            "id": "q17",
+            "number": 17,
+            "type": "tfng",
+            "prompt": "Green roofs are more expensive to install than traditional roofs.",
+            "answer": "NOT GIVEN",
+            "explanation": "The passage discusses the benefits and savings of green roofs but says nothing about their installation cost."
+          },
+          {
+            "id": "q18",
+            "number": 18,
+            "type": "tfng",
+            "prompt": "Tomas Reyes considers the wildlife on green roofs more important than their practical benefits.",
+            "answer": "FALSE",
+            "explanation": "Paragraph C: Reyes regards the wildlife as 'welcome, but secondary to the savings' on cooling and drainage."
+          },
+          {
+            "id": "q19",
+            "number": 19,
+            "type": "tfng",
+            "prompt": "Mowing a strip along the edge of a wild area can increase public acceptance of it.",
+            "answer": "TRUE",
+            "explanation": "Paragraph D: Nair found this 'gesture of visible care substantially increased residents' tolerance of wilder planting'."
+          },
+          {
+            "id": "q20",
+            "number": 20,
+            "type": "tfng",
+            "prompt": "Non-native plants always improve the biodiversity of urban sites.",
+            "answer": "FALSE",
+            "explanation": "Paragraph E says non-native species 'can spread aggressively and crowd out others', reducing diversity."
+          },
+          {
+            "id": "q21",
+            "number": 21,
+            "type": "matching",
+            "prompt": "A small sign of deliberate care makes people more accepting of wild planting.",
+            "options": ["Elena Marsh", "Tomas Reyes", "Priya Nair"],
+            "answer": "Priya Nair",
+            "explanation": "Paragraph D attributes the finding about 'visible care' increasing tolerance to Priya Nair."
+          },
+          {
+            "id": "q22",
+            "number": 22,
+            "type": "matching",
+            "prompt": "Ignored land often supports more life because it avoids chemicals and tidying.",
+            "options": ["Elena Marsh", "Tomas Reyes", "Priya Nair"],
+            "answer": "Elena Marsh",
+            "explanation": "Paragraph B: Marsh notes neglected sites 'escape the chemicals and the relentless tidying'."
+          },
+          {
+            "id": "q23",
+            "number": 23,
+            "type": "matching",
+            "prompt": "The practical savings of a design matter more than the wildlife it attracts.",
+            "options": ["Elena Marsh", "Tomas Reyes", "Priya Nair"],
+            "answer": "Tomas Reyes",
+            "explanation": "Paragraph C: Reyes treats wildlife as secondary to savings on cooling and drainage."
+          },
+          {
+            "id": "q24",
+            "number": 24,
+            "type": "gap",
+            "prompt": "Green roofs absorb rainfall that would otherwise overwhelm ____.",
+            "answer": "drains",
+            "accept": ["the drains", "drain"],
+            "maxWords": 1,
+            "explanation": "Paragraph C: green roofs 'absorb rainfall that would otherwise overwhelm drains'."
+          },
+          {
+            "id": "q25",
+            "number": 25,
+            "type": "gap",
+            "prompt": "Careful advocates argue that rewilding is not the same as ____.",
+            "answer": "abandonment",
+            "accept": [],
+            "maxWords": 1,
+            "explanation": "Paragraph E: rewilding 'is therefore not the same as abandonment'."
+          },
+          {
+            "id": "q26",
+            "number": 26,
+            "type": "gap",
+            "prompt": "One well-documented benefit of contact with nature is an improvement in ____.",
+            "answer": "mental health",
+            "accept": ["mental-health"],
+            "maxWords": 2,
+            "explanation": "Paragraph F: 'the documented improvement in mental health that comes from contact with nature'."
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "The Uses of Boredom",
+        "intro": "You should spend about 20 minutes on Questions 27–40.",
+        "paragraphs": [
+          "Boredom is usually treated as a trivial complaint, a minor discomfort to be banished as quickly as possible. Yet psychologists who study it argue that this dismissive attitude causes us to overlook one of the most revealing of human states. Boredom, they suggest, is not simply the absence of something to do; it is an active and often uncomfortable signal that our current situation is failing to engage us, and that signal, properly understood, carries valuable information. The feeling is also strikingly universal, reported across every culture in which it has been investigated, which itself hints that it may serve some underlying purpose rather than being a mere by-product of modern life.",
+          "Defining boredom precisely has proved surprisingly difficult. Researchers generally agree that it involves two elements at once: a feeling that one wishes to be engaged in some satisfying activity, and an inability to become so engaged. This combination explains why boredom is more than mere idleness. A person relaxing contentedly on a beach is not bored, because they do not wish to be doing anything else; the bored person, by contrast, is restless, wanting engagement yet unable to find it. It is this frustrated wanting, rather than inactivity as such, that makes the experience so unpleasant. Curiously, the same external circumstances can bore one person and absorb another, which suggests that boredom is as much a matter of attention as of situation.",
+          "One influential line of thought holds that boredom exists because it is useful. Just as physical pain warns us to withdraw a hand from a flame, boredom may have evolved to warn us that we are spending our attention poorly and should seek something more rewarding. On this view, a person who never felt bored would have no internal prompt to abandon a fruitless task or a stagnant environment. Boredom, in other words, is uncomfortable for a reason: discomfort is what makes us act. I find this argument persuasive, though it is important not to overstate it.",
+          "If boredom is a prompt to change our situation, the direction of that change matters a great deal. Studies have repeatedly found that people differ in how they respond. Some, prompted by boredom, turn to creative or constructive activity; others reach instinctively for whatever offers the quickest relief, whether that is food, their phone, or a pointless risk. The emotion itself is neutral; its value depends entirely on what we do with it. To praise boredom as a spur to creativity, as some popular writers now do, is therefore only half the story.",
+          "There is nonetheless reasonable evidence that unfilled time can assist certain kinds of thinking. In one line of experiments, participants asked to perform a dull task before a creative one generated more original ideas than those who went straight to the creative task. The favoured explanation is that a monotonous activity allows the mind to wander, and a wandering mind makes unexpected connections between stored ideas. The finding is modest and has not always replicated cleanly, but it points to a genuine possibility: that constant stimulation may crowd out the mental drift from which new ideas arise.",
+          "This possibility has taken on a sharper edge in an age of portable screens. Where previous generations had little choice but to sit with their boredom — in a queue, on a train, between tasks — such moments can now be filled instantly with a stream of entertainment. Several researchers worry that by eliminating every empty moment we may be depriving ourselves of the very mental wandering that boredom once forced upon us. Whether this concern is justified is not yet settled, and the evidence remains far from conclusive; but the question is a serious one and deserves careful study rather than easy reassurance.",
+          "What follows from all this is not that we should seek out boredom, but that we should treat it with more respect. It is neither the enemy that advertisers would have us flee at any cost, nor the reliable fountain of creativity that its recent admirers describe. It is, more modestly, a signal — one that tells us something is wrong with how we are spending our attention, and leaves it to us to decide what to do about it. Understood in that way, it becomes less an affliction to be escaped at all costs than a question worth pausing over."
+        ],
+        "questions": [
+          {
+            "id": "q27",
+            "number": 27,
+            "type": "ynng",
+            "prompt": "The writer believes boredom deserves more serious attention than it usually receives.",
+            "answer": "YES",
+            "explanation": "Paragraphs A and G argue the dismissive attitude is mistaken and that boredom should be treated 'with more respect'."
+          },
+          {
+            "id": "q28",
+            "number": 28,
+            "type": "ynng",
+            "prompt": "The writer argues that boredom is simply the same as having nothing to do.",
+            "answer": "NO",
+            "explanation": "Paragraph B insists boredom 'is more than mere idleness' — the frustrated wanting, not inactivity, defines it."
+          },
+          {
+            "id": "q29",
+            "number": 29,
+            "type": "ynng",
+            "prompt": "The writer finds the evolutionary explanation of boredom convincing.",
+            "answer": "YES",
+            "explanation": "Paragraph C: 'I find this argument persuasive, though it is important not to overstate it.'"
+          },
+          {
+            "id": "q30",
+            "number": 30,
+            "type": "ynng",
+            "prompt": "The writer claims boredom reliably leads people towards creative activity.",
+            "answer": "NO",
+            "explanation": "Paragraph D says the emotion is 'neutral' and praising it as a spur to creativity is 'only half the story'."
+          },
+          {
+            "id": "q31",
+            "number": 31,
+            "type": "ynng",
+            "prompt": "The writer is certain that portable screens are damaging our capacity for original thought.",
+            "answer": "NO",
+            "explanation": "Paragraph F states the concern is 'not yet settled' and 'the evidence remains far from conclusive'."
+          },
+          {
+            "id": "q32",
+            "number": 32,
+            "type": "ynng",
+            "prompt": "The writer thinks scientists have now fully explained how the brain generates boredom.",
+            "answer": "NOT GIVEN",
+            "explanation": "The passage discusses defining and using boredom but makes no claim about explaining its neural generation."
+          },
+          {
+            "id": "q33",
+            "number": 33,
+            "type": "mcq",
+            "prompt": "According to the passage, what distinguishes a bored person from someone relaxing on a beach?",
+            "options": [
+              "The bored person has nothing at all to do",
+              "The bored person wants to be engaged but cannot be",
+              "The person on the beach is asleep",
+              "The person on the beach is being productive"
+            ],
+            "answer": "The bored person wants to be engaged but cannot be",
+            "explanation": "Paragraph B: the beach-goer does not wish to do anything else, whereas the bored person is 'wanting engagement yet unable to find it'."
+          },
+          {
+            "id": "q34",
+            "number": 34,
+            "type": "mcq",
+            "prompt": "The comparison between boredom and physical pain is used to suggest that boredom",
+            "options": [
+              "is physically harmful to the body",
+              "should be removed as quickly as possible",
+              "serves as a useful warning signal",
+              "cannot be controlled by the individual"
+            ],
+            "answer": "serves as a useful warning signal",
+            "explanation": "Paragraph C: like pain warning us to withdraw a hand, boredom 'may have evolved to warn us' that we are spending attention poorly."
+          },
+          {
+            "id": "q35",
+            "number": 35,
+            "type": "mcq",
+            "prompt": "What do the creativity experiments described in paragraph E suggest?",
+            "options": [
+              "A boring task beforehand can increase the originality of later ideas",
+              "Creative people are more easily bored than others",
+              "Monotonous work always improves problem-solving",
+              "Wandering minds are unable to focus on creative tasks"
+            ],
+            "answer": "A boring task beforehand can increase the originality of later ideas",
+            "explanation": "Paragraph E: those who did a dull task first 'generated more original ideas'. 'Always' (option C) is too strong — the finding is 'modest'."
+          },
+          {
+            "id": "q36",
+            "number": 36,
+            "type": "mcq",
+            "prompt": "The writer's overall conclusion about boredom is that it",
+            "options": [
+              "is an enemy that should be avoided whenever possible",
+              "is a dependable source of creativity",
+              "is a signal that we must interpret and act on ourselves",
+              "has no real value for modern life"
+            ],
+            "answer": "is a signal that we must interpret and act on ourselves",
+            "explanation": "Paragraph G: boredom is 'a signal' that leaves it to us 'to decide what to do about it' — neither enemy nor reliable fountain of creativity."
+          },
+          {
+            "id": "q37",
+            "number": 37,
+            "type": "gap",
+            "prompt": "Boredom combines a wish for engagement with an ____ to become engaged.",
+            "answer": "inability",
+            "accept": ["an inability"],
+            "maxWords": 1,
+            "explanation": "Paragraph B: 'a feeling that one wishes to be engaged... and an inability to become so engaged'."
+          },
+          {
+            "id": "q38",
+            "number": 38,
+            "type": "gap",
+            "prompt": "Boredom may warn us that we are spending our attention ____.",
+            "answer": "poorly",
+            "accept": [],
+            "maxWords": 1,
+            "explanation": "Paragraph C: boredom may warn us 'that we are spending our attention poorly'."
+          },
+          {
+            "id": "q39",
+            "number": 39,
+            "type": "gap",
+            "prompt": "A monotonous activity is thought to let the mind ____, producing unexpected connections.",
+            "answer": "wander",
+            "accept": ["to wander", "wander freely"],
+            "maxWords": 1,
+            "explanation": "Paragraph E: 'a monotonous activity allows the mind to wander'."
+          },
+          {
+            "id": "q40",
+            "number": 40,
+            "type": "gap",
+            "prompt": "The writer describes boredom as a ____ about how we are using our attention.",
+            "answer": "signal",
+            "accept": ["a signal"],
+            "maxWords": 1,
+            "explanation": "Paragraph G: 'It is, more modestly, a signal' about how we spend our attention."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ac-2",
+    "variant": "academic",
+    "title": "Academic Reading — Test 2",
+    "passages": [
+      {
+        "id": "p1",
+        "title": "Light in the Deep",
+        "intro": "You should spend about 20 minutes on Questions 1–13.",
+        "paragraphs": [
+          "Below a depth of roughly a thousand metres, the ocean is a realm of permanent darkness. No sunlight penetrates this far, and yet the deep sea is far from lightless. A remarkable proportion of the animals that live there produce their own light through a chemical process known as bioluminescence. Marine biologists now estimate that the majority of creatures in the open deep ocean can generate light, making it one of the most common forms of communication on the planet, even though most human beings will never witness it. The spectacle occasionally rises close to the surface, where blooms of microscopic organisms can make breaking waves glow a ghostly blue, but the richest displays lie far below, beyond the reach of ordinary observation.",
+          "The light is produced by a chemical reaction rather than by heat. In its simplest form, a light-emitting molecule, generically called a luciferin, reacts with oxygen in the presence of an enzyme, releasing energy as light. Because almost none of this energy is lost as heat, biologists describe the glow as \"cold light\"; it is extraordinarily efficient, far more so than an ordinary light bulb. Some animals manufacture the necessary chemicals themselves, while others cannot, and instead host colonies of luminous bacteria in special organs, feeding and sheltering the bacteria in exchange for their light.",
+          "The uses to which this light is put are strikingly varied. The best-known is the lure of the anglerfish, which dangles a glowing growth in front of its jaws to draw curious prey within reach. Light is also used for defence. When attacked, some squid eject a cloud of luminous fluid, the deep-sea equivalent of an ink screen, which confuses a predator while the squid escapes into the dark. Others employ a subtler trick, flashing brightly to startle an attacker or to illuminate it, so revealing the predator to still larger hunters nearby. Still other animals release glowing particles that cling to a pursuer, marking it so conspicuously that it must either break off the chase or risk being eaten in turn.",
+          "Perhaps the most elegant use of light is not to be seen but to disappear. In the dim waters of the upper deep, an animal seen from below appears as a dark silhouette against the faint glow of the surface. Many creatures counter this by producing light on their undersides that precisely matches the brightness of the water above, erasing their shadow and rendering them effectively invisible to predators looking up. This technique, known as counter-illumination, requires the animal to adjust its glow continually as the light from the surface changes.",
+          "Studying these phenomena is exceptionally difficult. The animals are fragile and often die, losing their ability to glow, when brought to the surface, where pressure and temperature differ enormously from their habitat. Early researchers were largely limited to whatever specimens a net happened to bring up, usually damaged beyond use. The development of remotely operated vehicles, equipped with cameras sensitive enough to film in near-total darkness without disturbing their subjects, has transformed the field, allowing behaviour to be observed in place for the first time.",
+          "One persistent obstacle has been the artificial light carried by the vehicles themselves. Bright lamps, needed for conventional filming, flood the scene and frighten away the very animals the researchers hope to study. In response, some teams now use red light, which many deep-sea animals cannot see, allowing the submersible to observe without being noticed. Others have built instruments that mimic the flashing of deep-sea creatures, effectively speaking the language of light in order to attract animals towards the camera.",
+          "The practical applications of bioluminescence research extend well beyond the study of the ocean. The light-producing chemicals have become valuable tools in medicine and biology: inserted into cells, the gene responsible for the glow can act as a marker, lighting up when a particular biological process occurs and so making the invisible workings of the cell visible to researchers. What began as a curiosity of the deep has thus become an everyday instrument in laboratories far from the sea. The irony is not lost on researchers: a phenomenon that evolved in the most inaccessible darkness on Earth now helps to illuminate the hidden processes of the human body."
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "number": 1,
+            "type": "heading",
+            "prompt": "Paragraph B",
+            "options": [
+              "i Producing light without producing heat",
+              "ii A tool for scientists on land",
+              "iii Using light to vanish from view",
+              "iv The many purposes of a single ability",
+              "v How depth affects ocean temperature",
+              "vi The challenge of observing fragile creatures",
+              "vii Overcoming the disturbance caused by lamps",
+              "viii A light that attracts tourists"
+            ],
+            "answer": "i Producing light without producing heat",
+            "explanation": "Paragraph B explains the chemistry of the glow and calls it 'cold light' because almost no energy is lost as heat."
+          },
+          {
+            "id": "q2",
+            "number": 2,
+            "type": "heading",
+            "prompt": "Paragraph C",
+            "options": [
+              "i Producing light without producing heat",
+              "ii A tool for scientists on land",
+              "iii Using light to vanish from view",
+              "iv The many purposes of a single ability",
+              "v How depth affects ocean temperature",
+              "vi The challenge of observing fragile creatures",
+              "vii Overcoming the disturbance caused by lamps",
+              "viii A light that attracts tourists"
+            ],
+            "answer": "iv The many purposes of a single ability",
+            "explanation": "Paragraph C lists varied uses — luring prey, defensive ink clouds, startling flashes."
+          },
+          {
+            "id": "q3",
+            "number": 3,
+            "type": "heading",
+            "prompt": "Paragraph D",
+            "options": [
+              "i Producing light without producing heat",
+              "ii A tool for scientists on land",
+              "iii Using light to vanish from view",
+              "iv The many purposes of a single ability",
+              "v How depth affects ocean temperature",
+              "vi The challenge of observing fragile creatures",
+              "vii Overcoming the disturbance caused by lamps",
+              "viii A light that attracts tourists"
+            ],
+            "answer": "iii Using light to vanish from view",
+            "explanation": "Paragraph D describes counter-illumination, which erases an animal's shadow to make it invisible."
+          },
+          {
+            "id": "q4",
+            "number": 4,
+            "type": "heading",
+            "prompt": "Paragraph E",
+            "options": [
+              "i Producing light without producing heat",
+              "ii A tool for scientists on land",
+              "iii Using light to vanish from view",
+              "iv The many purposes of a single ability",
+              "v How depth affects ocean temperature",
+              "vi The challenge of observing fragile creatures",
+              "vii Overcoming the disturbance caused by lamps",
+              "viii A light that attracts tourists"
+            ],
+            "answer": "vi The challenge of observing fragile creatures",
+            "explanation": "Paragraph E explains that the animals die when raised and how ROVs finally allowed observation in place."
+          },
+          {
+            "id": "q5",
+            "number": 5,
+            "type": "heading",
+            "prompt": "Paragraph F",
+            "options": [
+              "i Producing light without producing heat",
+              "ii A tool for scientists on land",
+              "iii Using light to vanish from view",
+              "iv The many purposes of a single ability",
+              "v How depth affects ocean temperature",
+              "vi The challenge of observing fragile creatures",
+              "vii Overcoming the disturbance caused by lamps",
+              "viii A light that attracts tourists"
+            ],
+            "answer": "vii Overcoming the disturbance caused by lamps",
+            "explanation": "Paragraph F is about bright lamps frightening animals and the use of red light or mimicking flashes to avoid this."
+          },
+          {
+            "id": "q6",
+            "number": 6,
+            "type": "heading",
+            "prompt": "Paragraph G",
+            "options": [
+              "i Producing light without producing heat",
+              "ii A tool for scientists on land",
+              "iii Using light to vanish from view",
+              "iv The many purposes of a single ability",
+              "v How depth affects ocean temperature",
+              "vi The challenge of observing fragile creatures",
+              "vii Overcoming the disturbance caused by lamps",
+              "viii A light that attracts tourists"
+            ],
+            "answer": "ii A tool for scientists on land",
+            "explanation": "Paragraph G describes how the light-producing gene is used as a marker in cells in laboratories far from the sea."
+          },
+          {
+            "id": "q7",
+            "number": 7,
+            "type": "gap",
+            "prompt": "The light-emitting molecule involved in the reaction is generically called a ____.",
+            "answer": "luciferin",
+            "accept": ["luciferins"],
+            "maxWords": 1,
+            "explanation": "Paragraph B: 'a light-emitting molecule, generically called a luciferin'."
+          },
+          {
+            "id": "q8",
+            "number": 8,
+            "type": "gap",
+            "prompt": "Because little energy is lost, the glow is described as ____.",
+            "answer": "cold light",
+            "accept": ["\"cold light\"", "cold-light"],
+            "maxWords": 2,
+            "explanation": "Paragraph B: 'biologists describe the glow as \"cold light\"'."
+          },
+          {
+            "id": "q9",
+            "number": 9,
+            "type": "gap",
+            "prompt": "Some animals that cannot make the chemicals instead host luminous ____ in special organs.",
+            "answer": "bacteria",
+            "accept": [],
+            "maxWords": 1,
+            "explanation": "Paragraph B: such animals 'host colonies of luminous bacteria in special organs'."
+          },
+          {
+            "id": "q10",
+            "number": 10,
+            "type": "gap",
+            "prompt": "The anglerfish uses a glowing growth as a ____ to attract prey.",
+            "answer": "lure",
+            "accept": ["a lure"],
+            "maxWords": 1,
+            "explanation": "Paragraph C: 'the lure of the anglerfish, which dangles a glowing growth... to draw curious prey'."
+          },
+          {
+            "id": "q11",
+            "number": 11,
+            "type": "gap",
+            "prompt": "Matching the brightness of the water above to erase one's shadow is called ____.",
+            "answer": "counter-illumination",
+            "accept": ["counter illumination", "counterillumination"],
+            "maxWords": 1,
+            "explanation": "Paragraph D: 'This technique, known as counter-illumination'."
+          },
+          {
+            "id": "q12",
+            "number": 12,
+            "type": "gap",
+            "prompt": "Modern research uses remotely operated ____ fitted with sensitive cameras.",
+            "answer": "vehicles",
+            "accept": ["vehicle"],
+            "maxWords": 1,
+            "explanation": "Paragraph E: 'The development of remotely operated vehicles, equipped with cameras...'."
+          },
+          {
+            "id": "q13",
+            "number": 13,
+            "type": "gap",
+            "prompt": "To avoid frightening animals, some teams film using ____ light, which many species cannot see.",
+            "answer": "red",
+            "accept": [],
+            "maxWords": 1,
+            "explanation": "Paragraph F: 'some teams now use red light, which many deep-sea animals cannot see'."
+          }
+        ]
+      },
+      {
+        "id": "p2",
+        "title": "Closing the Loop: The Circular Economy",
+        "intro": "You should spend about 20 minutes on Questions 14–26.",
+        "paragraphs": [
+          "For most of the industrial age, the economy has operated as a straight line. Raw materials are extracted from the earth, turned into products, sold, used and finally thrown away. This pattern, often summarised as \"take, make, dispose\", assumes an endless supply of cheap resources and an unlimited capacity to absorb waste. As both assumptions have come under strain, a competing idea has gained ground among businesses and governments: the circular economy, in which materials are kept in use for as long as possible and waste is designed out of the system from the start. The scale of the problem is hard to ignore: the quantity of material the global economy consumes each year has risen relentlessly, and only a small fraction of it is ever cycled back into productive use.",
+          "The circular model is often confused with recycling, but its advocates are careful to distinguish the two. Recycling, they point out, usually happens at the end of a product's life, when it is broken down and reprocessed, a step that frequently consumes considerable energy and yields a material of lower quality. A truly circular approach aims higher: it seeks to keep products and components whole and functioning through repair, resale and reuse, treating recycling as a last resort rather than the goal. Ellen Fischer, an economist who advises manufacturers, stresses that the greatest savings come not from better recycling but from designing goods that last longer and are easy to mend.",
+          "Several business models have emerged to put these principles into practice. One of the most discussed replaces the sale of a product with the sale of a service: rather than buying a washing machine, a household might pay a company for a certain number of washes, with the machine remaining the property of the manufacturer. Because the manufacturer keeps ownership, it has a direct financial incentive to build a durable machine and to repair rather than replace it. The engineer Daniel Osei, who has helped firms adopt such schemes, argues that this shift in ownership changes a company's priorities more profoundly than any environmental regulation could. Similar arrangements already exist for office photocopiers, aircraft engines and industrial tools, where customers increasingly pay for reliable performance rather than for the equipment itself.",
+          "The obstacles, however, are considerable. Modern products are often designed to be difficult to take apart; components are glued rather than screwed, and a single broken part can render an entire device useless. Consumers, too, have grown used to the convenience of replacement and may resist the idea of repair. And many of the financial benefits of a circular approach appear only over the long term, which sits awkwardly with the short-term targets by which companies and their managers are commonly judged. Repair, moreover, is often skilled and local work that cannot easily be automated, so a genuinely circular economy might reshape labour markets as much as supply chains.",
+          "There is also a risk that the language of circularity is adopted more enthusiastically than its substance. Firms eager to appear environmentally responsible may describe a minor change — a slightly recycled package, say — in sweeping circular terms, a practice critics call \"greenwashing\". The marketing specialist Rosa Lindqvist warns that such exaggeration, once exposed, can make consumers cynical about genuine efforts, and she argues that clear, independently verified standards are needed if the idea is not to be discredited. The term is now so widely used in advertising that some consumers have begun to discount it entirely, an outcome that harms honest and dishonest firms alike.",
+          "Despite these difficulties, the direction of change seems clear. Rising raw-material costs, tighter regulation of waste, and a growing expectation among customers that companies take responsibility for their products are all pushing in the same direction. Whether the circular economy becomes the dominant model or remains a worthy minority pursuit will depend less on technology, which largely already exists, than on whether the rules and habits of commerce can be made to reward keeping things in use rather than throwing them away. For now, the circular economy is best understood as a direction of travel rather than a destination, visible in pilot schemes and particular industries but not yet in the economy as a whole."
+        ],
+        "questions": [
+          {
+            "id": "q14",
+            "number": 14,
+            "type": "tfng",
+            "prompt": "The traditional industrial economy assumes resources are limited.",
+            "answer": "FALSE",
+            "explanation": "Paragraph A: the 'take, make, dispose' pattern 'assumes an endless supply of cheap resources' — the opposite of limited."
+          },
+          {
+            "id": "q15",
+            "number": 15,
+            "type": "tfng",
+            "prompt": "Supporters of the circular economy regard it as the same thing as recycling.",
+            "answer": "FALSE",
+            "explanation": "Paragraph B: its advocates 'are careful to distinguish the two'."
+          },
+          {
+            "id": "q16",
+            "number": 16,
+            "type": "tfng",
+            "prompt": "Recycling often produces a material of lower quality than the original.",
+            "answer": "TRUE",
+            "explanation": "Paragraph B: recycling 'yields a material of lower quality'."
+          },
+          {
+            "id": "q17",
+            "number": 17,
+            "type": "tfng",
+            "prompt": "In the service-based model, the household becomes the owner of the washing machine.",
+            "answer": "FALSE",
+            "explanation": "Paragraph C: the machine remains 'the property of the manufacturer'."
+          },
+          {
+            "id": "q18",
+            "number": 18,
+            "type": "tfng",
+            "prompt": "Modern products are frequently designed to be hard to take apart.",
+            "answer": "TRUE",
+            "explanation": "Paragraph D: products 'are often designed to be difficult to take apart; components are glued rather than screwed'."
+          },
+          {
+            "id": "q19",
+            "number": 19,
+            "type": "tfng",
+            "prompt": "Governments have introduced laws specifically banning greenwashing.",
+            "answer": "NOT GIVEN",
+            "explanation": "Greenwashing is described as a practice critics condemn, but the passage says nothing about laws banning it."
+          },
+          {
+            "id": "q20",
+            "number": 20,
+            "type": "tfng",
+            "prompt": "Most of the technology needed for a circular economy already exists.",
+            "answer": "TRUE",
+            "explanation": "Paragraph F: the outcome will depend 'less on technology, which largely already exists'."
+          },
+          {
+            "id": "q21",
+            "number": 21,
+            "type": "mcq",
+            "prompt": "According to the passage, a truly circular approach treats recycling as",
+            "options": [
+              "the main objective",
+              "a last resort",
+              "impossible to achieve",
+              "cheaper than repair"
+            ],
+            "answer": "a last resort",
+            "explanation": "Paragraph B: a circular approach treats 'recycling as a last resort rather than the goal'."
+          },
+          {
+            "id": "q22",
+            "number": 22,
+            "type": "mcq",
+            "prompt": "Why does a manufacturer that retains ownership of a machine have reason to make it durable?",
+            "options": [
+              "Because regulations require durability",
+              "Because customers demand longer warranties",
+              "Because it must repair or replace the machine itself",
+              "Because durable machines are cheaper to build"
+            ],
+            "answer": "Because it must repair or replace the machine itself",
+            "explanation": "Paragraph C: keeping ownership gives the firm 'a direct financial incentive to build a durable machine and to repair rather than replace it'."
+          },
+          {
+            "id": "q23",
+            "number": 23,
+            "type": "mcq",
+            "prompt": "What is the main risk associated with 'greenwashing' described in the passage?",
+            "options": [
+              "It increases the cost of recycling",
+              "It makes consumers distrust genuine efforts",
+              "It reduces the durability of products",
+              "It encourages excessive repair"
+            ],
+            "answer": "It makes consumers distrust genuine efforts",
+            "explanation": "Paragraph E: Lindqvist warns exaggeration 'can make consumers cynical about genuine efforts'."
+          },
+          {
+            "id": "q24",
+            "number": 24,
+            "type": "matching",
+            "prompt": "Independently verified standards are necessary to protect the idea's reputation.",
+            "options": ["Ellen Fischer", "Daniel Osei", "Rosa Lindqvist"],
+            "answer": "Rosa Lindqvist",
+            "explanation": "Paragraph E: Lindqvist 'argues that clear, independently verified standards are needed if the idea is not to be discredited'."
+          },
+          {
+            "id": "q25",
+            "number": 25,
+            "type": "matching",
+            "prompt": "The biggest gains come from durable, repairable design rather than recycling.",
+            "options": ["Ellen Fischer", "Daniel Osei", "Rosa Lindqvist"],
+            "answer": "Ellen Fischer",
+            "explanation": "Paragraph B: Fischer stresses the greatest savings come 'from designing goods that last longer and are easy to mend'."
+          },
+          {
+            "id": "q26",
+            "number": 26,
+            "type": "matching",
+            "prompt": "A change in who owns a product alters a company's priorities more than regulation.",
+            "options": ["Ellen Fischer", "Daniel Osei", "Rosa Lindqvist"],
+            "answer": "Daniel Osei",
+            "explanation": "Paragraph C: Osei argues the shift in ownership 'changes a company's priorities more profoundly than any environmental regulation could'."
+          }
+        ]
+      },
+      {
+        "id": "p3",
+        "title": "Farming in the Sky",
+        "intro": "You should spend about 20 minutes on Questions 27–40.",
+        "paragraphs": [
+          "The idea of growing food in tall, climate-controlled buildings in the heart of cities has captured the public imagination in recent years. In a vertical farm, crops are grown on stacked trays under artificial light, nourished not by soil but by nutrient-rich water, with temperature, humidity and light all precisely regulated. Advocates present the technology as a solution to some of the most pressing problems of modern agriculture, and in certain respects their enthusiasm is justified. But the claims made for vertical farming have, in my view, frequently run ahead of the evidence. Rooftops, disused warehouses and purpose-built towers have all been pressed into service, and glossy images of neat green shelves stacked from floor to ceiling have done much to fuel the excitement.",
+          "The genuine advantages are not in doubt. Because the growing environment is fully controlled, vertical farms are unaffected by weather, drought or pests, and can produce crops reliably all year round. They use dramatically less water than conventional fields, recycling most of it rather than letting it drain away, and they require no pesticides. Grown close to the cities where the food will be eaten, their produce travels a short distance, arriving fresh and avoiding the long supply chains on which ordinary supermarkets depend. Because nothing is exposed to the outside world, there is also no run-off of fertiliser into rivers, which is a serious source of pollution from conventional farms.",
+          "The difficulty lies in what these farms can profitably grow. Replacing sunlight with electric lighting is expensive, and the crops that make economic sense are overwhelmingly those that are light in weight, quick to grow and valuable for their size — leafy greens such as lettuce and herbs. Staple crops that feed the world, such as wheat, rice and potatoes, are another matter entirely. These require far more light and space for the energy they ultimately provide, and no serious analyst suggests that a vertical farm could produce them at a competitive price. It is therefore misleading to present the technology, as some of its promoters do, as a coming answer to global hunger.",
+          "Energy is the heart of the problem. A field is lit for free by the sun, whereas a vertical farm must generate the equivalent light artificially, and that electricity dominates its running costs. If the electricity comes from fossil fuels, a vertical farm may actually be responsible for more greenhouse-gas emissions than the open-field agriculture it replaces, despite its local and water-saving virtues. The environmental case for vertical farming therefore depends almost entirely on access to abundant, cheap and low-carbon electricity — a condition that is far from universally met.",
+          "None of this means the technology is a dead end. The efficiency of the light-emitting diodes used in vertical farms has improved steadily, and as renewable electricity becomes cheaper the economics shift in the farms' favour. It is reasonable to expect that the range of crops that can be grown profitably will widen over time. What is not reasonable is to assume that this progress is inevitable or that it will arrive quickly; predictions in this field have a long history of disappointment.",
+          "There is, too, a question of what vertical farming is actually for. If it is judged as a way to feed humanity more sustainably, it looks at present like a minor contributor at best. If, however, it is judged more modestly — as a way to supply fresh salad crops to dense cities with little available land, in deserts, or in extreme climates where conventional growing is impossible — then it already has a clear and defensible role. Seen in that light, the technology is less a rival to the conventional farm than a complement to it, filling gaps that open fields cannot. The mistake, repeated often, is to confuse a useful niche with a universal remedy.",
+          "My own conclusion is cautious rather than dismissive. Vertical farming is a genuine and valuable addition to the ways in which food can be produced, and in particular settings it is plainly superior to the alternatives. But it is not, and may never be, the transformation of agriculture that its more excitable supporters describe, and the public conversation would be healthier if that distinction were more widely acknowledged."
+        ],
+        "questions": [
+          {
+            "id": "q27",
+            "number": 27,
+            "type": "ynng",
+            "prompt": "The writer believes the claims made for vertical farming have often exceeded the evidence.",
+            "answer": "YES",
+            "explanation": "Paragraph A: 'the claims made for vertical farming have, in my view, frequently run ahead of the evidence'."
+          },
+          {
+            "id": "q28",
+            "number": 28,
+            "type": "ynng",
+            "prompt": "The writer denies that vertical farms use less water than conventional fields.",
+            "answer": "NO",
+            "explanation": "Paragraph B: the writer affirms they 'use dramatically less water than conventional fields'."
+          },
+          {
+            "id": "q29",
+            "number": 29,
+            "type": "ynng",
+            "prompt": "The writer thinks vertical farming will soon be able to feed the world's population.",
+            "answer": "NO",
+            "explanation": "Paragraph C: it is 'misleading' to present the technology 'as a coming answer to global hunger'."
+          },
+          {
+            "id": "q30",
+            "number": 30,
+            "type": "ynng",
+            "prompt": "The writer argues that the environmental benefit of vertical farming depends on the source of its electricity.",
+            "answer": "YES",
+            "explanation": "Paragraph D: the environmental case 'depends almost entirely on access to abundant, cheap and low-carbon electricity'."
+          },
+          {
+            "id": "q31",
+            "number": 31,
+            "type": "ynng",
+            "prompt": "The writer is confident that technological progress in vertical farming will come quickly.",
+            "answer": "NO",
+            "explanation": "Paragraph E: it is 'not reasonable' to assume the progress 'will arrive quickly'; predictions have 'a long history of disappointment'."
+          },
+          {
+            "id": "q32",
+            "number": 32,
+            "type": "ynng",
+            "prompt": "The writer regards vertical farming as having a legitimate role in certain settings.",
+            "answer": "YES",
+            "explanation": "Paragraphs F and G: for dense cities, deserts and extreme climates it 'already has a clear and defensible role' and is 'plainly superior'."
+          },
+          {
+            "id": "q33",
+            "number": 33,
+            "type": "mcq",
+            "prompt": "In a vertical farm, crops are nourished by",
+            "options": [
+              "specially enriched soil",
+              "nutrient-rich water",
+              "natural rainfall",
+              "chemical pesticides"
+            ],
+            "answer": "nutrient-rich water",
+            "explanation": "Paragraph A: crops are 'nourished not by soil but by nutrient-rich water'."
+          },
+          {
+            "id": "q34",
+            "number": 34,
+            "type": "mcq",
+            "prompt": "Which crops does the writer say make economic sense in vertical farms?",
+            "options": [
+              "Staple crops such as wheat and rice",
+              "Light, fast-growing leafy greens",
+              "Root vegetables such as potatoes",
+              "Crops that require little light"
+            ],
+            "answer": "Light, fast-growing leafy greens",
+            "explanation": "Paragraph C: the crops that make economic sense are 'light in weight, quick to grow... leafy greens such as lettuce and herbs'."
+          },
+          {
+            "id": "q35",
+            "number": 35,
+            "type": "mcq",
+            "prompt": "Why might a vertical farm produce more greenhouse gases than open-field agriculture?",
+            "options": [
+              "Because it uses more water",
+              "Because its produce travels further",
+              "Because its electricity may come from fossil fuels",
+              "Because it relies on pesticides"
+            ],
+            "answer": "Because its electricity may come from fossil fuels",
+            "explanation": "Paragraph D: 'If the electricity comes from fossil fuels, a vertical farm may actually be responsible for more greenhouse-gas emissions'."
+          },
+          {
+            "id": "q36",
+            "number": 36,
+            "type": "mcq",
+            "prompt": "What does the writer identify as the common 'mistake' regarding vertical farming?",
+            "options": [
+              "Treating a useful niche as a universal remedy",
+              "Assuming it uses too much water",
+              "Believing it can never be profitable",
+              "Ignoring its benefits for city dwellers"
+            ],
+            "answer": "Treating a useful niche as a universal remedy",
+            "explanation": "Paragraph F: 'The mistake, repeated often, is to confuse a useful niche with a universal remedy'."
+          },
+          {
+            "id": "q37",
+            "number": 37,
+            "type": "gap",
+            "prompt": "In a vertical farm, crops are grown on stacked ____ under artificial light.",
+            "answer": "trays",
+            "accept": ["tray"],
+            "maxWords": 1,
+            "explanation": "Paragraph A: 'crops are grown on stacked trays under artificial light'."
+          },
+          {
+            "id": "q38",
+            "number": 38,
+            "type": "gap",
+            "prompt": "Vertical farms require no ____ to protect their crops.",
+            "answer": "pesticides",
+            "accept": ["pesticide"],
+            "maxWords": 1,
+            "explanation": "Paragraph B: 'they require no pesticides'."
+          },
+          {
+            "id": "q39",
+            "number": 39,
+            "type": "gap",
+            "prompt": "The running costs of a vertical farm are dominated by ____.",
+            "answer": "electricity",
+            "accept": ["the electricity"],
+            "maxWords": 1,
+            "explanation": "Paragraph D: 'that electricity dominates its running costs'."
+          },
+          {
+            "id": "q40",
+            "number": 40,
+            "type": "gap",
+            "prompt": "The efficiency of the ____ used in vertical farms has improved steadily.",
+            "answer": "light-emitting diodes",
+            "accept": ["leds", "led", "light emitting diodes"],
+            "maxWords": 3,
+            "explanation": "Paragraph E: 'The efficiency of the light-emitting diodes used in vertical farms has improved steadily'."
+          }
+        ]
+      }
+    ]
+  }
+]
