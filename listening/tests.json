@@ -11,99 +11,123 @@
         "script": [
           {
             "speaker": "Narrator",
-            "text": "Section 1. You will hear a telephone conversation between a woman who wants to rent a holiday cottage and an agent at a holiday letting company. First you have some time to look at questions one to ten."
+            "text": "Section 1. You will hear a telephone conversation between a woman who wants to rent a holiday cottage and an agent at a holiday letting company. First you have some time to look at questions one to ten.",
+            "audio": "listening/audio/cce21e433bc7679c47d30734b54754f2.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Good morning, Clearwater Cottages, Tom speaking. How can I help you?"
+            "text": "Good morning, Clearwater Cottages, Tom speaking. How can I help you?",
+            "audio": "listening/audio/1581ba82df0a0d43495c59dfa0d9d00c.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Hello. I'm interested in renting one of your holiday cottages for a week in the spring."
+            "text": "Hello. I'm interested in renting one of your holiday cottages for a week in the spring.",
+            "audio": "listening/audio/4b45a5772c1e3b276e6c363cfb856c56.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Lovely. We have several available. One that's very popular is called Rosewood Cottage. It's a traditional stone house with a lovely garden."
+            "text": "Lovely. We have several available. One that's very popular is called Rosewood Cottage. It's a traditional stone house with a lovely garden.",
+            "audio": "listening/audio/f8887ab58096444e4cbabe7a13d7a69f.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Rosewood, that sounds perfect. When is it free?"
+            "text": "Rosewood, that sounds perfect. When is it free?",
+            "audio": "listening/audio/ed7ade5029141ae595d5f5a6ad6862ec.mp3"
           },
           {
             "speaker": "Man",
-            "text": "It's available from the fourteenth of May, and then for most of the summer."
+            "text": "It's available from the fourteenth of May, and then for most of the summer.",
+            "audio": "listening/audio/26f57271f77a6b825f240f68d8cb0772.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "The fourteenth of May would suit us well. And how many bedrooms does it have? There'll be six of us."
+            "text": "The fourteenth of May would suit us well. And how many bedrooms does it have? There'll be six of us.",
+            "audio": "listening/audio/bbd36c5729972160ca62bf57b887731f.mp3"
           },
           {
             "speaker": "Man",
-            "text": "It has three bedrooms, so it sleeps six people comfortably."
+            "text": "It has three bedrooms, so it sleeps six people comfortably.",
+            "audio": "listening/audio/c4fae89ab83efe1e34005d263b5991b1.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Great. And what's the cost?"
+            "text": "Great. And what's the cost?",
+            "audio": "listening/audio/2ebf84eaffb6660a9f199f7d15e7aef5.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The price is five hundred and sixty pounds per week during that period."
+            "text": "The price is five hundred and sixty pounds per week during that period.",
+            "audio": "listening/audio/c6ad50db6cbfc6846c2683cc3c2bbbf9.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Okay, that's within our budget. Do you need a deposit?"
+            "text": "Okay, that's within our budget. Do you need a deposit?",
+            "audio": "listening/audio/886b932f8dfb8b5f2a7ae133efd06083.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Yes, we ask for a deposit of seventy-five pounds, which is fully refundable when you leave."
+            "text": "Yes, we ask for a deposit of seventy-five pounds, which is fully refundable when you leave.",
+            "audio": "listening/audio/69fc2a7fb8321d9cf1c7c72e3a9359dd.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Fine. Is there anywhere to park? We'll be driving down."
+            "text": "Fine. Is there anywhere to park? We'll be driving down.",
+            "audio": "listening/audio/9ddfc035ec5af1c389264659b15311c0.mp3"
           },
           {
             "speaker": "Man",
-            "text": "There's a private garage, so your car will be completely secure."
+            "text": "There's a private garage, so your car will be completely secure.",
+            "audio": "listening/audio/763648ae93cd5b902d1dee7c2b5975a1.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Even better. Which town is the cottage near?"
+            "text": "Even better. Which town is the cottage near?",
+            "audio": "listening/audio/6906af826e1e6133dde6876991a02eac.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The nearest town is Dalworth. That's spelt D-A-L-W-O-R-T-H. It's about ten minutes away by car."
+            "text": "The nearest town is Dalworth. That's spelt D-A-L-W-O-R-T-H. It's about ten minutes away by car.",
+            "audio": "listening/audio/094a4476f5170aaec471a9b511108d29.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "And is it far from the sea? The children love the beach."
+            "text": "And is it far from the sea? The children love the beach.",
+            "audio": "listening/audio/2981e6ad3265dbce83be4e05ff8cceaf.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Not at all. The beach is only two kilometres away, an easy walk."
+            "text": "Not at all. The beach is only two kilometres away, an easy walk.",
+            "audio": "listening/audio/07cbad83490d60dd7343a78c1e0e6bf4.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Wonderful. Oh, one more thing. Can we bring our dog?"
+            "text": "Wonderful. Oh, one more thing. Can we bring our dog?",
+            "audio": "listening/audio/a411a137946fdb0c06b9087827dcee3e.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Pets are welcome, but I should mention there's an extra charge for cleaning."
+            "text": "Pets are welcome, but I should mention there's an extra charge for cleaning.",
+            "audio": "listening/audio/0c7d030034d109272502137c85c2a3d1.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "That's no problem at all. Can I book it now?"
+            "text": "That's no problem at all. Can I book it now?",
+            "audio": "listening/audio/9233409cbfdc4dacc7976c4eaf778dd9.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Of course. Can I take your name, please?"
+            "text": "Of course. Can I take your name, please?",
+            "audio": "listening/audio/7913ee529ce39f48179123a1340cfe6d.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Yes, it's Helen Marsh. The surname is spelt M-A-R-S-H."
+            "text": "Yes, it's Helen Marsh. The surname is spelt M-A-R-S-H.",
+            "audio": "listening/audio/176126eca193d9af178706d6ab1b72ab.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Thank you, Ms Marsh. I'll email your confirmation this afternoon."
+            "text": "Thank you, Ms Marsh. I'll email your confirmation this afternoon.",
+            "audio": "listening/audio/bc9dfca8a6018dd27c98612d24889410.mp3"
           }
         ],
         "questions": [
@@ -259,39 +283,48 @@
         "script": [
           {
             "speaker": "Narrator",
-            "text": "Section 2. You will hear the manager of a new leisure centre giving a short talk to visitors on an open day. First you have some time to look at questions eleven to twenty."
+            "text": "Section 2. You will hear the manager of a new leisure centre giving a short talk to visitors on an open day. First you have some time to look at questions eleven to twenty.",
+            "audio": "listening/audio/cb91b5f10fcbf5be9c7d39d7fbc41032.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Good afternoon everyone, and a warm welcome to the Greenfield Leisure Centre. We're delighted to open our doors to you today. The centre took almost two years to build, and I'm pleased to say that it was paid for entirely by the local council. We did hold a few small fundraising events along the way, but the full cost of the building came from council funds."
+            "text": "Good afternoon everyone, and a warm welcome to the Greenfield Leisure Centre. We're delighted to open our doors to you today. The centre took almost two years to build, and I'm pleased to say that it was paid for entirely by the local council. We did hold a few small fundraising events along the way, but the full cost of the building came from council funds.",
+            "audio": "listening/audio/99b3634f525c105486473a1a99e98aa1.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Let me tell you about our opening hours. From Monday to Friday we open at six in the morning and close at ten at night. At weekends we open a little later, at eight, and we close at nine in the evening."
+            "text": "Let me tell you about our opening hours. From Monday to Friday we open at six in the morning and close at ten at night. At weekends we open a little later, at eight, and we close at nine in the evening.",
+            "audio": "listening/audio/dcf33b7a052dffad02f1e34df6f04015.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Membership is very reasonable too. A full adult membership normally costs thirty pounds a month. However, as a special offer, if you join before the end of this month, you'll pay just twenty pounds a month instead."
+            "text": "Membership is very reasonable too. A full adult membership normally costs thirty pounds a month. However, as a special offer, if you join before the end of this month, you'll pay just twenty pounds a month instead.",
+            "audio": "listening/audio/6e8743bfd713f9a283ae35f56afb86aa.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Now, let me help you find your way around. As you come in through the main entrance, the reception desk is straight ahead of you. The swimming pool is the large area immediately to your right as you enter, right next to the main entrance."
+            "text": "Now, let me help you find your way around. As you come in through the main entrance, the reception desk is straight ahead of you. The swimming pool is the large area immediately to your right as you enter, right next to the main entrance.",
+            "audio": "listening/audio/62f757f944eaf2d043d0e4155e56b104.mp3"
           },
           {
             "speaker": "Man",
-            "text": "If you walk past reception and continue to the far end of the corridor, you'll find the café, which looks out over the garden."
+            "text": "If you walk past reception and continue to the far end of the corridor, you'll find the café, which looks out over the garden.",
+            "audio": "listening/audio/0333db5bd0c30da629b3abd89f9059bf.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The climbing wall is one of our newest features. To reach it, go through the door immediately to the left of the reception desk, and then upstairs."
+            "text": "The climbing wall is one of our newest features. To reach it, go through the door immediately to the left of the reception desk, and then upstairs.",
+            "audio": "listening/audio/1a449ea26b94ac0ae080904b06f7d363.mp3"
           },
           {
             "speaker": "Man",
-            "text": "And for parents, the children's crèche is in the quiet corner directly behind the reception desk, well away from the noise of the gym."
+            "text": "And for parents, the children's crèche is in the quiet corner directly behind the reception desk, well away from the noise of the gym.",
+            "audio": "listening/audio/7aa8d5691c01b58248513e10aa22a253.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Finally, a few practical points. If you'd like to book any of our classes, by far the easiest way is through our website. Please also remember to bring a padlock for the lockers, because we don't provide them. And every Tuesday we run a special free session for beginners, so do come along and try something new. Thank you."
+            "text": "Finally, a few practical points. If you'd like to book any of our classes, by far the easiest way is through our website. Please also remember to bring a padlock for the lockers, because we don't provide them. And every Tuesday we run a special free session for beginners, so do come along and try something new. Thank you.",
+            "audio": "listening/audio/ae981c656fd2939ffa7b6ab24af0e43d.mp3"
           }
         ],
         "questions": [
@@ -450,87 +483,108 @@
         "script": [
           {
             "speaker": "Narrator",
-            "text": "Section 3. You will hear two geography students, Sophie and Daniel, talking to their tutor, Dr Lang, about a field project. First you have some time to look at questions twenty-one to thirty."
+            "text": "Section 3. You will hear two geography students, Sophie and Daniel, talking to their tutor, Dr Lang, about a field project. First you have some time to look at questions twenty-one to thirty.",
+            "audio": "listening/audio/47f8695afea0d3eaf04c7876f1e54618.mp3"
           },
           {
             "speaker": "Man",
-            "text": "So, Sophie, Daniel, you've chosen to study the Marden Wetland for your project. Why did you pick that particular site?"
+            "text": "So, Sophie, Daniel, you've chosen to study the Marden Wetland for your project. Why did you pick that particular site?",
+            "audio": "listening/audio/315868a8e2fd1a20967cf8fe30cad977.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Well, we did think about studying a stretch of coast, but the wetland is only a short bus ride from the university. In the end it was really the convenience that decided it for us."
+            "text": "Well, we did think about studying a stretch of coast, but the wetland is only a short bus ride from the university. In the end it was really the convenience that decided it for us.",
+            "audio": "listening/audio/1f46b9a6ce20e3696ed789212d8dd741.mp3"
           },
           {
             "speaker": "Man",
-            "text": "A sensible, practical choice. And how did your data collection go?"
+            "text": "A sensible, practical choice. And how did your data collection go?",
+            "audio": "listening/audio/c939f47c1e5ceaf936f61ccabe60a9c2.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Mostly well, but the weather caused us real trouble. It rained so heavily on our first visit that we couldn't take any water samples at all."
+            "text": "Mostly well, but the weather caused us real trouble. It rained so heavily on our first visit that we couldn't take any water samples at all.",
+            "audio": "listening/audio/929f6fdfe094d4da0575618f08ee514b.mp3"
           },
           {
             "speaker": "Man",
-            "text": "That's very common with fieldwork, I'm afraid. Now, your plan looks strong, but I think you should add a section comparing the wetland with a second site."
+            "text": "That's very common with fieldwork, I'm afraid. Now, your plan looks strong, but I think you should add a section comparing the wetland with a second site.",
+            "audio": "listening/audio/e96979350432f1fc0643244882b4fd0b.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Oh, a comparison. That honestly hadn't occurred to us."
+            "text": "Oh, a comparison. That honestly hadn't occurred to us.",
+            "audio": "listening/audio/7e0e0830545770c3e8c9aef77e824c13.mp3"
           },
           {
             "speaker": "Man",
-            "text": "It would make your whole analysis far more convincing. Trust me on that."
+            "text": "It would make your whole analysis far more convincing. Trust me on that.",
+            "audio": "listening/audio/1bd501ab1955422339894ddec95a375b.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Dr Lang, when does the finished project need to be handed in?"
+            "text": "Dr Lang, when does the finished project need to be handed in?",
+            "audio": "listening/audio/ef47906956afab8bc9945f353b197437.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The deadline is the fifth of March, though I'd strongly advise you to finish a week before that."
+            "text": "The deadline is the fifth of March, though I'd strongly advise you to finish a week before that.",
+            "audio": "listening/audio/95b8ef6ff7dd7123846cc53995845099.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Good idea. Now let's sort out who's doing what. There are several tasks. Let's start with the literature review."
+            "text": "Good idea. Now let's sort out who's doing what. There are several tasks. Let's start with the literature review.",
+            "audio": "listening/audio/38c7364651c1fe6f912b7794f4dc8550.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "I'm happy to take on the literature review. I've already tracked down most of the papers we'll need."
+            "text": "I'm happy to take on the literature review. I've already tracked down most of the papers we'll need.",
+            "audio": "listening/audio/91d0f91d3b0336305754be96104333ae.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Great. And I'll handle the water sampling, since I've used the testing kit before."
+            "text": "Great. And I'll handle the water sampling, since I've used the testing kit before.",
+            "audio": "listening/audio/c103083fd1e8539cfb8d5e2725294ed8.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "What about the bird survey? That really needs two people."
+            "text": "What about the bird survey? That really needs two people.",
+            "audio": "listening/audio/f3e2a6edb24c24bc42a08249715a3f75.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Why don't you both do the bird survey together? It's safer to be in a pair near the open water."
+            "text": "Why don't you both do the bird survey together? It's safer to be in a pair near the open water.",
+            "audio": "listening/audio/44b3b94d45414dd751a0fb7e010b45c8.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Fair enough. And someone needs to draw the maps of the site."
+            "text": "Fair enough. And someone needs to draw the maps of the site.",
+            "audio": "listening/audio/12f42d1ce4087560b92efd2b74508609.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "You're far better at that than me, Daniel, so you should do the maps."
+            "text": "You're far better at that than me, Daniel, so you should do the maps.",
+            "audio": "listening/audio/e9b1925d14975097909657ebd7c9d129.mp3"
           },
           {
             "speaker": "Man",
-            "text": "All right, I'll do the maps. And the statistics?"
+            "text": "All right, I'll do the maps. And the statistics?",
+            "audio": "listening/audio/51d158a41926e5680ec31008e6301ede.mp3"
           },
           {
             "speaker": "Man",
-            "text": "I'd suggest Sophie takes on the statistical analysis, as you did the statistics module last year."
+            "text": "I'd suggest Sophie takes on the statistical analysis, as you did the statistics module last year.",
+            "audio": "listening/audio/49a6e99e2c555b4e5d6ee0d87096c2b4.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Yes, that makes sense. I'll do the statistics."
+            "text": "Yes, that makes sense. I'll do the statistics.",
+            "audio": "listening/audio/09bc0fabed92a16481cbec351a872a9d.mp3"
           },
           {
             "speaker": "Man",
-            "text": "And finally the conclusion. I think the two of you should write the conclusion together, once you've seen all of the results."
+            "text": "And finally the conclusion. I think the two of you should write the conclusion together, once you've seen all of the results.",
+            "audio": "listening/audio/a78864c5ed69b568a0fbd36b61ed557c.mp3"
           }
         ],
         "questions": [
@@ -684,47 +738,58 @@
         "script": [
           {
             "speaker": "Narrator",
-            "text": "Section 4. You will hear part of a lecture on the history of the bicycle. First you have some time to look at questions thirty-one to forty."
+            "text": "Section 4. You will hear part of a lecture on the history of the bicycle. First you have some time to look at questions thirty-one to forty.",
+            "audio": "listening/audio/f69f2ff8a0c85e2a64f1cd53e0f19460.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Good morning. Today I want to trace the development of one of the world's most popular machines, the bicycle. The story really begins in Germany in 1817, when Baron Karl von Drais invented the very first two-wheeled riding machine."
+            "text": "Good morning. Today I want to trace the development of one of the world's most popular machines, the bicycle. The story really begins in Germany in 1817, when Baron Karl von Drais invented the very first two-wheeled riding machine.",
+            "audio": "listening/audio/68bd1a801234eac3772f588e563599e1.mp3"
           },
           {
             "speaker": "Man",
-            "text": "His invention had no pedals at all; the rider simply pushed along the ground with their feet. The frame was made almost entirely of wood, which of course made the whole thing rather heavy."
+            "text": "His invention had no pedals at all; the rider simply pushed along the ground with their feet. The frame was made almost entirely of wood, which of course made the whole thing rather heavy.",
+            "audio": "listening/audio/39f228cf00dcd3ff21719cb2d77a5974.mp3"
           },
           {
             "speaker": "Man",
-            "text": "People soon nicknamed it the hobby horse, and for a few years it became a fashionable toy among wealthy young men in the cities."
+            "text": "People soon nicknamed it the hobby horse, and for a few years it became a fashionable toy among wealthy young men in the cities.",
+            "audio": "listening/audio/f893fbd06671b0b0b115aee3fb4e7aea.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The next big step came in the 1860s, when French inventors added pedals to the front wheel, so that at last the rider didn't have to touch the ground."
+            "text": "The next big step came in the 1860s, when French inventors added pedals to the front wheel, so that at last the rider didn't have to touch the ground.",
+            "audio": "listening/audio/6516b9f87ea2851e73ab953a678ab46a.mp3"
           },
           {
             "speaker": "Man",
-            "text": "These new machines had iron-rimmed wheels and no springs, so the ride was extremely uncomfortable. That is exactly why they became widely known as the boneshaker."
+            "text": "These new machines had iron-rimmed wheels and no springs, so the ride was extremely uncomfortable. That is exactly why they became widely known as the boneshaker.",
+            "audio": "listening/audio/a16dd9073bfcf865def2985388ae6f22.mp3"
           },
           {
             "speaker": "Man",
-            "text": "In the 1870s came the famous high-wheeler, with its enormous front wheel. That large wheel allowed the rider to cover more ground with each turn of the pedals, and so it gave much greater speed."
+            "text": "In the 1870s came the famous high-wheeler, with its enormous front wheel. That large wheel allowed the rider to cover more ground with each turn of the pedals, and so it gave much greater speed.",
+            "audio": "listening/audio/1bec39e6b8e579d9e069d0d754b55158.mp3"
           },
           {
             "speaker": "Man",
-            "text": "It was, however, dangerous to ride. The real breakthrough was the so-called safety bicycle of the 1880s, which used a chain to drive the back wheel, allowing both wheels to be the same, sensible size."
+            "text": "It was, however, dangerous to ride. The real breakthrough was the so-called safety bicycle of the 1880s, which used a chain to drive the back wheel, allowing both wheels to be the same, sensible size.",
+            "audio": "listening/audio/081e5f90fb83a03bdab0eeaa7a6a8b61.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Comfort then improved dramatically in 1888, when John Dunlop invented the pneumatic tyre, which was filled with air and cushioned every bump in the road."
+            "text": "Comfort then improved dramatically in 1888, when John Dunlop invented the pneumatic tyre, which was filled with air and cushioned every bump in the road.",
+            "audio": "listening/audio/630179eadad6eb571cff7117b0ccec53.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The bicycle also had a striking social impact. For many women in particular, it offered a new sense of freedom, allowing them to travel independently for the very first time."
+            "text": "The bicycle also had a striking social impact. For many women in particular, it offered a new sense of freedom, allowing them to travel independently for the very first time.",
+            "audio": "listening/audio/81bb1246be9c645bcbd8bb4bc4624150.mp3"
           },
           {
             "speaker": "Man",
-            "text": "And today, with growing concern about the environment, more and more people are once again using bicycles for commuting to work in our crowded cities. Thank you."
+            "text": "And today, with growing concern about the environment, more and more people are once again using bicycles for commuting to work in our crowded cities. Thank you.",
+            "audio": "listening/audio/f2772351c43232e85823201e7f16d636.mp3"
           }
         ],
         "questions": [
@@ -878,99 +943,123 @@
         "script": [
           {
             "speaker": "Narrator",
-            "text": "Section 1. You will hear a telephone conversation between a man who wants to join an evening course and an administrator at a community college. First you have some time to look at questions one to ten."
+            "text": "Section 1. You will hear a telephone conversation between a man who wants to join an evening course and an administrator at a community college. First you have some time to look at questions one to ten.",
+            "audio": "listening/audio/3f8f2688ab1af070639786fb04f11bea.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Good afternoon, Riverside Community College, how can I help you?"
+            "text": "Good afternoon, Riverside Community College, how can I help you?",
+            "audio": "listening/audio/1d49223f5d187d8fd81bbc5c97de7605.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Hello. I saw an advert for one of your evening courses and I'd like a few more details, please."
+            "text": "Hello. I saw an advert for one of your evening courses and I'd like a few more details, please.",
+            "audio": "listening/audio/55edd4d104aa378a9adbe3e8033bfae1.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Of course. Which course were you interested in?"
+            "text": "Of course. Which course were you interested in?",
+            "audio": "listening/audio/68b60f4a5d7a776b4ada1120227ba5a7.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The photography one. Something for beginners, ideally."
+            "text": "The photography one. Something for beginners, ideally.",
+            "audio": "listening/audio/5914caea92d9a31ea75be61cbdccb7ad.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "That'll be our Landscape Photography course. It's designed especially for complete beginners."
+            "text": "That'll be our Landscape Photography course. It's designed especially for complete beginners.",
+            "audio": "listening/audio/0070d2600c5477fafe3a019512b25a09.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Landscape Photography, perfect. Which day of the week is it on?"
+            "text": "Landscape Photography, perfect. Which day of the week is it on?",
+            "audio": "listening/audio/658f9363a22c3925f77783e22389d395.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Classes are held every Thursday evening throughout the term."
+            "text": "Classes are held every Thursday evening throughout the term.",
+            "audio": "listening/audio/4411d4038f50bda91e5323d1fe2482fc.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Thursdays are fine for me. And what time does it start?"
+            "text": "Thursdays are fine for me. And what time does it start?",
+            "audio": "listening/audio/14fffac1fb355180ae525b4e4ef7f7ac.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "It starts at seven thirty, and each class runs for two hours."
+            "text": "It starts at seven thirty, and each class runs for two hours.",
+            "audio": "listening/audio/f632d5612185c79ea6d614b3f90e001f.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Great. How many weeks does the course last?"
+            "text": "Great. How many weeks does the course last?",
+            "audio": "listening/audio/ca991a8ec3e3e691fbbf684d1b2d9b37.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "It runs for eight weeks in total, so it finishes just before the holidays."
+            "text": "It runs for eight weeks in total, so it finishes just before the holidays.",
+            "audio": "listening/audio/bdd4b937a9abe8c07f9b5c1b4f0c9774.mp3"
           },
           {
             "speaker": "Man",
-            "text": "And whereabouts are the classes held?"
+            "text": "And whereabouts are the classes held?",
+            "audio": "listening/audio/599cff2d55ee9b996e2bd0746fa247c6.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "They take place in the art studio, which is on the first floor of the main building."
+            "text": "They take place in the art studio, which is on the first floor of the main building.",
+            "audio": "listening/audio/27793d4377efb453b34599ea4dc77267.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The art studio, got it. And how much does the course cost?"
+            "text": "The art studio, got it. And how much does the course cost?",
+            "audio": "listening/audio/8e187e9a5566fc338f9a395ca792505f.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "The full course costs one hundred and twenty pounds, and that includes all your materials."
+            "text": "The full course costs one hundred and twenty pounds, and that includes all your materials.",
+            "audio": "listening/audio/1c0ffd5df7009d4aceb1b06de7fe95d2.mp3"
           },
           {
             "speaker": "Man",
-            "text": "That's reasonable. Could you tell me who the tutor is?"
+            "text": "That's reasonable. Could you tell me who the tutor is?",
+            "audio": "listening/audio/e10c5190973818dada9dd3b3e7ac7386.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Yes, the tutor is Daniel Okafor. That's O-K-A-F-O-R."
+            "text": "Yes, the tutor is Daniel Okafor. That's O-K-A-F-O-R.",
+            "audio": "listening/audio/c0fea7462fa5ca36757eb563642ab3a0.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Thank you. Is there anything I need to bring with me?"
+            "text": "Thank you. Is there anything I need to bring with me?",
+            "audio": "listening/audio/f89ea878a7e440ac9e3d549490ac407d.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "You'll need to bring your own tripod, but we provide everything else, including the cameras if you don't have one."
+            "text": "You'll need to bring your own tripod, but we provide everything else, including the cameras if you don't have one.",
+            "audio": "listening/audio/1658dc45bfaf72e34ddb36f7902460b4.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Good to know. Is there any sort of discount available?"
+            "text": "Good to know. Is there any sort of discount available?",
+            "audio": "listening/audio/fc3b891623152337f66e1dd0ec73d179.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Yes, we offer a ten per cent discount for students with a valid college card."
+            "text": "Yes, we offer a ten per cent discount for students with a valid college card.",
+            "audio": "listening/audio/ec3f4a8497bf2f4cd5cd41cdc8d90e06.mp3"
           },
           {
             "speaker": "Man",
-            "text": "And when's the last day to sign up?"
+            "text": "And when's the last day to sign up?",
+            "audio": "listening/audio/c637bf7918c53a8caa24b8508cf6ec1c.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Please register by the twentieth of September. After that the places usually fill up."
+            "text": "Please register by the twentieth of September. After that the places usually fill up.",
+            "audio": "listening/audio/2a65e0976138e70ada90acb1e2420075.mp3"
           }
         ],
         "questions": [
@@ -1125,39 +1214,48 @@
         "script": [
           {
             "speaker": "Narrator",
-            "text": "Section 2. You will hear the head gardener giving a welcome talk to visitors at a botanical garden. First you have some time to look at questions eleven to twenty."
+            "text": "Section 2. You will hear the head gardener giving a welcome talk to visitors at a botanical garden. First you have some time to look at questions eleven to twenty.",
+            "audio": "listening/audio/cc71a63b4c1f8922d492cffcee9675b1.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Hello everyone, and a very warm welcome to Ferndale Botanical Gardens. The gardens first opened to the public in 1923, and this year we're proudly celebrating our hundredth anniversary."
+            "text": "Hello everyone, and a very warm welcome to Ferndale Botanical Gardens. The gardens first opened to the public in 1923, and this year we're proudly celebrating our hundredth anniversary.",
+            "audio": "listening/audio/1146b40b1617e381c695514bd3306ba9.mp3"
           },
           {
             "speaker": "Man",
-            "text": "We cover a large site, about forty hectares in total, so I'd strongly recommend picking up a free map at the entrance before you set off."
+            "text": "We cover a large site, about forty hectares in total, so I'd strongly recommend picking up a free map at the entrance before you set off.",
+            "audio": "listening/audio/50cb2eb0b9a68dca5dcf7557d21876a5.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Our most famous attraction is without doubt the tropical glasshouse, which contains over three thousand species of plants from every corner of the globe."
+            "text": "Our most famous attraction is without doubt the tropical glasshouse, which contains over three thousand species of plants from every corner of the globe.",
+            "audio": "listening/audio/346960807f98d391bcbfcf365f7f564b.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Now let me help you find your way around. From where we're standing at the main gate, the path splits into two. If you take the path to the right, the tropical glasshouse is the very first building you'll reach."
+            "text": "Now let me help you find your way around. From where we're standing at the main gate, the path splits into two. If you take the path to the right, the tropical glasshouse is the very first building you'll reach.",
+            "audio": "listening/audio/58628b000da3510ae4f93c6d7ed1c977.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Just beyond the glasshouse, tucked away in the far corner, you'll find the rose garden, which is at its best in June."
+            "text": "Just beyond the glasshouse, tucked away in the far corner, you'll find the rose garden, which is at its best in June.",
+            "audio": "listening/audio/b0305d08121884d25246eb58341e04f2.mp3"
           },
           {
             "speaker": "Man",
-            "text": "If instead you take the left-hand path, you'll come to the lake, which sits right in the centre of the gardens."
+            "text": "If instead you take the left-hand path, you'll come to the lake, which sits right in the centre of the gardens.",
+            "audio": "listening/audio/04d7399e48a98918f050380fe0be0e56.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The tea room is next to the lake, on the near side as you approach it from the main gate, so it's easy to find."
+            "text": "The tea room is next to the lake, on the near side as you approach it from the main gate, so it's easy to find.",
+            "audio": "listening/audio/76eeb59cd290a60d98cbb3f455fb47b5.mp3"
           },
           {
             "speaker": "Man",
-            "text": "A few final reminders. Entry to the gardens is completely free, although we do ask visitors for a small donation to help with the upkeep. If you get peckish, the tea room sells delicious homemade cakes. And please don't pick any of the flowers, but you are very welcome to take photographs anywhere in the grounds. Enjoy your day."
+            "text": "A few final reminders. Entry to the gardens is completely free, although we do ask visitors for a small donation to help with the upkeep. If you get peckish, the tea room sells delicious homemade cakes. And please don't pick any of the flowers, but you are very welcome to take photographs anywhere in the grounds. Enjoy your day.",
+            "audio": "listening/audio/f59ed637ebc70565dffa3fa5dd4a4a3a.mp3"
           }
         ],
         "questions": [
@@ -1324,87 +1422,108 @@
         "script": [
           {
             "speaker": "Narrator",
-            "text": "Section 3. You will hear two business students, Priya and Liam, discussing their group presentation with their tutor, Dr Shaw. First you have some time to look at questions twenty-one to thirty."
+            "text": "Section 3. You will hear two business students, Priya and Liam, discussing their group presentation with their tutor, Dr Shaw. First you have some time to look at questions twenty-one to thirty.",
+            "audio": "listening/audio/b31720fbc8d43feb7e61e43962467bab.mp3"
           },
           {
             "speaker": "Man",
-            "text": "So you've decided to present on sustainable packaging. What made you choose that particular topic?"
+            "text": "So you've decided to present on sustainable packaging. What made you choose that particular topic?",
+            "audio": "listening/audio/3421cbd1c5a4bc412ee204b02753bbd7.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Honestly, the main reason was that there's a huge amount of recent data available, so we knew we'd have plenty of solid evidence to work with."
+            "text": "Honestly, the main reason was that there's a huge amount of recent data available, so we knew we'd have plenty of solid evidence to work with.",
+            "audio": "listening/audio/916be688b462c33dbbb3b011456cbef9.mp3"
           },
           {
             "speaker": "Man",
-            "text": "A very practical reason. And what did you find most surprising in your research?"
+            "text": "A very practical reason. And what did you find most surprising in your research?",
+            "audio": "listening/audio/988650dd0d0d01966807c9b474a8754f.mp3"
           },
           {
             "speaker": "Man",
-            "text": "I think the biggest surprise for me was the cost. Switching to recyclable materials turned out to be far more expensive than either of us had expected."
+            "text": "I think the biggest surprise for me was the cost. Switching to recyclable materials turned out to be far more expensive than either of us had expected.",
+            "audio": "listening/audio/10120f62cb86a5747e3064a2a34b1e6f.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Yes, that catches a lot of businesses out. So what's been the main difficulty for you so far?"
+            "text": "Yes, that catches a lot of businesses out. So what's been the main difficulty for you so far?",
+            "audio": "listening/audio/82a7230445ed22f038c2bf6e4047d7f3.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Definitely getting real figures out of companies. Most of the firms we approached simply wouldn't share any numbers with us."
+            "text": "Definitely getting real figures out of companies. Most of the firms we approached simply wouldn't share any numbers with us.",
+            "audio": "listening/audio/62184be0a6069cc967153760772b6031.mp3"
           },
           {
             "speaker": "Man",
-            "text": "In that case, focus on the few case studies you do have. Now, about the length. How long were you planning to speak for?"
+            "text": "In that case, focus on the few case studies you do have. Now, about the length. How long were you planning to speak for?",
+            "audio": "listening/audio/a5d05d2427f7406a1736be57d76589cb.mp3"
           },
           {
             "speaker": "Man",
-            "text": "We'd thought about twenty minutes each."
+            "text": "We'd thought about twenty minutes each.",
+            "audio": "listening/audio/bd824f70a711c43a19d3a388cbb00879.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Oh, that's far too long. I'd keep the whole presentation to twenty minutes in total, including questions."
+            "text": "Oh, that's far too long. I'd keep the whole presentation to twenty minutes in total, including questions.",
+            "audio": "listening/audio/36579064b8df4430a767a06a99ae85fe.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Understood. And when exactly are we presenting?"
+            "text": "Understood. And when exactly are we presenting?",
+            "audio": "listening/audio/e744773f9368f78cd9a925f040208983.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Your slot is on the twelfth of February, in the afternoon."
+            "text": "Your slot is on the twelfth of February, in the afternoon.",
+            "audio": "listening/audio/5f36eb2e2d28286a609415c3d46fbd51.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Right, let's divide up the slides. Who'll take the introduction?"
+            "text": "Right, let's divide up the slides. Who'll take the introduction?",
+            "audio": "listening/audio/5af92f788e2659b06f255b8e8e57c373.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "I'll do the introduction, since I've already drafted most of it."
+            "text": "I'll do the introduction, since I've already drafted most of it.",
+            "audio": "listening/audio/920325f11a8da98e029476a3c45ed4b5.mp3"
           },
           {
             "speaker": "Man",
-            "text": "And I'll take the market research section, because I collected most of that data myself."
+            "text": "And I'll take the market research section, because I collected most of that data myself.",
+            "audio": "listening/audio/1489881572abb480766af4c26b1b7444.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Good. What about the case study? That's quite a big piece."
+            "text": "Good. What about the case study? That's quite a big piece.",
+            "audio": "listening/audio/7964e154ea7de2f44fff6ccc3c102060.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Actually, I have some very useful material for the case study, so why don't you leave that one to me."
+            "text": "Actually, I have some very useful material for the case study, so why don't you leave that one to me.",
+            "audio": "listening/audio/d9d8a9d431b1ae2644d1546130d9fbdd.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Thank you, that's a relief. Then there's the budget section to think about."
+            "text": "Thank you, that's a relief. Then there's the budget section to think about.",
+            "audio": "listening/audio/9da1142e90d46f91da40e8fc9ad7122b.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "You're much better with numbers than I am, Liam, so you should take the budget as well."
+            "text": "You're much better with numbers than I am, Liam, so you should take the budget as well.",
+            "audio": "listening/audio/9daac12b9c556527dd34ff2bef771605.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Fair enough, I'll do the budget. And the recommendations at the end?"
+            "text": "Fair enough, I'll do the budget. And the recommendations at the end?",
+            "audio": "listening/audio/7f2a75c1551925abeea093673dc5416f.mp3"
           },
           {
             "speaker": "Man",
-            "text": "I think the two of you should prepare the final recommendations together, as a team."
+            "text": "I think the two of you should prepare the final recommendations together, as a team.",
+            "audio": "listening/audio/79650400b1399eca5f9acea4a5ebb80c.mp3"
           }
         ],
         "questions": [
@@ -1563,47 +1682,58 @@
         "script": [
           {
             "speaker": "Narrator",
-            "text": "Section 4. You will hear part of a lecture on the history of coffee. First you have some time to look at questions thirty-one to forty."
+            "text": "Section 4. You will hear part of a lecture on the history of coffee. First you have some time to look at questions thirty-one to forty.",
+            "audio": "listening/audio/ec9c35f057912985f6d83d93b3c0c579.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Today we'll look at the remarkable journey of coffee, from a wild plant to a global drink. Most historians agree that the coffee plant originally grew wild in Ethiopia, high up in the forests."
+            "text": "Today we'll look at the remarkable journey of coffee, from a wild plant to a global drink. Most historians agree that the coffee plant originally grew wild in Ethiopia, high up in the forests.",
+            "audio": "listening/audio/49b540988d8184a58155ca28469e49f5.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "There's a well-known legend about a young goat herder named Kaldi, who is said to have noticed that his goats became unusually lively after eating the bright red berries."
+            "text": "There's a well-known legend about a young goat herder named Kaldi, who is said to have noticed that his goats became unusually lively after eating the bright red berries.",
+            "audio": "listening/audio/c4e5908978e3db2a1605447d0509d350.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Whatever the truth of that charming story, we know that coffee was first cultivated as a proper crop in Yemen, back in the fifteenth century."
+            "text": "Whatever the truth of that charming story, we know that coffee was first cultivated as a proper crop in Yemen, back in the fifteenth century.",
+            "audio": "listening/audio/6a77cc0b0b48c2d956c52e852bb3c366.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "From there, the beans were exported across the world through the port of Mocha, a name that is of course still strongly linked with coffee today."
+            "text": "From there, the beans were exported across the world through the port of Mocha, a name that is of course still strongly linked with coffee today.",
+            "audio": "listening/audio/49354246af14b4168c4499652ed7140e.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Coffee reached Europe in the seventeenth century, and at first a good many people viewed the strange dark drink with real suspicion."
+            "text": "Coffee reached Europe in the seventeenth century, and at first a good many people viewed the strange dark drink with real suspicion.",
+            "audio": "listening/audio/755f0e8457d547b01889b5f0013f54ed.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "In England, the very first coffee house opened in Oxford, and others quickly followed in London and beyond."
+            "text": "In England, the very first coffee house opened in Oxford, and others quickly followed in London and beyond.",
+            "audio": "listening/audio/10e4276c506ed167a2432c07946d63af.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "These coffee houses soon became lively centres of discussion and learning. In fact, they were often nicknamed penny universities, because for the price of a single cup you could sit and join in intelligent conversation."
+            "text": "These coffee houses soon became lively centres of discussion and learning. In fact, they were often nicknamed penny universities, because for the price of a single cup you could sit and join in intelligent conversation.",
+            "audio": "listening/audio/be34478f6594dc5d971ae7954fcfe423.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "As worldwide demand grew, production gradually spread to the Americas. By the nineteenth century, Brazil had become the world's largest producer of coffee, a position it still holds to this day."
+            "text": "As worldwide demand grew, production gradually spread to the Americas. By the nineteenth century, Brazil had become the world's largest producer of coffee, a position it still holds to this day.",
+            "audio": "listening/audio/11ba1700b9966835530863dcdfcb0318.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "The reason for coffee's enormous popularity is largely a chemical one. It contains caffeine, which acts as a stimulant and helps people to feel more awake and alert."
+            "text": "The reason for coffee's enormous popularity is largely a chemical one. It contains caffeine, which acts as a stimulant and helps people to feel more awake and alert.",
+            "audio": "listening/audio/2a36517ea60aaf8b64ec305e6f33df6d.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "And its commercial importance is hard to overstate. In terms of global trade, coffee is today second only to oil among the world's most valuable traded commodities. Thank you."
+            "text": "And its commercial importance is hard to overstate. In terms of global trade, coffee is today second only to oil among the world's most valuable traded commodities. Thank you.",
+            "audio": "listening/audio/4085cb1a06bf2964b82be1e59c8fa365.mp3"
           }
         ],
         "questions": [
@@ -1756,99 +1886,123 @@
         "script": [
           {
             "speaker": "Man",
-            "text": "Good morning, Riverside Pottery Studio, how can I help?"
+            "text": "Good morning, Riverside Pottery Studio, how can I help?",
+            "audio": "listening/audio/f7513ca440d0e501a328d13c0f96209a.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Hi there. I'd like to join one of your classes. I work during the day, so I'm after an evening course if you have one."
+            "text": "Hi there. I'd like to join one of your classes. I work during the day, so I'm after an evening course if you have one.",
+            "audio": "listening/audio/b894dd02d688cc94bec37fda89b53442.mp3"
           },
           {
             "speaker": "Man",
-            "text": "We do. Our evening pottery course runs on Tuesdays, and it's perfect for beginners."
+            "text": "We do. Our evening pottery course runs on Tuesdays, and it's perfect for beginners.",
+            "audio": "listening/audio/735cbca74656b534f4812adcf4d38fdb.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "That sounds ideal. When does the next one begin?"
+            "text": "That sounds ideal. When does the next one begin?",
+            "audio": "listening/audio/be9b2621c88da6403d76e23ac859c1b8.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The next course starts on the fourteenth of March."
+            "text": "The next course starts on the fourteenth of March.",
+            "audio": "listening/audio/f8258dd865d42cf421778d0f955ab31c.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Great. And how many weeks does it last?"
+            "text": "Great. And how many weeks does it last?",
+            "audio": "listening/audio/a64682c8b6c9c013264051aa0df8212a.mp3"
           },
           {
             "speaker": "Man",
-            "text": "It runs for eight weeks in total, one session each week."
+            "text": "It runs for eight weeks in total, one session each week.",
+            "audio": "listening/audio/15f7b19efdaa5ad2d2ffc6a367ae7202.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Okay. Could you tell me the cost?"
+            "text": "Okay. Could you tell me the cost?",
+            "audio": "listening/audio/aff145ac003bc0f48e330a46b2e812d4.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Each session costs twelve pounds, so that's ninety-six pounds for the whole course."
+            "text": "Each session costs twelve pounds, so that's ninety-six pounds for the whole course.",
+            "audio": "listening/audio/7c6ecddb0180f856eb29ec731c577b13.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Right. Do I need to buy my own clay and materials?"
+            "text": "Right. Do I need to buy my own clay and materials?",
+            "audio": "listening/audio/3c6672c5ea8b10d67ca7dad9fd92dbeb.mp3"
           },
           {
             "speaker": "Man",
-            "text": "No, all the clay is included in the price, and so are the glazes."
+            "text": "No, all the clay is included in the price, and so are the glazes.",
+            "audio": "listening/audio/ce853faefd8bfbc7ac09f22ed8b4172e.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Lovely. Is there anything I should bring along?"
+            "text": "Lovely. Is there anything I should bring along?",
+            "audio": "listening/audio/f11fc7ddb7f5c4bc59696ee3a552d47e.mp3"
           },
           {
             "speaker": "Man",
-            "text": "You don't need to bring much, just an apron to protect your clothes."
+            "text": "You don't need to bring much, just an apron to protect your clothes.",
+            "audio": "listening/audio/09fb0b6d85ec7720c932efe2c0dc28d3.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "No problem. And where exactly is the class held?"
+            "text": "No problem. And where exactly is the class held?",
+            "audio": "listening/audio/0635875a05c8db8ce5c629b48a76d06c.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The class is held in Studio B, which is upstairs on the first floor."
+            "text": "The class is held in Studio B, which is upstairs on the first floor.",
+            "audio": "listening/audio/fc551af27b1f998ed316c78b5386eeb1.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Perfect. Shall I give you my details to book a place?"
+            "text": "Perfect. Shall I give you my details to book a place?",
+            "audio": "listening/audio/0e5453d746a16a85ef603ac65ee5f323.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Yes please. What's your name?"
+            "text": "Yes please. What's your name?",
+            "audio": "listening/audio/5d7505787111eb006a7169f0373a0a4e.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "It's Mariana Oliveira. The surname is O-L-I-V-E-I-R-A."
+            "text": "It's Mariana Oliveira. The surname is O-L-I-V-E-I-R-A.",
+            "audio": "listening/audio/17dbacc5e9210f8045ec489814b93086.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Thank you. And how would you like to pay?"
+            "text": "Thank you. And how would you like to pay?",
+            "audio": "listening/audio/1889341e4052605ba9d3b3e73ffae3be.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Can I pay by card?"
+            "text": "Can I pay by card?",
+            "audio": "listening/audio/f642479b0c33f91cade05ae168c389af.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Yes, you can pay by card when you arrive for the first session."
+            "text": "Yes, you can pay by card when you arrive for the first session.",
+            "audio": "listening/audio/9f54e09742e082dd459d8114f9f613a5.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Wonderful. One last thing — are there any discounts?"
+            "text": "Wonderful. One last thing — are there any discounts?",
+            "audio": "listening/audio/5cbccbfd6779ad185d549bab108df64e.mp3"
           },
           {
             "speaker": "Man",
-            "text": "There's a ten per cent discount for students, if that applies to you."
+            "text": "There's a ten per cent discount for students, if that applies to you.",
+            "audio": "listening/audio/3c40ad01324757df2fc2eada94cdf30c.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "It does, actually. That's brilliant. Thank you so much."
+            "text": "It does, actually. That's brilliant. Thank you so much.",
+            "audio": "listening/audio/037550dfc4e8f555d670db1422a5fa31.mp3"
           }
         ],
         "questions": [
@@ -1997,47 +2151,58 @@
         "script": [
           {
             "speaker": "Woman",
-            "text": "Welcome everyone to Elmwood Community Garden. I'm Sue, the volunteer coordinator, and I'll explain how everything works before we head outside."
+            "text": "Welcome everyone to Elmwood Community Garden. I'm Sue, the volunteer coordinator, and I'll explain how everything works before we head outside.",
+            "audio": "listening/audio/9f61f9db07595dfb132ceab2d18813e6.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "First, the good news: the garden is open to volunteers every day of the week, from eight in the morning until dusk."
+            "text": "First, the good news: the garden is open to volunteers every day of the week, from eight in the morning until dusk.",
+            "audio": "listening/audio/3ff4989921fb93fc771655de19e41464.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Before you can start, every new volunteer needs to sign a membership form at the office. It only takes a minute."
+            "text": "Before you can start, every new volunteer needs to sign a membership form at the office. It only takes a minute.",
+            "audio": "listening/audio/63d3232c58ec68eeadfe2cb5adbe784d.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "A quick word on what to wear. Wear sturdy boots, as the ground can be muddy, especially after rain."
+            "text": "A quick word on what to wear. Wear sturdy boots, as the ground can be muddy, especially after rain.",
+            "audio": "listening/audio/0affa67626380097222d3620a6fb8aa1.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "You can leave your personal bags in the lockers by the entrance, so you don't have to carry them around while you work."
+            "text": "You can leave your personal bags in the lockers by the entrance, so you don't have to carry them around while you work.",
+            "audio": "listening/audio/504166049b053462719b09d6376adc41.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Now let me take you through the layout on this plan. As you come through the main gate, the tool shed is immediately on your right."
+            "text": "Now let me take you through the layout on this plan. As you come through the main gate, the tool shed is immediately on your right.",
+            "audio": "listening/audio/ac88f47b9ddaafd75dc19541414b01d0.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "If you follow the main path all the way to the far end, the greenhouse is in the back left corner, where we start our seedlings."
+            "text": "If you follow the main path all the way to the far end, the greenhouse is in the back left corner, where we start our seedlings.",
+            "audio": "listening/audio/6cd8803bf644d641ed9d2ec2ee4a9a21.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "The wildlife pond is in the bottom right of the plan, and it's fenced off for safety, so please keep children away from it."
+            "text": "The wildlife pond is in the bottom right of the plan, and it's fenced off for safety, so please keep children away from it.",
+            "audio": "listening/audio/c17d59af42cb7b0ad70e3eea7c84bce9.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "The compost bins are halfway along the path on the left, next to the water tap, which is handy for rinsing your tools."
+            "text": "The compost bins are halfway along the path on the left, next to the water tap, which is handy for rinsing your tools.",
+            "audio": "listening/audio/4cb628363f64bf33446663fd388e00ed.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Most of what we grow is donated to a local food bank, so your work really does help the community."
+            "text": "Most of what we grow is donated to a local food bank, so your work really does help the community.",
+            "audio": "listening/audio/6c3dee60be0317a376c544860fe594f3.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Finally, do put the date in your diary: our next big event is a plant sale on the last Saturday of the month, and we'd love your help."
+            "text": "Finally, do put the date in your diary: our next big event is a plant sale on the last Saturday of the month, and we'd love your help.",
+            "audio": "listening/audio/023c65716a601278ac10859216702605.mp3"
           }
         ],
         "questions": [
@@ -2204,63 +2369,78 @@
         "script": [
           {
             "speaker": "Tutor",
-            "text": "So, Maya and Tom, you're looking at honeybee communication for your project. Where have you got to?"
+            "text": "So, Maya and Tom, you're looking at honeybee communication for your project. Where have you got to?",
+            "audio": "listening/audio/04ef2f963a0abd90bb1ff4d41049ddb4.mp3"
           },
           {
             "speaker": "Maya",
-            "text": "We've been reading about the waggle dance. I didn't realise bees could pass on such precise information."
+            "text": "We've been reading about the waggle dance. I didn't realise bees could pass on such precise information.",
+            "audio": "listening/audio/ed3447605503da9a18f20241316d1d9c.mp3"
           },
           {
             "speaker": "Tom",
-            "text": "Yeah. The amazing thing is that a returning forager can tell the others exactly where the food is."
+            "text": "Yeah. The amazing thing is that a returning forager can tell the others exactly where the food is.",
+            "audio": "listening/audio/a465b4f7670c268f3d8b5c0464523f70.mp3"
           },
           {
             "speaker": "Maya",
-            "text": "The direction is shown by the angle of the dance relative to straight up, which stands for the direction of the sun."
+            "text": "The direction is shown by the angle of the dance relative to straight up, which stands for the direction of the sun.",
+            "audio": "listening/audio/572d25d86d10616ac04f68d9930589a2.mp3"
           },
           {
             "speaker": "Tom",
-            "text": "And distance comes from how long the waggle run lasts — the longer the run, the further away the food."
+            "text": "And distance comes from how long the waggle run lasts — the longer the run, the further away the food.",
+            "audio": "listening/audio/fb5b1224fdea32d1074e6b4676671480.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "That's right. And remember it was Karl von Frisch who first worked out what the dance meant, back in the twentieth century."
+            "text": "That's right. And remember it was Karl von Frisch who first worked out what the dance meant, back in the twentieth century.",
+            "audio": "listening/audio/6cda7dbb5a6b32f3438a529182e0c34b.mp3"
           },
           {
             "speaker": "Maya",
-            "text": "We found that interesting. More recent studies suggest the dance isn't silent — the bees also produce sound vibrations that nearby workers pick up."
+            "text": "We found that interesting. More recent studies suggest the dance isn't silent — the bees also produce sound vibrations that nearby workers pick up.",
+            "audio": "listening/audio/10b3cdce683df48f01774c68fab3bc85.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Good. Now, let's divide up the work. Who's doing what?"
+            "text": "Good. Now, let's divide up the work. Who's doing what?",
+            "audio": "listening/audio/131419c011f4a1c4488a153a7b0ae3bc.mp3"
           },
           {
             "speaker": "Maya",
-            "text": "I'll write the introduction and the history of von Frisch's experiments."
+            "text": "I'll write the introduction and the history of von Frisch's experiments.",
+            "audio": "listening/audio/e16ffce7e954a38943f55849fe6d040f.mp3"
           },
           {
             "speaker": "Tom",
-            "text": "I can build the model of a hive to demonstrate the dance in the presentation."
+            "text": "I can build the model of a hive to demonstrate the dance in the presentation.",
+            "audio": "listening/audio/d969db3c0cf7b0c4703d035866c916e6.mp3"
           },
           {
             "speaker": "Maya",
-            "text": "Tom, could you also record the video of real bees at the local apiary?"
+            "text": "Tom, could you also record the video of real bees at the local apiary?",
+            "audio": "listening/audio/9eba810b85a33a8ac5f2aa30a0c79b2a.mp3"
           },
           {
             "speaker": "Tom",
-            "text": "Sure, I'll film the bees as well — I don't mind doing both."
+            "text": "Sure, I'll film the bees as well — I don't mind doing both.",
+            "audio": "listening/audio/a5e0553c727ac6abec6e83ab0f0770bd.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "In that case, I'll book the apiary visit for you and sort out the permissions."
+            "text": "In that case, I'll book the apiary visit for you and sort out the permissions.",
+            "audio": "listening/audio/209dacb839182d88ed90e52604d2a9fb.mp3"
           },
           {
             "speaker": "Maya",
-            "text": "And I think you should review our statistics section too, if that's okay."
+            "text": "And I think you should review our statistics section too, if that's okay.",
+            "audio": "listening/audio/f8d63745f20121a42d4b893ee09258e4.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Yes, I'll check your data analysis before you submit. Leave that with me."
+            "text": "Yes, I'll check your data analysis before you submit. Leave that with me.",
+            "audio": "listening/audio/efbf9a3d2fadb8d033d62e4712c1e9c0.mp3"
           }
         ],
         "questions": [
@@ -2414,43 +2594,53 @@
         "script": [
           {
             "speaker": "Lecturer",
-            "text": "Today I want to introduce you to coral reefs, one of the richest ecosystems on the planet."
+            "text": "Today I want to introduce you to coral reefs, one of the richest ecosystems on the planet.",
+            "audio": "listening/audio/f30d493e1d70ce7f19d35d0cefca5298.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Although they look like rocks or plants, corals are in fact colonies of tiny animals called polyps."
+            "text": "Although they look like rocks or plants, corals are in fact colonies of tiny animals called polyps.",
+            "audio": "listening/audio/e3f22288ec565814bfdfa0a4bfb4de6e.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Each polyp builds a hard skeleton made of calcium carbonate, and over time these skeletons form the reef."
+            "text": "Each polyp builds a hard skeleton made of calcium carbonate, and over time these skeletons form the reef.",
+            "audio": "listening/audio/06afc56ed5edbb4526a51ae87f4856ed.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Living inside the coral tissue are microscopic algae known as zooxanthellae, which provide the coral with food through photosynthesis."
+            "text": "Living inside the coral tissue are microscopic algae known as zooxanthellae, which provide the coral with food through photosynthesis.",
+            "audio": "listening/audio/c460eb6cf362ae97618cacb5922da629.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "This partnership is delicate. When the water gets too warm, the coral expels these algae and turns completely white, a process we call bleaching."
+            "text": "This partnership is delicate. When the water gets too warm, the coral expels these algae and turns completely white, a process we call bleaching.",
+            "audio": "listening/audio/ba02c2338a4b630f98b1707749106bb0.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Reefs are astonishingly important. Although reefs cover less than one per cent of the ocean floor, they support around a quarter of all marine species."
+            "text": "Reefs are astonishingly important. Although reefs cover less than one per cent of the ocean floor, they support around a quarter of all marine species.",
+            "audio": "listening/audio/5ae3247101af4c1c510983d0bf320ba2.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "The largest reef system of all is the Great Barrier Reef, off the coast of Australia, stretching over two thousand kilometres."
+            "text": "The largest reef system of all is the Great Barrier Reef, off the coast of Australia, stretching over two thousand kilometres.",
+            "audio": "listening/audio/e2ab01d8a9c8149b78b236e15f4a73a5.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Sadly, reefs are under pressure. The biggest threat today is rising ocean temperature, driven by climate change."
+            "text": "Sadly, reefs are under pressure. The biggest threat today is rising ocean temperature, driven by climate change.",
+            "audio": "listening/audio/7457ea7b0edc411049ca437a18196aa1.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "A second problem is ocean acidification, as seawater absorbs more carbon dioxide and becomes more acidic, which weakens the coral skeletons."
+            "text": "A second problem is ocean acidification, as seawater absorbs more carbon dioxide and becomes more acidic, which weakens the coral skeletons.",
+            "audio": "listening/audio/8251211b088d5d73b8c11bab674eee8c.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "But there is hope. Scientists are now growing new coral in underwater nurseries and then transplanting it onto damaged reefs."
+            "text": "But there is hope. Scientists are now growing new coral in underwater nurseries and then transplanting it onto damaged reefs.",
+            "audio": "listening/audio/e788ea7b98a5ca4343548b148c36afb7.mp3"
           }
         ],
         "questions": [
@@ -2590,87 +2780,108 @@
         "script": [
           {
             "speaker": "Woman",
-            "text": "Hello, Happy Paws Pet Services, how can I help?"
+            "text": "Hello, Happy Paws Pet Services, how can I help?",
+            "audio": "listening/audio/25f4500a51b6d0e103f02425854b79b2.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Hi, I'm looking for someone to walk my dogs while I'm at work."
+            "text": "Hi, I'm looking for someone to walk my dogs while I'm at work.",
+            "audio": "listening/audio/d06252d79bc7f50fcb44960eced260a1.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Of course, we offer dog walking. How many dogs do you have?"
+            "text": "Of course, we offer dog walking. How many dogs do you have?",
+            "audio": "listening/audio/815735eba09ec57b655026f15a09b7c7.mp3"
           },
           {
             "speaker": "Man",
-            "text": "I've got two dogs."
+            "text": "I've got two dogs.",
+            "audio": "listening/audio/344ec9cd4a2321e4ce89ce8ab90e305b.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "And what breed are they?"
+            "text": "And what breed are they?",
+            "audio": "listening/audio/4b1c919cebd173e32e9d6ab140682014.mp3"
           },
           {
             "speaker": "Man",
-            "text": "They're both Labradors, very friendly and used to other dogs."
+            "text": "They're both Labradors, very friendly and used to other dogs.",
+            "audio": "listening/audio/f958005d00b7445ee15313ffd514c2df.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Lovely. How long would you like each walk to be?"
+            "text": "Lovely. How long would you like each walk to be?",
+            "audio": "listening/audio/9a242c46f531f908ab274819dafa0d36.mp3"
           },
           {
             "speaker": "Man",
-            "text": "About forty-five minutes would be ideal — they've got a lot of energy."
+            "text": "About forty-five minutes would be ideal — they've got a lot of energy.",
+            "audio": "listening/audio/5cd33dcb1e679201233d3efeee1a31b3.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "No problem. And how many days a week do you need us?"
+            "text": "No problem. And how many days a week do you need us?",
+            "audio": "listening/audio/700dc0d31bcadb8295c965674942cc3e.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Three days a week — Monday, Wednesday and Friday."
+            "text": "Three days a week — Monday, Wednesday and Friday.",
+            "audio": "listening/audio/adf158351f7888fa23716e75528725f5.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Would you prefer morning or afternoon walks?"
+            "text": "Would you prefer morning or afternoon walks?",
+            "audio": "listening/audio/2694ec5badc555785059b8b55a526cdd.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Morning, please, ideally around ten o'clock."
+            "text": "Morning, please, ideally around ten o'clock.",
+            "audio": "listening/audio/b325685cd91e61b5b1e1fceb89c0c848.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "That's fine. Each walk is fifteen pounds for two dogs."
+            "text": "That's fine. Each walk is fifteen pounds for two dogs.",
+            "audio": "listening/audio/309058125c54b48e4a23868e2c24be85.mp3"
           },
           {
             "speaker": "Man",
-            "text": "That sounds reasonable."
+            "text": "That sounds reasonable.",
+            "audio": "listening/audio/fbcb13bc1c80e451644525853e17d03b.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Great. Could I take your address?"
+            "text": "Great. Could I take your address?",
+            "audio": "listening/audio/b129eb69a0523dcdb67685787a88d939.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Yes, it's twelve Maple Road."
+            "text": "Yes, it's twelve Maple Road.",
+            "audio": "listening/audio/125dd307ee7306dc1dd0812d0b5b5731.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "And how will our walker get into the house?"
+            "text": "And how will our walker get into the house?",
+            "audio": "listening/audio/5ba45ce15663b5b8997a778941a8a084.mp3"
           },
           {
             "speaker": "Man",
-            "text": "I'll leave the key in a lockbox by the front door."
+            "text": "I'll leave the key in a lockbox by the front door.",
+            "audio": "listening/audio/2e5d0718355fc52fb026d94693db244d.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Perfect. Would you like any extra services, such as feeding?"
+            "text": "Perfect. Would you like any extra services, such as feeding?",
+            "audio": "listening/audio/f162911202ca23b485a3d3657c87e61a.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Yes, feeding would be great — their lunch is in the fridge."
+            "text": "Yes, feeding would be great — their lunch is in the fridge.",
+            "audio": "listening/audio/d813807619cb36fca3ad4d6a505df0d7.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Wonderful, I'll note that down. We'll see you on Monday."
+            "text": "Wonderful, I'll note that down. We'll see you on Monday.",
+            "audio": "listening/audio/cbfccf9229535aa96b1137a1364d44ec.mp3"
           }
         ],
         "questions": [
@@ -2820,47 +3031,58 @@
         "script": [
           {
             "speaker": "Man",
-            "text": "Good morning and welcome to Oakvale Wildlife Park. I'm Daniel, one of the rangers, and I'll run through a few things before you explore."
+            "text": "Good morning and welcome to Oakvale Wildlife Park. I'm Daniel, one of the rangers, and I'll run through a few things before you explore.",
+            "audio": "listening/audio/a22c775a3df36a1a724cb4e47bdc3af7.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The park gates open at half past nine every morning, so you've got the whole day ahead of you."
+            "text": "The park gates open at half past nine every morning, so you've got the whole day ahead of you.",
+            "audio": "listening/audio/a1847471e2ed5391a78f36faf99dc3e5.mp3"
           },
           {
             "speaker": "Man",
-            "text": "One important rule: please remember you must not feed any of the animals — it can make them ill."
+            "text": "One important rule: please remember you must not feed any of the animals — it can make them ill.",
+            "audio": "listening/audio/8923145cb90fd860ffb53fc8feb9b0c0.mp3"
           },
           {
             "speaker": "Man",
-            "text": "If you arrive later in the day, do note that last entry to the park is at four o'clock."
+            "text": "If you arrive later in the day, do note that last entry to the park is at four o'clock.",
+            "audio": "listening/audio/caaefed4399c78d98ec2eef09069ba8a.mp3"
           },
           {
             "speaker": "Man",
-            "text": "To help you get around, a free shuttle bus runs around the park every hour from the car park."
+            "text": "To help you get around, a free shuttle bus runs around the park every hour from the car park.",
+            "audio": "listening/audio/3635c6ce5d61b64120209eb73233ae3f.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Let me point out a few places on your map. The café is just to the left of the main entrance, so it's easy to find."
+            "text": "Let me point out a few places on your map. The café is just to the left of the main entrance, so it's easy to find.",
+            "audio": "listening/audio/5ac3b4e8a3ab271dfa32af2d523d672a.mp3"
           },
           {
             "speaker": "Man",
-            "text": "If you want to see our big cats, the lions are at the top of the park, at the end of the north trail."
+            "text": "If you want to see our big cats, the lions are at the top of the park, at the end of the north trail.",
+            "audio": "listening/audio/f057807eb00d3d358134a614d7a8757c.mp3"
           },
           {
             "speaker": "Man",
-            "text": "For something a little different, the reptile house is the round building next to the café."
+            "text": "For something a little different, the reptile house is the round building next to the café.",
+            "audio": "listening/audio/4784eb2c307e1d07dc6fa18f9c842172.mp3"
           },
           {
             "speaker": "Man",
-            "text": "If you've brought your own lunch, the picnic area is down by the lake in the south-east corner."
+            "text": "If you've brought your own lunch, the picnic area is down by the lake in the south-east corner.",
+            "audio": "listening/audio/5d64eef66cf7c439e9ffb4d1a51d4c62.mp3"
           },
           {
             "speaker": "Man",
-            "text": "And don't miss our keeper talks, which take place at the amphitheatre near the lions, three times a day."
+            "text": "And don't miss our keeper talks, which take place at the amphitheatre near the lions, three times a day.",
+            "audio": "listening/audio/e5345240203417f4cb389543116ddba3.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Finally, the newest addition this year is our butterfly house, which everyone loves. Enjoy your visit."
+            "text": "Finally, the newest addition this year is our butterfly house, which everyone loves. Enjoy your visit.",
+            "audio": "listening/audio/1ebbfa6d5f35f88bc91c41c6026ef083.mp3"
           }
         ],
         "questions": [
@@ -3031,59 +3253,73 @@
         "script": [
           {
             "speaker": "Tutor",
-            "text": "Right, you're studying how birds navigate on migration. What have you found so far?"
+            "text": "Right, you're studying how birds navigate on migration. What have you found so far?",
+            "audio": "listening/audio/893a5b38eb02e5fe834cf3fb30c6d739.mp3"
           },
           {
             "speaker": "Lena",
-            "text": "It's fascinating. Some birds fly thousands of kilometres and still return to the exact same nesting site."
+            "text": "It's fascinating. Some birds fly thousands of kilometres and still return to the exact same nesting site.",
+            "audio": "listening/audio/e4b59687a2c08f6b2ad733da69e74f6a.mp3"
           },
           {
             "speaker": "Omar",
-            "text": "The big question is how they find their way, and it turns out they use several methods at once."
+            "text": "The big question is how they find their way, and it turns out they use several methods at once.",
+            "audio": "listening/audio/d029d0eea58a5e3aa94dfb16c1622606.mp3"
           },
           {
             "speaker": "Lena",
-            "text": "At night, many songbirds use the position of the stars to orient themselves."
+            "text": "At night, many songbirds use the position of the stars to orient themselves.",
+            "audio": "listening/audio/242f57bc73f841759261b99d808f980b.mp3"
           },
           {
             "speaker": "Omar",
-            "text": "And there's strong evidence that birds can sense the Earth's magnetic field, almost like a built-in compass."
+            "text": "And there's strong evidence that birds can sense the Earth's magnetic field, almost like a built-in compass.",
+            "audio": "listening/audio/18a5354234e78646fa47550ba797eefc.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Exactly. Interestingly, young birds making the journey for the first time rely largely on instinct, not on being shown the route."
+            "text": "Exactly. Interestingly, young birds making the journey for the first time rely largely on instinct, not on being shown the route.",
+            "audio": "listening/audio/af190e31f7586638e4c02e6a2660c02f.mp3"
           },
           {
             "speaker": "Lena",
-            "text": "That surprised me too. One of the biggest dangers now is the loss of habitat at the places where they stop to rest and feed."
+            "text": "That surprised me too. One of the biggest dangers now is the loss of habitat at the places where they stop to rest and feed.",
+            "audio": "listening/audio/395d85a1c6a7e8b26cbfa12dfe61d955.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "A good point. Now, you've each researched a particular species. Let's hear the headline fact for each one."
+            "text": "A good point. Now, you've each researched a particular species. Let's hear the headline fact for each one.",
+            "audio": "listening/audio/aa78ad6b1963fa94690b20d4598657f0.mp3"
           },
           {
             "speaker": "Omar",
-            "text": "The Arctic tern holds the record, travelling from the Arctic to the Antarctic and back each year."
+            "text": "The Arctic tern holds the record, travelling from the Arctic to the Antarctic and back each year.",
+            "audio": "listening/audio/1c81b6db4b9caf346a7cb094c213a0af.mp3"
           },
           {
             "speaker": "Lena",
-            "text": "The bar-tailed godwit is extraordinary — it can fly for over a week without once landing."
+            "text": "The bar-tailed godwit is extraordinary — it can fly for over a week without once landing.",
+            "audio": "listening/audio/c719738466e1df8992024142b66c3b00.mp3"
           },
           {
             "speaker": "Omar",
-            "text": "Shearwaters are unusual because they seem to find their burrows using their sense of smell."
+            "text": "Shearwaters are unusual because they seem to find their burrows using their sense of smell.",
+            "audio": "listening/audio/a579a640003de338838ef8a2034737ba.mp3"
           },
           {
             "speaker": "Lena",
-            "text": "Swallows, by contrast, migrate during the day, feeding on insects as they go."
+            "text": "Swallows, by contrast, migrate during the day, feeding on insects as they go.",
+            "audio": "listening/audio/fc853684e3cb4277e14074feea8e88af.mp3"
           },
           {
             "speaker": "Omar",
-            "text": "And Canada geese save energy by flying in a large V-formation, taking turns at the front."
+            "text": "And Canada geese save energy by flying in a large V-formation, taking turns at the front.",
+            "audio": "listening/audio/bde917475169af110f725bcbf4622d1e.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Excellent. That gives us a really nice range of examples for the report."
+            "text": "Excellent. That gives us a really nice range of examples for the report.",
+            "audio": "listening/audio/1c594853b269c9ea66f460a9ed40071e.mp3"
           }
         ],
         "questions": [
@@ -3247,47 +3483,58 @@
         "script": [
           {
             "speaker": "Lecturer",
-            "text": "This week we turn to mangroves, one of the most valuable and under-appreciated habitats on Earth."
+            "text": "This week we turn to mangroves, one of the most valuable and under-appreciated habitats on Earth.",
+            "audio": "listening/audio/410879aff2ed5a5731658790b3a40b47.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Mangroves are trees that grow in the zone where rivers meet the sea, in salty or brackish water."
+            "text": "Mangroves are trees that grow in the zone where rivers meet the sea, in salty or brackish water.",
+            "audio": "listening/audio/2d8585e49760b207d2340a0e7d104871.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Their roots are remarkable because they can filter out most of the salt from the water before it enters the plant."
+            "text": "Their roots are remarkable because they can filter out most of the salt from the water before it enters the plant.",
+            "audio": "listening/audio/973958a4807090e0c81617e220814dcb.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Because the mud is waterlogged and airless, many mangroves have roots that grow upwards out of the mud to take in oxygen."
+            "text": "Because the mud is waterlogged and airless, many mangroves have roots that grow upwards out of the mud to take in oxygen.",
+            "audio": "listening/audio/247b601b1a22d9ff8130fdbe0f38718e.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "These trees do a lot for us. The dense tangle of roots acts as a natural barrier against storms and large waves."
+            "text": "These trees do a lot for us. The dense tangle of roots acts as a natural barrier against storms and large waves.",
+            "audio": "listening/audio/a386f22d1b86f8473ece6a22bb1202e3.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "By holding the soil together, they also protect the coastline from erosion."
+            "text": "By holding the soil together, they also protect the coastline from erosion.",
+            "audio": "listening/audio/b3f05926cda938caf8fca7ee80247131.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "The calm, sheltered water among the roots is a vital nursery for young fish, which later move out to the reefs."
+            "text": "The calm, sheltered water among the roots is a vital nursery for young fish, which later move out to the reefs.",
+            "audio": "listening/audio/40fc8fcf3e6126c6068a2006f10dc26a.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Mangroves are also excellent at storing carbon, far more than many land forests of the same size."
+            "text": "Mangroves are also excellent at storing carbon, far more than many land forests of the same size.",
+            "audio": "listening/audio/d1781303724f8f3aff19c694f4fa33ed.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "You'll find them in warm parts of the world: mangroves grow mainly in tropical and subtropical regions around the world."
+            "text": "You'll find them in warm parts of the world: mangroves grow mainly in tropical and subtropical regions around the world.",
+            "audio": "listening/audio/603c947c6b13ee7392b4ad58cc401ed9.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Sadly, they are disappearing. Huge areas have been cleared to make way for shrimp farms."
+            "text": "Sadly, they are disappearing. Huge areas have been cleared to make way for shrimp farms.",
+            "audio": "listening/audio/7a01203d2bf599358bfe032a42ee8422.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "The good news is that conservation groups are now replanting seedlings in areas that were destroyed, and recovery can be surprisingly quick."
+            "text": "The good news is that conservation groups are now replanting seedlings in areas that were destroyed, and recovery can be surprisingly quick.",
+            "audio": "listening/audio/c796adc52917e75e8808605a3f0e766d.mp3"
           }
         ],
         "questions": [
@@ -3430,91 +3677,113 @@
         "script": [
           {
             "speaker": "Man",
-            "text": "Good afternoon, Lakeside Campsite, Tom speaking."
+            "text": "Good afternoon, Lakeside Campsite, Tom speaking.",
+            "audio": "listening/audio/318073db834db7147aae8e07ee54e70a.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Hello, I'd like to book a pitch for our summer holiday, please."
+            "text": "Hello, I'd like to book a pitch for our summer holiday, please.",
+            "audio": "listening/audio/c136080a0d773e9f1f740ab117cefc1a.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Lovely. Is it for a tent or a caravan?"
+            "text": "Lovely. Is it for a tent or a caravan?",
+            "audio": "listening/audio/9d4ab4d0ee3c4fd33f92f618db316e0d.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Just a tent, please."
+            "text": "Just a tent, please.",
+            "audio": "listening/audio/91adf19fea4168da6809726e3bebf02c.mp3"
           },
           {
             "speaker": "Man",
-            "text": "No problem. How many nights would you like?"
+            "text": "No problem. How many nights would you like?",
+            "audio": "listening/audio/740997e72cd90c6884923db54e57157e.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Four nights, from the start of August."
+            "text": "Four nights, from the start of August.",
+            "audio": "listening/audio/7c65f149c47644be3f21de043ffb7166.mp3"
           },
           {
             "speaker": "Man",
-            "text": "And what date would you arrive?"
+            "text": "And what date would you arrive?",
+            "audio": "listening/audio/65fe84c7fcf09d603eb5184f8025e796.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "We'd arrive on the second of August."
+            "text": "We'd arrive on the second of August.",
+            "audio": "listening/audio/519680ce7b53bad656508b152e2c6c80.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Great. How many people will be staying?"
+            "text": "Great. How many people will be staying?",
+            "audio": "listening/audio/7457c4487b7ae4da4c780249f26ad871.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Two adults and one child."
+            "text": "Two adults and one child.",
+            "audio": "listening/audio/3040577a1566f1634855aa861a0d09f4.mp3"
           },
           {
             "speaker": "Man",
-            "text": "That's fine. A tent pitch is twenty-two pounds per night."
+            "text": "That's fine. A tent pitch is twenty-two pounds per night.",
+            "audio": "listening/audio/ca8bb0d003373de008e995a62cc456c3.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "That's within our budget. Are there showers on site?"
+            "text": "That's within our budget. Are there showers on site?",
+            "audio": "listening/audio/ddeeb8cae199f71f028a9a7254192c35.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Yes, there are hot showers in the main block, open all day."
+            "text": "Yes, there are hot showers in the main block, open all day.",
+            "audio": "listening/audio/e676ac1106415d2761ad04d7c33a18b0.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Perfect."
+            "text": "Perfect.",
+            "audio": "listening/audio/6f79f4d17547309b7f0cc150fab99489.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Would you like an electricity hook-up for your pitch?"
+            "text": "Would you like an electricity hook-up for your pitch?",
+            "audio": "listening/audio/a3e0eb0c048d5e5538749eab83392c85.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Yes, please add an electricity hook-up."
+            "text": "Yes, please add an electricity hook-up.",
+            "audio": "listening/audio/252f193a8fd322c4ad79f177eb3bf898.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "And is there a town nearby for supplies?"
+            "text": "And is there a town nearby for supplies?",
+            "audio": "listening/audio/04845b0ee6ced18a2134a606b172d514.mp3"
           },
           {
             "speaker": "Man",
-            "text": "We're just outside the town of Keswick, about ten minutes by car."
+            "text": "We're just outside the town of Keswick, about ten minutes by car.",
+            "audio": "listening/audio/9e543eb453c8fa3f8a23b32227e61b14.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Could I take a name for the booking?"
+            "text": "Could I take a name for the booking?",
+            "audio": "listening/audio/bcc7e4735ed9dee776fdeb57907a7f91.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Yes, the booking's under Fisher — F-I-S-H-E-R."
+            "text": "Yes, the booking's under Fisher — F-I-S-H-E-R.",
+            "audio": "listening/audio/87d2471151fd8e88637921ec523ff3ca.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Thank you. We ask for a deposit of twenty pounds to secure it."
+            "text": "Thank you. We ask for a deposit of twenty pounds to secure it.",
+            "audio": "listening/audio/9f09a5e6f8611c67637153974d9aad37.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "That's fine, I'll pay that now. Thanks very much."
+            "text": "That's fine, I'll pay that now. Thanks very much.",
+            "audio": "listening/audio/6e908ae82a843662d7fa1a9bbac3ff0a.mp3"
           }
         ],
         "questions": [
@@ -3666,47 +3935,58 @@
         "script": [
           {
             "speaker": "Woman",
-            "text": "Hello everyone, and welcome to Brookfield Botanical Gardens. I'm Rachel, and I'll give you a quick overview before you wander off."
+            "text": "Hello everyone, and welcome to Brookfield Botanical Gardens. I'm Rachel, and I'll give you a quick overview before you wander off.",
+            "audio": "listening/audio/c2171e13c21b023e9f62ff4302ca1fcc.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "A little history first: the gardens were first laid out in eighteen ninety by a local botanist, so they're well over a century old."
+            "text": "A little history first: the gardens were first laid out in eighteen ninety by a local botanist, so they're well over a century old.",
+            "audio": "listening/audio/f6a5df57c66caccb7f9afa8a1ace19a6.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "By far the most popular area is our tropical glasshouse, which is warm and humid all year round."
+            "text": "By far the most popular area is our tropical glasshouse, which is warm and humid all year round.",
+            "audio": "listening/audio/412432c4f7c47fdd708fdbe92424a3cd.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "If you'd like a guided tour, all guided tours begin at the visitor centre by the gate, on the hour."
+            "text": "If you'd like a guided tour, all guided tours begin at the visitor centre by the gate, on the hour.",
+            "audio": "listening/audio/9ea4b216c2e0008b7b4505a8bf659f61.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "We're especially famous for our collection of orchids, some of which are extremely rare."
+            "text": "We're especially famous for our collection of orchids, some of which are extremely rare.",
+            "audio": "listening/audio/b88e699702ab0f2dd65393c68d75f191.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Let me orient you using the map. The glasshouse is straight ahead at the end of the central path."
+            "text": "Let me orient you using the map. The glasshouse is straight ahead at the end of the central path.",
+            "audio": "listening/audio/2605e2ebcc336a9a1717a574b7e59be3.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "The rose garden is on your immediate left as you enter, and it's at its best in June."
+            "text": "The rose garden is on your immediate left as you enter, and it's at its best in June.",
+            "audio": "listening/audio/6d9aa6259c6b40f9f66667aa9b5d9f25.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "If you'd like somewhere peaceful, the lily pond is over in the far right corner."
+            "text": "If you'd like somewhere peaceful, the lily pond is over in the far right corner.",
+            "audio": "listening/audio/d112a64997a60d1bdf32334785c71e9d.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "And for souvenirs, the gift shop is just behind the visitor centre."
+            "text": "And for souvenirs, the gift shop is just behind the visitor centre.",
+            "audio": "listening/audio/7537cbca02da79d9445317593d0f1bb1.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Our newest feature is a Japanese garden, opened last spring, with a beautiful little bridge."
+            "text": "Our newest feature is a Japanese garden, opened last spring, with a beautiful little bridge.",
+            "audio": "listening/audio/e107508afc33956e4aff6187b9c1ec29.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "One last thing: you're welcome to take photographs anywhere in the gardens, so do capture the flowers at their best."
+            "text": "One last thing: you're welcome to take photographs anywhere in the gardens, so do capture the flowers at their best.",
+            "audio": "listening/audio/d71fa140515afb9dabb23c0f5f2d6fa3.mp3"
           }
         ],
         "questions": [
@@ -3873,63 +4153,78 @@
         "script": [
           {
             "speaker": "Tutor",
-            "text": "So your topic is how bats use echolocation. Talk me through what you've learned."
+            "text": "So your topic is how bats use echolocation. Talk me through what you've learned.",
+            "audio": "listening/audio/b29e3b85937eacb990ca142c64043425.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "Basically, bats make high-pitched calls and listen to the echoes that bounce back off objects."
+            "text": "Basically, bats make high-pitched calls and listen to the echoes that bounce back off objects.",
+            "audio": "listening/audio/0249dab1a1f753b1d4a4066b9b4bf3f4.mp3"
           },
           {
             "speaker": "Jack",
-            "text": "From the echoes they can work out where objects are, even in complete darkness, so they can navigate and find prey."
+            "text": "From the echoes they can work out where objects are, even in complete darkness, so they can navigate and find prey.",
+            "audio": "listening/audio/5772f0e6bb842a04e2a987ec2156dee6.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "One thing I didn't know is that most of their calls are ultrasonic — far too high for the human ear to hear."
+            "text": "One thing I didn't know is that most of their calls are ultrasonic — far too high for the human ear to hear.",
+            "audio": "listening/audio/b7bbd921458e314a811fb8f278b7e628.mp3"
           },
           {
             "speaker": "Jack",
-            "text": "And the clever part is timing. The time it takes for the echo to return tells the bat exactly how far away the object is."
+            "text": "And the clever part is timing. The time it takes for the echo to return tells the bat exactly how far away the object is.",
+            "audio": "listening/audio/c5f44c9c3d252e153147c3a1e99a8b45.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "There's an arms race going on too. Remarkably, some moths can produce their own clicks that jam the bat's signal."
+            "text": "There's an arms race going on too. Remarkably, some moths can produce their own clicks that jam the bat's signal.",
+            "audio": "listening/audio/81376bb951858a4c2676fb762b745e9b.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "A nice example. And why should people care about bats?"
+            "text": "A nice example. And why should people care about bats?",
+            "audio": "listening/audio/8c821bbdcb60981dd8e5e7650da9a91c.mp3"
           },
           {
             "speaker": "Jack",
-            "text": "Bats are hugely valuable because they control insect numbers, eating thousands of pests a night."
+            "text": "Bats are hugely valuable because they control insect numbers, eating thousands of pests a night.",
+            "audio": "listening/audio/dfcfc8c71cf77576f1dab01c9416d5d6.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Good. Now you each looked at a different species. Give me the key fact for each."
+            "text": "Good. Now you each looked at a different species. Give me the key fact for each.",
+            "audio": "listening/audio/406a62b5951a90a04e40f62f5f944a71.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "The fishing bat uses echolocation to detect ripples and then snatches fish from the water surface."
+            "text": "The fishing bat uses echolocation to detect ripples and then snatches fish from the water surface.",
+            "audio": "listening/audio/692c956e2f3fd11dfe3f0cdcaa530ff6.mp3"
           },
           {
             "speaker": "Jack",
-            "text": "Fruit bats feed mainly on fruit and nectar, and many of them don't echolocate at all."
+            "text": "Fruit bats feed mainly on fruit and nectar, and many of them don't echolocate at all.",
+            "audio": "listening/audio/294540847f5554b52b816db9fd7a12c9.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "The tiny pipistrelle hunts small insects on the wing, catching them in mid-air."
+            "text": "The tiny pipistrelle hunts small insects on the wing, catching them in mid-air.",
+            "audio": "listening/audio/50ba6cd79fdcdfc497e0c2576cec2255.mp3"
           },
           {
             "speaker": "Jack",
-            "text": "The tube-lipped nectar bat has the longest tongue relative to body size of any mammal."
+            "text": "The tube-lipped nectar bat has the longest tongue relative to body size of any mammal.",
+            "audio": "listening/audio/20a2c6c7a8741af682c5fc2e7a61a8b7.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "And Mexican free-tailed bats gather in the largest colonies of any mammal, millions in a single cave."
+            "text": "And Mexican free-tailed bats gather in the largest colonies of any mammal, millions in a single cave.",
+            "audio": "listening/audio/1b6f236f4e7940c5f5b8bb94528b5207.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Excellent range. That'll make a strong comparison section."
+            "text": "Excellent range. That'll make a strong comparison section.",
+            "audio": "listening/audio/642d1ac2932d95d808b0e584c07cdf89.mp3"
           }
         ],
         "questions": [
@@ -4093,47 +4388,58 @@
         "script": [
           {
             "speaker": "Lecturer",
-            "text": "Today's lecture is about sleep, something we all do yet rarely stop to understand."
+            "text": "Today's lecture is about sleep, something we all do yet rarely stop to understand.",
+            "audio": "listening/audio/0d7f524a667c63f3b60ad836300ac018.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Our sleep is governed by an internal body clock, often called the circadian rhythm, which runs on roughly a twenty-four-hour cycle."
+            "text": "Our sleep is governed by an internal body clock, often called the circadian rhythm, which runs on roughly a twenty-four-hour cycle.",
+            "audio": "listening/audio/9d611a7e87e4639a52e89424b8dfd657.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "This clock is reset each day mainly by exposure to light, which is why daylight in the morning is so important."
+            "text": "This clock is reset each day mainly by exposure to light, which is why daylight in the morning is so important.",
+            "audio": "listening/audio/6709faa67c60175e1d7c4667dcefe67c.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "As it gets dark, the brain releases a hormone called melatonin, which makes us feel sleepy."
+            "text": "As it gets dark, the brain releases a hormone called melatonin, which makes us feel sleepy.",
+            "audio": "listening/audio/6ce4f0b88e7142769d38dc8a2963383f.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Through the night, sleep moves through repeating cycles of about ninety minutes each."
+            "text": "Through the night, sleep moves through repeating cycles of about ninety minutes each.",
+            "audio": "listening/audio/0cd35769bee9e60a9cf52c359504d914.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Most vivid dreaming takes place during REM sleep, when the eyes move rapidly beneath the lids."
+            "text": "Most vivid dreaming takes place during REM sleep, when the eyes move rapidly beneath the lids.",
+            "audio": "listening/audio/a8dfb51be19b0e9867df76380537a366.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Deep sleep has a different job: it is when the body repairs tissues and strengthens the immune system."
+            "text": "Deep sleep has a different job: it is when the body repairs tissues and strengthens the immune system.",
+            "audio": "listening/audio/49e8d579829bf9eaf746cd2d0d11c48a.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Sleep is also vital for learning. During sleep the brain consolidates memories, storing what we learned that day."
+            "text": "Sleep is also vital for learning. During sleep the brain consolidates memories, storing what we learned that day.",
+            "audio": "listening/audio/b131ecc214b70feccbe59fb21054c887.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "How much do we need? Most adults need around eight hours of sleep a night to function well."
+            "text": "How much do we need? Most adults need around eight hours of sleep a night to function well.",
+            "audio": "listening/audio/b4f63dd09962ce1fce2bd85701ee9ef6.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "When sleep goes wrong, the most common sleep disorder is insomnia, the inability to fall or stay asleep."
+            "text": "When sleep goes wrong, the most common sleep disorder is insomnia, the inability to fall or stay asleep.",
+            "audio": "listening/audio/b9bebda38a6b7d0158701043a66414ef.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Finally, a modern problem: using screens late at night can delay sleep because of the blue light they give off."
+            "text": "Finally, a modern problem: using screens late at night can delay sleep because of the blue light they give off.",
+            "audio": "listening/audio/39d11bb2a093047bf548a04b665fa521.mp3"
           }
         ],
         "questions": [
@@ -4274,91 +4580,113 @@
         "script": [
           {
             "speaker": "Man",
-            "text": "Good morning, Riverside Community Sports Centre, how can I help you?"
+            "text": "Good morning, Riverside Community Sports Centre, how can I help you?",
+            "audio": "listening/audio/6ab35194098b128480c4d00a2a94897d.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Hi, I'd like to find out about becoming a member."
+            "text": "Hi, I'd like to find out about becoming a member.",
+            "audio": "listening/audio/136017385c5e30d51b7ac4b4bd7c59c6.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Of course. Let me take a few details. Can I have your surname please?"
+            "text": "Of course. Let me take a few details. Can I have your surname please?",
+            "audio": "listening/audio/4b0e316ba476cb866f7c167456adb1d6.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "It's Pemberton. That's P-E-M-B-E-R-T-O-N."
+            "text": "It's Pemberton. That's P-E-M-B-E-R-T-O-N.",
+            "audio": "listening/audio/3a19b021900cabc920b801be9cf3dd90.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Thank you. And what type of membership are you interested in — individual, couple, or family?"
+            "text": "Thank you. And what type of membership are you interested in — individual, couple, or family?",
+            "audio": "listening/audio/8c152ecd2ac5af4f18efff1387c80c27.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "We'd like a family membership, as there are four of us."
+            "text": "We'd like a family membership, as there are four of us.",
+            "audio": "listening/audio/3b5a436cf8a5c150347f6cb37ba8ca5a.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Great. With that you can visit any day, but our quietest day for families is Tuesday, so that's when we run the children's sessions."
+            "text": "Great. With that you can visit any day, but our quietest day for families is Tuesday, so that's when we run the children's sessions.",
+            "audio": "listening/audio/9a2dca06790dd4a8ad44f7421a9961c8.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "That's useful to know."
+            "text": "That's useful to know.",
+            "audio": "listening/audio/c494c5378d6bf77cb77032f719d3af05.mp3"
           },
           {
             "speaker": "Man",
-            "text": "And is there a particular activity you're most interested in?"
+            "text": "And is there a particular activity you're most interested in?",
+            "audio": "listening/audio/2902ec4c33e6d43ca05b652274753f80.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Mainly swimming — the children are learning at the moment."
+            "text": "Mainly swimming — the children are learning at the moment.",
+            "audio": "listening/audio/e6c9d04e59383a9e1844b614f3e4eb92.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Lovely. The family rate works out at £34 a month, paid by direct debit."
+            "text": "Lovely. The family rate works out at £34 a month, paid by direct debit.",
+            "audio": "listening/audio/f89ba0114d76b4517d23d660af9a3715.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Is there any discount available?"
+            "text": "Is there any discount available?",
+            "audio": "listening/audio/c35aa9b307f7436e090884c71b8a0802.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Yes, we offer a ten percent discount for students, though that applies to individual memberships."
+            "text": "Yes, we offer a ten percent discount for students, though that applies to individual memberships.",
+            "audio": "listening/audio/b8bd6a7d6597204624c59fd8976014e0.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Right. What do I need to bring when I come in?"
+            "text": "Right. What do I need to bring when I come in?",
+            "audio": "listening/audio/0a388b284cb3b09e9b38a69a14ab60f2.mp3"
           },
           {
             "speaker": "Man",
-            "text": "When you first visit, please bring two photographs for the membership cards."
+            "text": "When you first visit, please bring two photographs for the membership cards.",
+            "audio": "listening/audio/afa67760ec8be321d6cfdcfaef28193c.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "No problem. And where can I park?"
+            "text": "No problem. And where can I park?",
+            "audio": "listening/audio/7bb77ff7fe7edc91f0277bccbb4ddfd9.mp3"
           },
           {
             "speaker": "Man",
-            "text": "There's a free car park behind the library, just a two-minute walk away."
+            "text": "There's a free car park behind the library, just a two-minute walk away.",
+            "audio": "listening/audio/6b64ecb829570f51802f18f5d4cad7ad.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Perfect. When could we start?"
+            "text": "Perfect. When could we start?",
+            "audio": "listening/audio/8094996028af3cbc29e246bd212e76fb.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Your membership can begin on 15 March, once the paperwork is processed."
+            "text": "Your membership can begin on 15 March, once the paperwork is processed.",
+            "audio": "listening/audio/ba820b1cb6e85473623824036d9ba072.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Great."
+            "text": "Great.",
+            "audio": "listening/audio/5f64582d1ed9b1e86d5cad983b397962.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Can I ask how you heard about us?"
+            "text": "Can I ask how you heard about us?",
+            "audio": "listening/audio/2f13599a3dd79c46ea7429fa4f992426.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "I read about the centre in a newsletter from the council."
+            "text": "I read about the centre in a newsletter from the council.",
+            "audio": "listening/audio/ca48c808f18d293ffc6f98f509fd3d60.mp3"
           }
         ],
         "questions": [
@@ -4509,47 +4837,58 @@
         "script": [
           {
             "speaker": "Guide",
-            "text": "Welcome everyone to Oakdale Heritage Park. Before we set off, let me point out a few things on the map by the entrance."
+            "text": "Welcome everyone to Oakdale Heritage Park. Before we set off, let me point out a few things on the map by the entrance.",
+            "audio": "listening/audio/a7096e53d1877240a6a859a9bdba0108.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "As you come in through the main gate, you'll see the ticket office right in front of you. The tea room is just inside the entrance on your left, so that's a handy spot for a drink before you leave."
+            "text": "As you come in through the main gate, you'll see the ticket office right in front of you. The tea room is just inside the entrance on your left, so that's a handy spot for a drink before you leave.",
+            "audio": "listening/audio/4a2c8b03446deb50927979b98c105b32.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "Directly opposite it, on your right as you enter, is the gift shop."
+            "text": "Directly opposite it, on your right as you enter, is the gift shop.",
+            "audio": "listening/audio/a07f92071069bf97958ff554f793dcdc.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "If you follow the main path straight up towards the top of the park, you'll reach the old mill, which stands right at the very end of the path."
+            "text": "If you follow the main path straight up towards the top of the park, you'll reach the old mill, which stands right at the very end of the path.",
+            "audio": "listening/audio/247d71a1df898f92ba5e2f8ff569147d.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "Just before the mill, on the left-hand side of the path, is the blacksmith's forge."
+            "text": "Just before the mill, on the left-hand side of the path, is the blacksmith's forge.",
+            "audio": "listening/audio/f5c8210f2e04f64d8b2390be7b095c71.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "The picnic area is over on the west side of the park, about halfway along, beside the big oak trees."
+            "text": "The picnic area is over on the west side of the park, about halfway along, beside the big oak trees.",
+            "audio": "listening/audio/6e6121d48beb3a1fb8ce5483caecb35c.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "Our walk today will last about ninety minutes, finishing at half past three."
+            "text": "Our walk today will last about ninety minutes, finishing at half past three.",
+            "audio": "listening/audio/94edaeebe9ea0cf34bbb1bccc14b4fe7.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "Please remember that you may take photographs anywhere, but feeding the ducks on the pond is not allowed."
+            "text": "Please remember that you may take photographs anywhere, but feeding the ducks on the pond is not allowed.",
+            "audio": "listening/audio/50353eb7476d8e674de9ccde579472cc.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "Your ticket includes entry to the mill museum, though the guided boat trip costs extra."
+            "text": "Your ticket includes entry to the mill museum, though the guided boat trip costs extra.",
+            "audio": "listening/audio/5755e0555cce583f23bd4fd98f8181d0.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "A little history for you: Oakdale first opened to the public in 1978, after the estate was given to the local council."
+            "text": "A little history for you: Oakdale first opened to the public in 1978, after the estate was given to the local council.",
+            "audio": "listening/audio/893f9e95b8ed10c9393742d634e8f4b3.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "And finally, if it looks like rain, you can borrow an umbrella free of charge from the visitor centre."
+            "text": "And finally, if it looks like rain, you can borrow an umbrella free of charge from the visitor centre.",
+            "audio": "listening/audio/c1843c7169603bbcb79f54a1395f9746.mp3"
           }
         ],
         "questions": [
@@ -4726,75 +5065,93 @@
         "script": [
           {
             "speaker": "Tutor",
-            "text": "So, Megan and Tom, how did your first week on the villa excavation go?"
+            "text": "So, Megan and Tom, how did your first week on the villa excavation go?",
+            "audio": "listening/audio/d5ce5154f179623b72130cbdbeb8cff4.mp3"
           },
           {
             "speaker": "Megan",
-            "text": "Really well, although at first we were worried the weather would stop us digging."
+            "text": "Really well, although at first we were worried the weather would stop us digging.",
+            "audio": "listening/audio/a93a2498536bae2d8281db7ca312a6c9.mp3"
           },
           {
             "speaker": "Tom",
-            "text": "Yes, but actually the rain earlier in the month had made the soil easier to work, so that turned out to be a help."
+            "text": "Yes, but actually the rain earlier in the month had made the soil easier to work, so that turned out to be a help.",
+            "audio": "listening/audio/caa21007a1b00eda638ad7fc31135241.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "And what was the most significant find?"
+            "text": "And what was the most significant find?",
+            "audio": "listening/audio/092f232e49b991fa7385d04b4af5befd.mp3"
           },
           {
             "speaker": "Megan",
-            "text": "Without doubt the mosaic floor in the main room. It's one of the best preserved in the region."
+            "text": "Without doubt the mosaic floor in the main room. It's one of the best preserved in the region.",
+            "audio": "listening/audio/c1f6c6c4c8c8122e9cf1f2981721ce43.mp3"
           },
           {
             "speaker": "Tom",
-            "text": "We also found a lot of pottery, but most of it was imported rather than made locally."
+            "text": "We also found a lot of pottery, but most of it was imported rather than made locally.",
+            "audio": "listening/audio/086e29821d95bdf71e5daec888d8b1a7.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "That's right — the fine tableware came all the way from Gaul."
+            "text": "That's right — the fine tableware came all the way from Gaul.",
+            "audio": "listening/audio/1f02fb074e2c0b2b3c857f488c8f9d6e.mp3"
           },
           {
             "speaker": "Megan",
-            "text": "One thing that surprised me was how much the villa had been rebuilt over time."
+            "text": "One thing that surprised me was how much the villa had been rebuilt over time.",
+            "audio": "listening/audio/223b0a54915c4e5f6913cffd5fbe84cd.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Indeed. The building went through at least three major phases of construction."
+            "text": "Indeed. The building went through at least three major phases of construction.",
+            "audio": "listening/audio/b7736b2b356f354120d6dbf5ffb2e577.mp3"
           },
           {
             "speaker": "Tom",
-            "text": "For the report, we weren't sure whether to organise it by trench or by period."
+            "text": "For the report, we weren't sure whether to organise it by trench or by period.",
+            "audio": "listening/audio/2c8cebbe827887c5f876608f738f68c6.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "I'd suggest organising it by period, as that makes the story of the site clearer for the reader."
+            "text": "I'd suggest organising it by period, as that makes the story of the site clearer for the reader.",
+            "audio": "listening/audio/fb2cbc2db5d5d4f74f52e66c859fd912.mp3"
           },
           {
             "speaker": "Megan",
-            "text": "Good idea. Shall we go through what we found room by room?"
+            "text": "Good idea. Shall we go through what we found room by room?",
+            "audio": "listening/audio/663dbe2e44862ca90f8ffc92f00ef6e4.mp3"
           },
           {
             "speaker": "Megan",
-            "text": "In the kitchen we uncovered a lot of animal bones, mostly from pigs and sheep."
+            "text": "In the kitchen we uncovered a lot of animal bones, mostly from pigs and sheep.",
+            "audio": "listening/audio/d0687dc49babbda53eea6886c0426a31.mp3"
           },
           {
             "speaker": "Tom",
-            "text": "The bath house was fascinating, because the hypocaust heating system underneath was still intact."
+            "text": "The bath house was fascinating, because the hypocaust heating system underneath was still intact.",
+            "audio": "listening/audio/973da911e5ea7b25f107a8691eb8b000.mp3"
           },
           {
             "speaker": "Megan",
-            "text": "In the dining room, besides the mosaic, there were fragments of painted wall plaster in bright red."
+            "text": "In the dining room, besides the mosaic, there were fragments of painted wall plaster in bright red.",
+            "audio": "listening/audio/10ceb12c37db2645cc770b15c56dd6b3.mp3"
           },
           {
             "speaker": "Tom",
-            "text": "Out in the courtyard we found a deep well, which must have supplied the household with water."
+            "text": "Out in the courtyard we found a deep well, which must have supplied the household with water.",
+            "audio": "listening/audio/1ad82959345fabc57d6261f193910cda.mp3"
           },
           {
             "speaker": "Megan",
-            "text": "And the storeroom was full of large storage jars, some still sealed."
+            "text": "And the storeroom was full of large storage jars, some still sealed.",
+            "audio": "listening/audio/fe0e18d9938c9bd974abfed410a7b0b2.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Excellent. That gives you plenty of material for the write-up."
+            "text": "Excellent. That gives you plenty of material for the write-up.",
+            "audio": "listening/audio/0e390a62ce21720e5682c8663dcbd13b.mp3"
           }
         ],
         "questions": [
@@ -4973,43 +5330,53 @@
         "script": [
           {
             "speaker": "Lecturer",
-            "text": "Today I want to look at one of the oldest luxury trades in European history: the trade in amber. Amber is in fact fossilised tree resin, formed over millions of years."
+            "text": "Today I want to look at one of the oldest luxury trades in European history: the trade in amber. Amber is in fact fossilised tree resin, formed over millions of years.",
+            "audio": "listening/audio/5d0fedb5e8ae9d773ebdd6629dd59adf.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Most of the amber traded in antiquity came from the shores of the Baltic Sea, where it washes up on the beaches after storms."
+            "text": "Most of the amber traded in antiquity came from the shores of the Baltic Sea, where it washes up on the beaches after storms.",
+            "audio": "listening/audio/bfe48f0b027e6a530473c38f6ad2bda3.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "From there it travelled vast distances overland. Historians often call this route the Amber Road."
+            "text": "From there it travelled vast distances overland. Historians often call this route the Amber Road.",
+            "audio": "listening/audio/964e3e4772637a8bb92072beb18bdb51.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "From the north, the amber was transported south towards the Mediterranean, passing through the hands of many traders along the way."
+            "text": "From the north, the amber was transported south towards the Mediterranean, passing through the hands of many traders along the way.",
+            "audio": "listening/audio/948c658c4f4e45e42c426aa6daaa141f.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "The Romans prized amber above all as a material for jewellery, and demand was enormous among the wealthy."
+            "text": "The Romans prized amber above all as a material for jewellery, and demand was enormous among the wealthy.",
+            "audio": "listening/audio/4950e779d5737ff355c532060fe9a9ef.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "It was not valued only for its beauty, however. Many people believed that amber had healing properties and could cure illness."
+            "text": "It was not valued only for its beauty, however. Many people believed that amber had healing properties and could cure illness.",
+            "audio": "listening/audio/91a9755d8c6b9df4c0e3f5e3d4a10d76.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Much of what we know comes from written sources. The Roman writer Pliny described the amber trade in great detail."
+            "text": "Much of what we know comes from written sources. The Roman writer Pliny described the amber trade in great detail.",
+            "audio": "listening/audio/ef9ad58ad17b18b4eb002127c14e93ba.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "There is also a scientific dimension. What makes amber especially valuable to scientists is that it sometimes contains trapped insects."
+            "text": "There is also a scientific dimension. What makes amber especially valuable to scientists is that it sometimes contains trapped insects.",
+            "audio": "listening/audio/0d2b9f71d4e2b0dd20fc28a1f36f11fd.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "These specimens give us remarkable information about ancient environments that no other source can provide."
+            "text": "These specimens give us remarkable information about ancient environments that no other source can provide.",
+            "audio": "listening/audio/6e91be757103a53d95debcd9b5c5723b.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "If you want to see the finest pieces, today the largest collection of amber is held in a museum in Kaliningrad."
+            "text": "If you want to see the finest pieces, today the largest collection of amber is held in a museum in Kaliningrad.",
+            "audio": "listening/audio/8385b88754ffd2412627e6900a91a890.mp3"
           }
         ],
         "questions": [
@@ -5161,87 +5528,108 @@
         "script": [
           {
             "speaker": "Woman",
-            "text": "Good afternoon, Meadowbrook Holiday Cottages, Sarah speaking."
+            "text": "Good afternoon, Meadowbrook Holiday Cottages, Sarah speaking.",
+            "audio": "listening/audio/ca5713d5c5c7b04add8934db1c89dbb4.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Hello, I'd like to book one of your cottages for the summer."
+            "text": "Hello, I'd like to book one of your cottages for the summer.",
+            "audio": "listening/audio/06e5197dfc153cc8b56879a20fa671d4.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Certainly. Which cottage were you interested in?"
+            "text": "Certainly. Which cottage were you interested in?",
+            "audio": "listening/audio/116da0ba99610d3d3fa001222d202a76.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The one called Willow — it looked lovely in the photos."
+            "text": "The one called Willow — it looked lovely in the photos.",
+            "audio": "listening/audio/041eee2857df5226dbce49dc1a33f436.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "A great choice. How many nights would you like to stay?"
+            "text": "A great choice. How many nights would you like to stay?",
+            "audio": "listening/audio/00ffec311c47034bf40c2aae3a4d8b64.mp3"
           },
           {
             "speaker": "Man",
-            "text": "We'd like to stay for 7 nights, please."
+            "text": "We'd like to stay for 7 nights, please.",
+            "audio": "listening/audio/9479c516209e9b2c228f9a900817163d.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "And when would you like to arrive?"
+            "text": "And when would you like to arrive?",
+            "audio": "listening/audio/26a4407f7c294647af1a6442618e9c0c.mp3"
           },
           {
             "speaker": "Man",
-            "text": "We were hoping to come on 12 August, if it's free."
+            "text": "We were hoping to come on 12 August, if it's free.",
+            "audio": "listening/audio/aba5d274df39822bb305a42aafc8f271.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Let me check... yes, that week is available. How many guests will there be?"
+            "text": "Let me check... yes, that week is available. How many guests will there be?",
+            "audio": "listening/audio/3d3f489570cd54cadd728088e2b9b8ba.mp3"
           },
           {
             "speaker": "Man",
-            "text": "There'll be 5 of us — two adults and three children."
+            "text": "There'll be 5 of us — two adults and three children.",
+            "audio": "listening/audio/3c9388b694feb8a797ffdd313403adec.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "No problem, Willow sleeps six. Do you have any special requests?"
+            "text": "No problem, Willow sleeps six. Do you have any special requests?",
+            "audio": "listening/audio/b9e958a0d131efbb8790ea96542b518e.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Yes, would it be possible to have a cot for the baby?"
+            "text": "Yes, would it be possible to have a cot for the baby?",
+            "audio": "listening/audio/d30c57c4b1de3b21bb08a0e62f0ce2c3.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Of course, we can arrange that. The cottage is just outside the town of Keswick, so you're close to the shops."
+            "text": "Of course, we can arrange that. The cottage is just outside the town of Keswick, so you're close to the shops.",
+            "audio": "listening/audio/8dc55bd06c4df34c772602bfa9603a56.mp3"
           },
           {
             "speaker": "Man",
-            "text": "That's handy. Is there parking?"
+            "text": "That's handy. Is there parking?",
+            "audio": "listening/audio/406e9d28c07e9a392b61f7d911bdfa3c.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Yes, there's space for two cars right beside the cottage."
+            "text": "Yes, there's space for two cars right beside the cottage.",
+            "audio": "listening/audio/49c3aa929f212b64c52d742b4c1bd566.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Great. What about the deposit?"
+            "text": "Great. What about the deposit?",
+            "audio": "listening/audio/b61168e2e0e8f0f096d04d6ad23885d3.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "We ask for a deposit of £150 to secure the booking."
+            "text": "We ask for a deposit of £150 to secure the booking.",
+            "audio": "listening/audio/340913f2bd086b5b234fca6646674f18.mp3"
           },
           {
             "speaker": "Man",
-            "text": "And how do we get the key?"
+            "text": "And how do we get the key?",
+            "audio": "listening/audio/0f62ff593096ba7ee0b8ad09dd5cc8b3.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "You collect the key from the farmhouse next door when you arrive."
+            "text": "You collect the key from the farmhouse next door when you arrive.",
+            "audio": "listening/audio/e0cebaac04ca52601271c6d61a328036.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Perfect. Is there anything we should bring?"
+            "text": "Perfect. Is there anything we should bring?",
+            "audio": "listening/audio/01c6c35fc70a5c97d87d1032566f44d0.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Most things are provided, but please bring your own towels."
+            "text": "Most things are provided, but please bring your own towels.",
+            "audio": "listening/audio/d17069e003b615c1c184a1f430135f27.mp3"
           }
         ],
         "questions": [
@@ -5390,47 +5778,58 @@
         "script": [
           {
             "speaker": "Guide",
-            "text": "Welcome to Fernhill Botanical Gardens. Let me orient you using the map on your leaflet. From the entrance, the main path divides the gardens in two."
+            "text": "Welcome to Fernhill Botanical Gardens. Let me orient you using the map on your leaflet. From the entrance, the main path divides the gardens in two.",
+            "audio": "listening/audio/a1b19c60613abbd2118b9b89ea5be690.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "The large glasshouse is straight ahead of you at the far end of the central path, so you can't miss it."
+            "text": "The large glasshouse is straight ahead of you at the far end of the central path, so you can't miss it.",
+            "audio": "listening/audio/5dd09f0259d251722d7ac783ba4ea89b.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "To your immediate right as you enter is the café, so you can get refreshments before you explore."
+            "text": "To your immediate right as you enter is the café, so you can get refreshments before you explore.",
+            "audio": "listening/audio/3a4571a5cdd4fb911990e04e13b8190d.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "On your immediate left is the rose garden, which is at its best in June."
+            "text": "On your immediate left is the rose garden, which is at its best in June.",
+            "audio": "listening/audio/c9cd725f126182e2f074e09fbb767bc6.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "If you take the path to the right and follow it to the eastern corner, you'll find the children's play area."
+            "text": "If you take the path to the right and follow it to the eastern corner, you'll find the children's play area.",
+            "audio": "listening/audio/bbc4018bbcdc0328cf3f33c7a2e2a82b.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "The herb garden is tucked away in the western corner, next to the old stone wall."
+            "text": "The herb garden is tucked away in the western corner, next to the old stone wall.",
+            "audio": "listening/audio/d0cec2523bded65187d2ed296fddfd11.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "A few practical points. Entry is free for all children under five."
+            "text": "A few practical points. Entry is free for all children under five.",
+            "audio": "listening/audio/88841ad1bee94f3961af6532e37d0b0a.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "We do ask that you don't bring dogs into the gardens, apart from guide dogs."
+            "text": "We do ask that you don't bring dogs into the gardens, apart from guide dogs.",
+            "audio": "listening/audio/8fa2f06a525934992f7884060c4a52e5.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "Our free guided tour leaves from the entrance at eleven o'clock each morning."
+            "text": "Our free guided tour leaves from the entrance at eleven o'clock each morning.",
+            "audio": "listening/audio/6ff21351a6d1b9a71ed1dcac98dab61e.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "The gardens were established in 1902 by a local botanist who wanted to share his plant collection."
+            "text": "The gardens were established in 1902 by a local botanist who wanted to share his plant collection.",
+            "audio": "listening/audio/f6d17c397a2d2a1db31d0fb8ec70bc6e.mp3"
           },
           {
             "speaker": "Guide",
-            "text": "Before you go, do visit the gift shop, where you can buy packets of seeds grown here in the gardens."
+            "text": "Before you go, do visit the gift shop, where you can buy packets of seeds grown here in the gardens.",
+            "audio": "listening/audio/6849de60a2d47dea8541ead06eaf3625.mp3"
           }
         ],
         "questions": [
@@ -5607,71 +6006,88 @@
         "script": [
           {
             "speaker": "Tutor",
-            "text": "So you're designing an exhibition on Viking settlement. Where would you like to begin?"
+            "text": "So you're designing an exhibition on Viking settlement. Where would you like to begin?",
+            "audio": "listening/audio/c999a4f4d1c6324b9670a0e092e4f77d.mp3"
           },
           {
             "speaker": "Chloe",
-            "text": "We thought we'd start with a section explaining why the Vikings left Scandinavia in the first place."
+            "text": "We thought we'd start with a section explaining why the Vikings left Scandinavia in the first place.",
+            "audio": "listening/audio/3256109d0d49f9cea29e36fbb09996fb.mp3"
           },
           {
             "speaker": "Ravi",
-            "text": "A common myth is that they came only to raid, but we want to show that many came to farm the land."
+            "text": "A common myth is that they came only to raid, but we want to show that many came to farm the land.",
+            "audio": "listening/audio/d7fe7cd1321d389ce3f8e6bba1c5d048.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Good. What objects will you display?"
+            "text": "Good. What objects will you display?",
+            "audio": "listening/audio/67c35c608487a758f85000d20577ee81.mp3"
           },
           {
             "speaker": "Chloe",
-            "text": "We'd love real artefacts, but most will have to be replicas, for insurance reasons."
+            "text": "We'd love real artefacts, but most will have to be replicas, for insurance reasons.",
+            "audio": "listening/audio/9145efed5fed1c79ef7a7adde9feff7a.mp3"
           },
           {
             "speaker": "Ravi",
-            "text": "We're also planning an interactive map showing the main settlement areas."
+            "text": "We're also planning an interactive map showing the main settlement areas.",
+            "audio": "listening/audio/669f35e995c0228cdd86240af973bea0.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Where did you get the data for that?"
+            "text": "Where did you get the data for that?",
+            "audio": "listening/audio/6220f097dff901d82d74ae01fce0e6fc.mp3"
           },
           {
             "speaker": "Chloe",
-            "text": "From place-name evidence, actually — many English town names have Norse origins."
+            "text": "From place-name evidence, actually — many English town names have Norse origins.",
+            "audio": "listening/audio/a594b99c1237fd0255f2c299a4a407ef.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Have you thought about the audience?"
+            "text": "Have you thought about the audience?",
+            "audio": "listening/audio/c1487709cd6db205d62c091361be3817.mp3"
           },
           {
             "speaker": "Ravi",
-            "text": "Yes, we're aiming the exhibition mainly at school groups, so the language needs to be simple."
+            "text": "Yes, we're aiming the exhibition mainly at school groups, so the language needs to be simple.",
+            "audio": "listening/audio/315060c499f341731d7b6ebd92aa3a12.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Sensible. Now, how will you divide the galleries?"
+            "text": "Sensible. Now, how will you divide the galleries?",
+            "audio": "listening/audio/0a184a4e240faf93b0a3d2e52c16ee3c.mp3"
           },
           {
             "speaker": "Chloe",
-            "text": "In the 'Journey' section, the centrepiece will be a longship model showing how they crossed the sea."
+            "text": "In the 'Journey' section, the centrepiece will be a longship model showing how they crossed the sea.",
+            "audio": "listening/audio/6adc4d713b0e26b51bed7e0f925e6fc0.mp3"
           },
           {
             "speaker": "Ravi",
-            "text": "For 'Daily Life', we'll show a comb made of bone, which really brings home how ordinary they were."
+            "text": "For 'Daily Life', we'll show a comb made of bone, which really brings home how ordinary they were.",
+            "audio": "listening/audio/de2991f2524071cac1d64fd9b3172b80.mp3"
           },
           {
             "speaker": "Chloe",
-            "text": "The 'Trade' section will feature a set of scales used by merchants to weigh silver."
+            "text": "The 'Trade' section will feature a set of scales used by merchants to weigh silver.",
+            "audio": "listening/audio/2cb095b312dc9c4b536779ad64d61d86.mp3"
           },
           {
             "speaker": "Ravi",
-            "text": "In 'Beliefs', we're displaying a carved stone showing scenes from Norse mythology."
+            "text": "In 'Beliefs', we're displaying a carved stone showing scenes from Norse mythology.",
+            "audio": "listening/audio/d35b085a25a4783ec7c2ce6a7b7de568.mp3"
           },
           {
             "speaker": "Chloe",
-            "text": "And 'Warfare' will have a sword as its main exhibit, of course."
+            "text": "And 'Warfare' will have a sword as its main exhibit, of course.",
+            "audio": "listening/audio/9040354a691b8376335482f9ce922f6f.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "That's a well-balanced plan. I look forward to seeing it."
+            "text": "That's a well-balanced plan. I look forward to seeing it.",
+            "audio": "listening/audio/9725229765adc9f7e747610c5fddb6c4.mp3"
           }
         ],
         "questions": [
@@ -5850,43 +6266,53 @@
         "script": [
           {
             "speaker": "Lecturer",
-            "text": "This week we turn to a single instrument with a long cultural history: the Celtic harp. The Celtic harp is also known by its Gaelic name, the clarsach."
+            "text": "This week we turn to a single instrument with a long cultural history: the Celtic harp. The Celtic harp is also known by its Gaelic name, the clarsach.",
+            "audio": "listening/audio/eed6ec3b288a709da68815a14f32715b.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Unlike modern harps, the earliest instruments were strung with wire made of brass, which gave them a bright, bell-like tone."
+            "text": "Unlike modern harps, the earliest instruments were strung with wire made of brass, which gave them a bright, bell-like tone.",
+            "audio": "listening/audio/d4cd42f0c2f29ab5293a431c7ab159ac.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "In medieval times, the harper held an honoured position in the household of a chief, ranking above most other servants."
+            "text": "In medieval times, the harper held an honoured position in the household of a chief, ranking above most other servants.",
+            "audio": "listening/audio/4460b686214ce8dcfef368df43248434.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "The instrument's importance grew beyond music. Over time the harp became a national symbol of Ireland, appearing on coins and flags."
+            "text": "The instrument's importance grew beyond music. Over time the harp became a national symbol of Ireland, appearing on coins and flags.",
+            "audio": "listening/audio/c6b3e9288c155abd01d0956166185227.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Playing technique was distinctive. To pluck the wire strings, players grew their fingernails long and used them rather than the fingertips."
+            "text": "Playing technique was distinctive. To pluck the wire strings, players grew their fingernails long and used them rather than the fingertips.",
+            "audio": "listening/audio/f81250e0e9eba6ac84920679c6fcdef9.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Sadly the art did not last. By the eighteenth century the old harping tradition was in serious decline."
+            "text": "Sadly the art did not last. By the eighteenth century the old harping tradition was in serious decline.",
+            "audio": "listening/audio/43aaf171b00a5e0857e5ae78c1fbf501.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Fortunately a collector called Edward Bunting wrote down many of the old tunes before they were lost forever."
+            "text": "Fortunately a collector called Edward Bunting wrote down many of the old tunes before they were lost forever.",
+            "audio": "listening/audio/9b0366b2d9189eeac5f79ba39451df52.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "He gathered much of his material when he attended a famous harp festival held in Belfast in 1792."
+            "text": "He gathered much of his material when he attended a famous harp festival held in Belfast in 1792.",
+            "audio": "listening/audio/1f3c4ebc11e27261a63287001e7754c1.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "When interest revived, the instrument changed. The nineteenth-century revival favoured harps strung with gut instead of wire, which produced a softer sound."
+            "text": "When interest revived, the instrument changed. The nineteenth-century revival favoured harps strung with gut instead of wire, which produced a softer sound.",
+            "audio": "listening/audio/f98b806f7479ae754117318b32bb6b3f.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "And the tradition lives on. Today the clarsach is especially popular in folk music across Scotland and Ireland."
+            "text": "And the tradition lives on. Today the clarsach is especially popular in folk music across Scotland and Ireland.",
+            "audio": "listening/audio/dcd5885e8a364cf0e41a333aa65b8dfb.mp3"
           }
         ],
         "questions": [
@@ -6036,87 +6462,108 @@
         "script": [
           {
             "speaker": "Woman",
-            "text": "Hello, Evening Classes office, how can I help?"
+            "text": "Hello, Evening Classes office, how can I help?",
+            "audio": "listening/audio/7ec1ddff347c79c8564d7f2e242dd55c.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Hi, I'd like to sign up for one of your cookery courses."
+            "text": "Hi, I'd like to sign up for one of your cookery courses.",
+            "audio": "listening/audio/fc7a48913dee0419e0982c70371e6aab.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Lovely. Which course would you like?"
+            "text": "Lovely. Which course would you like?",
+            "audio": "listening/audio/bd9f09848fa26643ce88339c6725deb4.mp3"
           },
           {
             "speaker": "Man",
-            "text": "The Italian cooking course, please."
+            "text": "The Italian cooking course, please.",
+            "audio": "listening/audio/537dc55cc46b5560e7e5e97f44abe240.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Good choice. That one runs on a Thursday evening."
+            "text": "Good choice. That one runs on a Thursday evening.",
+            "audio": "listening/audio/56c9ad1afd9c215546cd068e2114c4ee.mp3"
           },
           {
             "speaker": "Man",
-            "text": "What time does it start?"
+            "text": "What time does it start?",
+            "audio": "listening/audio/190ffc2c1ac1b443330e3d413cb385dd.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Classes start at 7 pm and finish around nine."
+            "text": "Classes start at 7 pm and finish around nine.",
+            "audio": "listening/audio/c062e704510346b5adf635db8383b167.mp3"
           },
           {
             "speaker": "Man",
-            "text": "And how long is the course?"
+            "text": "And how long is the course?",
+            "audio": "listening/audio/b1c05ed483b52504e43086ba38e223ff.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "It runs for 8 weeks in total."
+            "text": "It runs for 8 weeks in total.",
+            "audio": "listening/audio/c59c5c89301d4266746d9d753c634584.mp3"
           },
           {
             "speaker": "Man",
-            "text": "How much does it cost?"
+            "text": "How much does it cost?",
+            "audio": "listening/audio/1e3d581cea7414242ed442ab68945e91.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "The full course costs £120, including all ingredients."
+            "text": "The full course costs £120, including all ingredients.",
+            "audio": "listening/audio/0029aaf1bbc1a09418cf21e23ed851ab.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Where is it held?"
+            "text": "Where is it held?",
+            "audio": "listening/audio/48acf0ee31c1e47223e58ba21cc75ac8.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "It takes place in the community hall on the high street."
+            "text": "It takes place in the community hall on the high street.",
+            "audio": "listening/audio/71ee5f5808c8b7e66694105b47f0f7bf.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Is there anything I need to bring?"
+            "text": "Is there anything I need to bring?",
+            "audio": "listening/audio/6113acd3fc44c53c0a0d79377aaad0d7.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Just bring an apron — everything else is provided."
+            "text": "Just bring an apron — everything else is provided.",
+            "audio": "listening/audio/e237f82973750ffdc5f4d1f676d8e003.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Who teaches the course?"
+            "text": "Who teaches the course?",
+            "audio": "listening/audio/ca57873d1c97962d9eb04ab96e03b77c.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "The tutor is a chef called Marco, who's been with us for years."
+            "text": "The tutor is a chef called Marco, who's been with us for years.",
+            "audio": "listening/audio/a19bede0185c1df5b5bf5b4781fb0c41.mp3"
           },
           {
             "speaker": "Man",
-            "text": "Since the ingredients are included, do I need anything to take food home?"
+            "text": "Since the ingredients are included, do I need anything to take food home?",
+            "audio": "listening/audio/16cca290ff25f1185cacfd1210074a88.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Yes, it's a good idea to bring a container for any leftovers."
+            "text": "Yes, it's a good idea to bring a container for any leftovers.",
+            "audio": "listening/audio/98cd657020a3e3050f23647d1d9a4119.mp3"
           },
           {
             "speaker": "Man",
-            "text": "When do I need to register by?"
+            "text": "When do I need to register by?",
+            "audio": "listening/audio/2eb1b88d7b6b196ec09dd00bf830166b.mp3"
           },
           {
             "speaker": "Woman",
-            "text": "Please register by Friday, as places fill up quickly."
+            "text": "Please register by Friday, as places fill up quickly.",
+            "audio": "listening/audio/ecbcf5b663096c159eca31961c58e7b7.mp3"
           }
         ],
         "questions": [
@@ -6264,47 +6711,58 @@
         "script": [
           {
             "speaker": "Announcer",
-            "text": "Welcome to Ashworth Farm Park. Let me talk you through the map on your ticket so you can plan your day."
+            "text": "Welcome to Ashworth Farm Park. Let me talk you through the map on your ticket so you can plan your day.",
+            "audio": "listening/audio/9d606f3fe82e749a61aaad787e183438.mp3"
           },
           {
             "speaker": "Announcer",
-            "text": "As you pass through the entrance turnstile, the farm shop is immediately on your left, so do call in on your way out."
+            "text": "As you pass through the entrance turnstile, the farm shop is immediately on your left, so do call in on your way out.",
+            "audio": "listening/audio/cf1bc03839b623ed98ee66a89c196e7b.mp3"
           },
           {
             "speaker": "Announcer",
-            "text": "Walk straight ahead along the main track and you'll come to the petting zoo in the very centre of the park."
+            "text": "Walk straight ahead along the main track and you'll come to the petting zoo in the very centre of the park.",
+            "audio": "listening/audio/f58e185a2c3d84cafc10a34ec4cdb089.mp3"
           },
           {
             "speaker": "Announcer",
-            "text": "Beyond the petting zoo, at the far end of the track, is the large adventure playground."
+            "text": "Beyond the petting zoo, at the far end of the track, is the large adventure playground.",
+            "audio": "listening/audio/f6e3c36bece0d7cacd0fb9d5077c576a.mp3"
           },
           {
             "speaker": "Announcer",
-            "text": "The tractor rides leave from a point on the eastern side, next to the duck pond."
+            "text": "The tractor rides leave from a point on the eastern side, next to the duck pond.",
+            "audio": "listening/audio/ee89dc05e863595e665369eabde8f019.mp3"
           },
           {
             "speaker": "Announcer",
-            "text": "For lunch, the picnic barn is over on the western side, opposite the tractor stop."
+            "text": "For lunch, the picnic barn is over on the western side, opposite the tractor stop.",
+            "audio": "listening/audio/85e9add11262fae1498e80ae7c334946.mp3"
           },
           {
             "speaker": "Announcer",
-            "text": "A few rules for everyone's safety. Dogs are welcome throughout the park but must be kept on a lead at all times."
+            "text": "A few rules for everyone's safety. Dogs are welcome throughout the park but must be kept on a lead at all times.",
+            "audio": "listening/audio/e33df49244623874e222c9d327c7b07f.mp3"
           },
           {
             "speaker": "Announcer",
-            "text": "Most attractions are free, though the tractor ride costs an extra £2 per person."
+            "text": "Most attractions are free, though the tractor ride costs an extra £2 per person.",
+            "audio": "listening/audio/f5626e0d05acc2102501cd26eefe60e8.mp3"
           },
           {
             "speaker": "Announcer",
-            "text": "For safety, all children must stay with an adult while in the park."
+            "text": "For safety, all children must stay with an adult while in the park.",
+            "audio": "listening/audio/0e77843cb0aef5a09b645e3586a1dd73.mp3"
           },
           {
             "speaker": "Announcer",
-            "text": "Please note the park closes at 5 pm today, and last entry is at four."
+            "text": "Please note the park closes at 5 pm today, and last entry is at four.",
+            "audio": "listening/audio/aa45311c699b44d7977d67f7ee02c265.mp3"
           },
           {
             "speaker": "Announcer",
-            "text": "Finally, if a child gets lost, please bring them to the information point near the entrance."
+            "text": "Finally, if a child gets lost, please bring them to the information point near the entrance.",
+            "audio": "listening/audio/11810b70d9781c3511651a63ac41ace4.mp3"
           }
         ],
         "questions": [
@@ -6484,67 +6942,83 @@
         "script": [
           {
             "speaker": "Tutor",
-            "text": "You're researching prehistoric cave art. What drew you to the topic?"
+            "text": "You're researching prehistoric cave art. What drew you to the topic?",
+            "audio": "listening/audio/3f0d365a66eec948aa013e866745d8e4.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "Honestly, I was amazed that some paintings are over thirty thousand years old."
+            "text": "Honestly, I was amazed that some paintings are over thirty thousand years old.",
+            "audio": "listening/audio/e1303b9c6a4a6a1210824963a992fb0b.mp3"
           },
           {
             "speaker": "Sam",
-            "text": "We're focusing on one region in particular, rather than trying to cover everything."
+            "text": "We're focusing on one region in particular, rather than trying to cover everything.",
+            "audio": "listening/audio/427b5bf59e0d8644ee5c1e46b20b6db0.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "A wise decision. What animals appear most often?"
+            "text": "A wise decision. What animals appear most often?",
+            "audio": "listening/audio/6c820c774667f0de0d6debe7b70569ce.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "At our main site the animals most often painted were horses, again and again."
+            "text": "At our main site the animals most often painted were horses, again and again.",
+            "audio": "listening/audio/cc8dc20d810a2905a1fec403dd4446f5.mp3"
           },
           {
             "speaker": "Sam",
-            "text": "The pigments were made mainly from minerals. The red pigment came from ochre, which gives that reddish colour."
+            "text": "The pigments were made mainly from minerals. The red pigment came from ochre, which gives that reddish colour.",
+            "audio": "listening/audio/792a9bd7c6efd55073d326648329b0d1.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "How do researchers date the paintings?"
+            "text": "How do researchers date the paintings?",
+            "audio": "listening/audio/653971ebf3311579a6abb9166d681d55.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "The most reliable method now is radiocarbon dating of the charcoal in the pigment."
+            "text": "The most reliable method now is radiocarbon dating of the charcoal in the pigment.",
+            "audio": "listening/audio/13bdf33ac2fb99144a4590b9db66fbeb.mp3"
           },
           {
             "speaker": "Sam",
-            "text": "There's a lot of debate about why the art was made. We're arguing it was probably linked to rituals."
+            "text": "There's a lot of debate about why the art was made. We're arguing it was probably linked to rituals.",
+            "audio": "listening/audio/44137bdd5da71b96dd15a9f641a9cac8.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "Interesting. Now, you were going to compare several sites. Tell me about each."
+            "text": "Interesting. Now, you were going to compare several sites. Tell me about each.",
+            "audio": "listening/audio/ba0f6f6bb31b6422e7bb7b07d308650a.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "The Valley Cave is best known for its hand stencils, made by blowing pigment around a hand."
+            "text": "The Valley Cave is best known for its hand stencils, made by blowing pigment around a hand.",
+            "audio": "listening/audio/49a9003fb92433360b6ed8f9d8083d00.mp3"
           },
           {
             "speaker": "Sam",
-            "text": "The Twin Caves are remarkable for a whole ceiling covered in painted bulls."
+            "text": "The Twin Caves are remarkable for a whole ceiling covered in painted bulls.",
+            "audio": "listening/audio/d8ebb47e166b235898c5d626c03c26fd.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "The River Cave contains what many think are the earliest known paintings in the region."
+            "text": "The River Cave contains what many think are the earliest known paintings in the region.",
+            "audio": "listening/audio/5d82699f7a2b8558e113fc3e06381359.mp3"
           },
           {
             "speaker": "Sam",
-            "text": "The Hillside Shelter is unusual because it shows images of extinct animals such as mammoths."
+            "text": "The Hillside Shelter is unusual because it shows images of extinct animals such as mammoths.",
+            "audio": "listening/audio/70b01b950bdddf43934732738eb096a9.mp3"
           },
           {
             "speaker": "Priya",
-            "text": "And the Deep Gallery is studied for its remarkable musical acoustics, which may have mattered to the artists."
+            "text": "And the Deep Gallery is studied for its remarkable musical acoustics, which may have mattered to the artists.",
+            "audio": "listening/audio/cf458f12c47762451d91fb85817c29c9.mp3"
           },
           {
             "speaker": "Tutor",
-            "text": "That's a strong comparative framework. Well done."
+            "text": "That's a strong comparative framework. Well done.",
+            "audio": "listening/audio/d126512577c79d71c1ac4aa511e39815.mp3"
           }
         ],
         "questions": [
@@ -6723,43 +7197,53 @@
         "script": [
           {
             "speaker": "Lecturer",
-            "text": "Today's lecture concerns one of the greatest achievements in human history: the settlement of the Pacific. Over many centuries, Polynesian peoples settled islands right across the Pacific Ocean."
+            "text": "Today's lecture concerns one of the greatest achievements in human history: the settlement of the Pacific. Over many centuries, Polynesian peoples settled islands right across the Pacific Ocean.",
+            "audio": "listening/audio/c2729d68a042a76928113aae301c46da.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "They made these journeys in large double-hulled canoes capable of carrying whole families, along with their supplies."
+            "text": "They made these journeys in large double-hulled canoes capable of carrying whole families, along with their supplies.",
+            "audio": "listening/audio/c24bf5539bd1810abca6d93c98260f5f.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "So how did they find their way with no instruments? At night, navigators found their way by reading the position of the stars."
+            "text": "So how did they find their way with no instruments? At night, navigators found their way by reading the position of the stars.",
+            "audio": "listening/audio/88bbddd2c379f5727e09c4dc6908a3c7.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "During the day they studied the ocean swells to judge direction, feeling the rhythm of the waves against the hull."
+            "text": "During the day they studied the ocean swells to judge direction, feeling the rhythm of the waves against the hull.",
+            "audio": "listening/audio/1a56d072d978c8e5825d838c77844d18.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "Other natural signs helped too. The flight of seabirds was a reliable sign that land was near."
+            "text": "Other natural signs helped too. The flight of seabirds was a reliable sign that land was near.",
+            "audio": "listening/audio/ffdd94aecab03f36d7d712ac82ab86e4.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "These were not one-way trips of chance. The settlers carried plants and animals with them to establish on new islands."
+            "text": "These were not one-way trips of chance. The settlers carried plants and animals with them to establish on new islands.",
+            "audio": "listening/audio/8f50539ab323e84c07dcbdbb12c8c6a3.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "How was such expertise preserved? All this knowledge was passed down by word of mouth, never written."
+            "text": "How was such expertise preserved? All this knowledge was passed down by word of mouth, never written.",
+            "audio": "listening/audio/2fa78e2da037964623a0d1bc21b71635.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "The settlement took a very long time. Among the last islands to be settled was New Zealand, around seven hundred years ago."
+            "text": "The settlement took a very long time. Among the last islands to be settled was New Zealand, around seven hundred years ago.",
+            "audio": "listening/audio/2fdfe9ac220758c7fbf66e17667faccf.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "For a long time scholars doubted these feats were possible. So in the 1970s a traditional canoe was built to test these navigation theories."
+            "text": "For a long time scholars doubted these feats were possible. So in the 1970s a traditional canoe was built to test these navigation theories.",
+            "audio": "listening/audio/fedf3f64525e7bbf4d09e55ed14945d5.mp3"
           },
           {
             "speaker": "Lecturer",
-            "text": "The successful voyage proved that the ancient migrations had been deliberate, not accidental drifting."
+            "text": "The successful voyage proved that the ancient migrations had been deliberate, not accidental drifting.",
+            "audio": "listening/audio/0002c039c0a5bbd4e608a2f92823a5a7.mp3"
           }
         ],
         "questions": [

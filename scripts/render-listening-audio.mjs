@@ -71,10 +71,13 @@ async function renderOne(voiceId, text, out) {
 }
 
 const tests = JSON.parse(readFileSync(TESTS, "utf8"));
+const LIMARG = (process.argv.find((a) => a.startsWith("--limit=")) || "").split("=")[1];
+const LIMIT = LIMARG ? parseInt(LIMARG, 10) : tests.length;
 const pool = await pools();
 let chars = 0, todo = 0, skipped = 0, rendered = 0;
 
 for (let ti = 0; ti < tests.length; ti++) {
+  if (ti >= LIMIT) continue; // only render the first LIMIT tests; the rest fall back to browser voices
   const t = tests[ti];
   for (const s of t.sections || []) {
     const vmap = voiceMap((s.script || []).map((l) => l.speaker || "Narrator"), pool, ti); // offset = test index → varied cast
