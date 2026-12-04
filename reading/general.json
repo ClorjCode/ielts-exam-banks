@@ -20,7 +20,14 @@
             "type": "gap",
             "prompt": "On Saturdays the library closes at ____.",
             "answer": "1 p.m.",
-            "accept": ["1pm", "1 pm", "13:00", "1 o'clock", "1pm.", "1 p.m"],
+            "accept": [
+              "1pm",
+              "1 pm",
+              "13:00",
+              "1 o'clock",
+              "1pm.",
+              "1 p.m"
+            ],
             "maxWords": 2,
             "explanation": "The notice states the library opens 'from 10 a.m. to 1 p.m. on Saturday', so it closes at 1 p.m."
           },
@@ -40,7 +47,9 @@
             "type": "gap",
             "prompt": "Members can borrow a maximum of ____ items at a time.",
             "answer": "twelve",
-            "accept": ["12"],
+            "accept": [
+              "12"
+            ],
             "maxWords": 1,
             "explanation": "'Members may borrow up to twelve items at a time.'"
           },
@@ -50,7 +59,11 @@
             "type": "gap",
             "prompt": "DVDs and magazines must be returned within ____.",
             "answer": "one week",
-            "accept": ["1 week", "a week", "one week."],
+            "accept": [
+              "1 week",
+              "a week",
+              "one week."
+            ],
             "maxWords": 2,
             "explanation": "'DVDs and magazines must be returned within one week.'"
           },
@@ -60,7 +73,11 @@
             "type": "gap",
             "prompt": "Late books are charged a fine of ____ per day.",
             "answer": "20 pence",
-            "accept": ["20p", "twenty pence", "20 p"],
+            "accept": [
+              "20p",
+              "twenty pence",
+              "20 p"
+            ],
             "maxWords": 2,
             "explanation": "'A fine of 20 pence per day is charged on late books.'"
           },
@@ -69,7 +86,11 @@
             "number": 6,
             "type": "matching",
             "prompt": "Which cottage welcomes guests who are bringing a dog?",
-            "options": ["A", "B", "C"],
+            "options": [
+              "A",
+              "B",
+              "C"
+            ],
             "answer": "B",
             "explanation": "Hilltop Barn (B) states 'Two well-behaved dogs are welcome.' Rose Cottage says 'no pets'."
           },
@@ -78,7 +99,11 @@
             "number": 7,
             "type": "matching",
             "prompt": "Which cottage is within walking distance of shops?",
-            "options": ["A", "B", "C"],
+            "options": [
+              "A",
+              "B",
+              "C"
+            ],
             "answer": "C",
             "explanation": "Mill House (C) is 'a short stroll from two shops and a traditional pub'."
           },
@@ -87,7 +112,11 @@
             "number": 8,
             "type": "matching",
             "prompt": "Which cottage has no internet connection?",
-            "options": ["A", "B", "C"],
+            "options": [
+              "A",
+              "B",
+              "C"
+            ],
             "answer": "C",
             "explanation": "Mill House (C) states 'there is no internet access at the property', whereas Rose Cottage includes 'fast broadband'."
           },
@@ -96,7 +125,11 @@
             "number": 9,
             "type": "matching",
             "prompt": "Which cottage is nearest to the sea?",
-            "options": ["A", "B", "C"],
+            "options": [
+              "A",
+              "B",
+              "C"
+            ],
             "answer": "A",
             "explanation": "Rose Cottage (A) is 'just a five-minute walk from a sandy beach'."
           },
@@ -149,7 +182,10 @@
             "type": "gap",
             "prompt": "Full-time staff are entitled to ____ days of paid holiday a year, on top of public holidays.",
             "answer": "25",
-            "accept": ["twenty-five", "twenty five"],
+            "accept": [
+              "twenty-five",
+              "twenty five"
+            ],
             "maxWords": 1,
             "explanation": "'Full-time employees are entitled to 25 days of paid holiday each year, in addition to public holidays.'"
           },
@@ -159,7 +195,9 @@
             "type": "gap",
             "prompt": "A maximum of ____ unused leave days may be carried over into the next year.",
             "answer": "five",
-            "accept": ["5"],
+            "accept": [
+              "5"
+            ],
             "maxWords": 1,
             "explanation": "'Up to five unused days may be carried over into the following year.'"
           },
@@ -169,7 +207,11 @@
             "type": "gap",
             "prompt": "Any leave carried over must be taken before ____.",
             "answer": "31 March",
-            "accept": ["31st March", "March 31", "31 march"],
+            "accept": [
+              "31st March",
+              "March 31",
+              "31 march"
+            ],
             "maxWords": 2,
             "explanation": "Carried-over days 'must be taken before 31 March or they will be lost'."
           },
@@ -210,7 +252,12 @@
             "number": 21,
             "type": "mcq",
             "prompt": "How often must employees complete fire safety training?",
-            "options": ["Every year", "Every two years", "Every six months", "Only once while employed"],
+            "options": [
+              "Every year",
+              "Every two years",
+              "Every six months",
+              "Only once while employed"
+            ],
             "answer": "Every two years",
             "explanation": "'All employees are required to complete fire safety training once every two years.'"
           },
@@ -219,7 +266,12 @@
             "number": 22,
             "type": "mcq",
             "prompt": "How should employees reserve a place on a session?",
-            "options": ["By emailing the Facilities team", "By adding their name to a list on the noticeboard", "By registering on the company website", "By telephoning the instructor"],
+            "options": [
+              "By emailing the Facilities team",
+              "By adding their name to a list on the noticeboard",
+              "By registering on the company website",
+              "By telephoning the instructor"
+            ],
             "answer": "By adding their name to a list on the noticeboard",
             "explanation": "'Please sign up for ONE session only by adding your name to the list on the noticeboard outside the staff kitchen.'"
           },
@@ -228,7 +280,12 @@
             "number": 23,
             "type": "mcq",
             "prompt": "What are participants advised to do to prepare?",
-            "options": ["Bring their own fire extinguisher", "Read a safety manual in advance", "Dress suitably for outdoor conditions", "Arrive one hour early"],
+            "options": [
+              "Bring their own fire extinguisher",
+              "Read a safety manual in advance",
+              "Dress suitably for outdoor conditions",
+              "Arrive one hour early"
+            ],
             "answer": "Dress suitably for outdoor conditions",
             "explanation": "'There will be a short practical exercise outdoors, so please dress appropriately for the weather.'"
           },
@@ -238,7 +295,9 @@
             "type": "gap",
             "prompt": "Each session is limited to ____ people.",
             "answer": "fifteen",
-            "accept": ["15"],
+            "accept": [
+              "15"
+            ],
             "maxWords": 1,
             "explanation": "'Places are limited to fifteen people per session.'"
           },
@@ -248,7 +307,9 @@
             "type": "gap",
             "prompt": "Each session lasts approximately ____ minutes.",
             "answer": "90",
-            "accept": ["ninety"],
+            "accept": [
+              "ninety"
+            ],
             "maxWords": 1,
             "explanation": "The sessions start at 2 p.m. 'and lasting approximately 90 minutes'."
           },
@@ -258,7 +319,9 @@
             "type": "gap",
             "prompt": "Staff who cannot attend either date must contact the ____ team to arrange alternative training.",
             "answer": "Facilities",
-            "accept": ["facilities"],
+            "accept": [
+              "facilities"
+            ],
             "maxWords": 1,
             "explanation": "'Employees who cannot attend either date must contact the Facilities team to arrange alternative training.'"
           }
@@ -441,7 +504,11 @@
             "type": "gap",
             "prompt": "During the 1940s campaign, the number of plots rose to about ____.",
             "answer": "1.5 million",
-            "accept": ["1,500,000", "one and a half million", "1.5m"],
+            "accept": [
+              "1,500,000",
+              "one and a half million",
+              "1.5m"
+            ],
             "maxWords": 2,
             "explanation": "Paragraph C: the campaign 'saw the number of plots rise to around 1.5 million'."
           },
@@ -451,7 +518,9 @@
             "type": "gap",
             "prompt": "Research shows that regular gardening lowers ____ and reduces stress.",
             "answer": "blood pressure",
-            "accept": ["one's blood pressure"],
+            "accept": [
+              "one's blood pressure"
+            ],
             "maxWords": 2,
             "explanation": "Paragraph E: gardening 'lowers blood pressure and reduces the symptoms of stress and mild depression'."
           },
@@ -461,9 +530,1072 @@
             "type": "gap",
             "prompt": "In built-up areas, allotments act as green ____ that let wildlife move safely through the city.",
             "answer": "corridors",
-            "accept": ["corridor"],
+            "accept": [
+              "corridor"
+            ],
             "maxWords": 1,
             "explanation": "Paragraph F: allotments 'act as green corridors, allowing creatures to move safely through the city'."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt-2",
+    "variant": "general",
+    "title": "General Training Reading — Test 2",
+    "passages": [
+      {
+        "id": "s1",
+        "title": "Section 1 — Social survival",
+        "intro": "You should spend about 20 minutes on Questions 1–13.",
+        "paragraphs": [
+          "RIVERSIDE COMMUNITY LIBRARY\n\nRiverside Community Library is open from Monday to Saturday. On weekdays the library opens at 9 a.m. and closes at 7 p.m., except on Wednesdays, when it closes early at 1 p.m. for staff training. On Saturdays the hours are 10 a.m. to 4 p.m. The library is closed all day Sunday.\n\nMembers may borrow up to eight books at a time for a period of three weeks. Items may be renewed twice, either online or by telephone, provided no other reader has reserved them. A charge of 15 pence per day is made for each overdue item, up to a maximum of £5 per book. Lost or damaged items must be paid for in full.\n\nThe children's section, on the first floor, runs a free storytelling hour every Saturday at 11 a.m. No booking is required. The ground-floor computer suite may be used free of charge for up to one hour per day; longer sessions cost £2 per hour and must be booked in advance at the front desk.",
+          "GREENFIELD FARMERS' MARKET\n\nGreenfield Farmers' Market takes place in the Town Hall car park on the second and fourth Sunday of every month, from 8 a.m. until 1 p.m. Entry is free. More than forty stalls sell fruit, vegetables, cheese, bread, honey and plants, all produced within thirty miles of the town.\n\nParking at the Town Hall is not available during the market, but the nearby Station Road car park is free on Sundays. Dogs on leads are welcome. Stallholders cannot accept card payments, so please bring cash; a cash machine is located outside the bank on the High Street.\n\nIf you would like to sell your own produce, stall applications should be sent to the market manager at least one month before the date you wish to attend.",
+          "OAKWOOD SWIMMING POOL\n\nOakwood Swimming Pool offers lanes for serious swimmers as well as family sessions. Early-morning lane swimming runs from 6.30 a.m. to 8.30 a.m. on weekdays. Family splash sessions, when toys and floats are provided, take place on Saturday and Sunday afternoons from 2 p.m. to 4 p.m.\n\nChildren under the age of eight must be accompanied in the water by an adult at all times. A café on the upper level serves hot drinks and light meals and is open throughout the day."
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "number": 1,
+            "type": "tfng",
+            "prompt": "Riverside Community Library closes at 1 p.m. on Wednesdays.",
+            "answer": "TRUE",
+            "explanation": "Text 1 states the library closes early at 1 p.m. on Wednesdays for staff training."
+          },
+          {
+            "id": "q2",
+            "number": 2,
+            "type": "tfng",
+            "prompt": "Readers are charged for returning books late.",
+            "answer": "TRUE",
+            "explanation": "A charge of 15 pence per day is made for each overdue item."
+          },
+          {
+            "id": "q3",
+            "number": 3,
+            "type": "tfng",
+            "prompt": "The children's storytelling hour takes place every day.",
+            "answer": "FALSE",
+            "explanation": "The storytelling hour is held every Saturday at 11 a.m., not daily."
+          },
+          {
+            "id": "q4",
+            "number": 4,
+            "type": "tfng",
+            "prompt": "The goods sold at the farmers' market are produced locally.",
+            "answer": "TRUE",
+            "explanation": "All produce is made within thirty miles of the town."
+          },
+          {
+            "id": "q5",
+            "number": 5,
+            "type": "tfng",
+            "prompt": "The Station Road car park charges a fee on Sundays.",
+            "answer": "FALSE",
+            "explanation": "The Station Road car park is free on Sundays."
+          },
+          {
+            "id": "q6",
+            "number": 6,
+            "type": "tfng",
+            "prompt": "The café at Oakwood Swimming Pool serves alcoholic drinks.",
+            "answer": "NOT GIVEN",
+            "explanation": "The text says the café serves hot drinks and light meals but says nothing about alcohol."
+          },
+          {
+            "id": "q7",
+            "number": 7,
+            "type": "gap",
+            "prompt": "Library members may borrow a maximum of ____ books at one time.",
+            "answer": "eight",
+            "accept": [
+              "8"
+            ],
+            "maxWords": 1,
+            "explanation": "Members may borrow up to eight books at a time."
+          },
+          {
+            "id": "q8",
+            "number": 8,
+            "type": "gap",
+            "prompt": "The charge for an overdue library item is ____ per day.",
+            "answer": "15 pence",
+            "accept": [
+              "15p",
+              "fifteen pence",
+              "15 pence"
+            ],
+            "maxWords": 2,
+            "explanation": "A charge of 15 pence per day is made for each overdue item."
+          },
+          {
+            "id": "q9",
+            "number": 9,
+            "type": "gap",
+            "prompt": "The farmers' market is held in the ____ of the Town Hall.",
+            "answer": "car park",
+            "accept": [
+              "car park",
+              "carpark"
+            ],
+            "maxWords": 2,
+            "explanation": "The market takes place in the Town Hall car park."
+          },
+          {
+            "id": "q10",
+            "number": 10,
+            "type": "gap",
+            "prompt": "A ____ is located outside the bank on the High Street.",
+            "answer": "cash machine",
+            "accept": [
+              "cash machine",
+              "cashpoint",
+              "ATM"
+            ],
+            "maxWords": 2,
+            "explanation": "A cash machine is located outside the bank on the High Street."
+          },
+          {
+            "id": "q11",
+            "number": 11,
+            "type": "gap",
+            "prompt": "People who wish to sell produce must apply at least ____ before the date.",
+            "answer": "one month",
+            "accept": [
+              "one month",
+              "a month",
+              "1 month"
+            ],
+            "maxWords": 2,
+            "explanation": "Stall applications should be sent at least one month before the date."
+          },
+          {
+            "id": "q12",
+            "number": 12,
+            "type": "gap",
+            "prompt": "Toys and floats are provided during the ____ sessions at the pool.",
+            "answer": "family splash",
+            "accept": [
+              "family splash",
+              "family"
+            ],
+            "maxWords": 2,
+            "explanation": "During family splash sessions, toys and floats are provided."
+          },
+          {
+            "id": "q13",
+            "number": 13,
+            "type": "gap",
+            "prompt": "The pool café is located on the ____ of the building.",
+            "answer": "upper level",
+            "accept": [
+              "upper level",
+              "top level"
+            ],
+            "maxWords": 2,
+            "explanation": "A café on the upper level serves hot drinks and light meals."
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "title": "Section 2 — Workplace survival",
+        "intro": "You should spend about 20 minutes on Questions 14–26.",
+        "paragraphs": [
+          "MERIDIAN RETAIL — STAFF HANDBOOK (EXTRACTS)\n\nAnnual Leave\nFull-time employees are entitled to 28 days of paid annual leave each year, including public holidays. The leave year runs from 1 January to 31 December. Requests for leave must be submitted through the online staff portal at least two weeks before the first day of absence. No more than three members of the same team may be on leave at the same time, so requests are approved in the order they are received. Up to five days of unused leave may be carried over into the following year, but these must be taken before the end of March.",
+          "Probation\nAll new employees serve a probationary period of three months. During this time, either the employee or the company may end the contract by giving one week's written notice. At the end of the probationary period, the line manager will hold a review meeting to confirm whether the appointment will be made permanent.",
+          "Sickness Absence\nIf you are unable to attend work because of illness, you must telephone your line manager before 9 a.m. on the first day of absence. An email or text message is not acceptable. For absences of up to seven days, you may complete a self-certification form on your return. Absences longer than seven days require a fit note from a doctor.",
+          "Training\nA half-day fire-safety course will be held in the staff room on Thursday 15 March, with two sessions, one at 9 a.m. and one at 2 p.m. All warehouse staff are required to attend one of the sessions. Office staff are welcome but not obliged to attend. Please add your name to the list on the noticeboard to reserve a place, as numbers are limited to twenty per session."
+        ],
+        "questions": [
+          {
+            "id": "q14",
+            "number": 14,
+            "type": "tfng",
+            "prompt": "Full-time staff receive 28 days of leave in addition to public holidays.",
+            "answer": "FALSE",
+            "explanation": "The 28 days include public holidays, not in addition to them."
+          },
+          {
+            "id": "q15",
+            "number": 15,
+            "type": "tfng",
+            "prompt": "Leave requests should be made at least two weeks in advance.",
+            "answer": "TRUE",
+            "explanation": "Requests must be submitted at least two weeks before the first day of absence."
+          },
+          {
+            "id": "q16",
+            "number": 16,
+            "type": "tfng",
+            "prompt": "Employees may carry over any amount of unused leave.",
+            "answer": "FALSE",
+            "explanation": "Only up to five days of unused leave may be carried over."
+          },
+          {
+            "id": "q17",
+            "number": 17,
+            "type": "tfng",
+            "prompt": "During probation, the contract can be ended with one week's notice.",
+            "answer": "TRUE",
+            "explanation": "During probation either party may end the contract by giving one week's written notice."
+          },
+          {
+            "id": "q18",
+            "number": 18,
+            "type": "tfng",
+            "prompt": "Staff may report sickness absence by email.",
+            "answer": "FALSE",
+            "explanation": "Staff must telephone; an email or text message is not acceptable."
+          },
+          {
+            "id": "q19",
+            "number": 19,
+            "type": "tfng",
+            "prompt": "Warehouse staff who miss the fire-safety course will be disciplined.",
+            "answer": "NOT GIVEN",
+            "explanation": "The text says warehouse staff must attend but says nothing about any penalty for missing it."
+          },
+          {
+            "id": "q20",
+            "number": 20,
+            "type": "gap",
+            "prompt": "Carried-over leave must be used before the end of ____.",
+            "answer": "March",
+            "accept": [
+              "March"
+            ],
+            "maxWords": 1,
+            "explanation": "Carried-over days must be taken before the end of March."
+          },
+          {
+            "id": "q21",
+            "number": 21,
+            "type": "gap",
+            "prompt": "On the first day of illness, staff must telephone their manager before ____.",
+            "answer": "9 a.m.",
+            "accept": [
+              "9 a.m.",
+              "9am",
+              "9 am",
+              "nine a.m.",
+              "9 o'clock"
+            ],
+            "maxWords": 2,
+            "explanation": "Staff must telephone before 9 a.m. on the first day of absence."
+          },
+          {
+            "id": "q22",
+            "number": 22,
+            "type": "gap",
+            "prompt": "For short absences, staff complete a ____ form on their return.",
+            "answer": "self-certification",
+            "accept": [
+              "self-certification",
+              "self certification"
+            ],
+            "maxWords": 2,
+            "explanation": "For absences of up to seven days, staff complete a self-certification form."
+          },
+          {
+            "id": "q23",
+            "number": 23,
+            "type": "gap",
+            "prompt": "A doctor's ____ is required for absences of more than seven days.",
+            "answer": "fit note",
+            "accept": [
+              "fit note",
+              "fit-note"
+            ],
+            "maxWords": 2,
+            "explanation": "Absences longer than seven days require a fit note from a doctor."
+          },
+          {
+            "id": "q24",
+            "number": 24,
+            "type": "mcq",
+            "prompt": "The probationary period for new employees lasts:",
+            "options": [
+              "A one week",
+              "B two weeks",
+              "C three months",
+              "D one year"
+            ],
+            "answer": "C three months",
+            "explanation": "All new employees serve a probationary period of three months."
+          },
+          {
+            "id": "q25",
+            "number": 25,
+            "type": "mcq",
+            "prompt": "The fire-safety course on 15 March is compulsory for:",
+            "options": [
+              "A all employees",
+              "B office staff",
+              "C warehouse staff",
+              "D line managers only"
+            ],
+            "answer": "C warehouse staff",
+            "explanation": "All warehouse staff are required to attend; office staff are not obliged to."
+          },
+          {
+            "id": "q26",
+            "number": 26,
+            "type": "mcq",
+            "prompt": "To reserve a place on the course, staff should:",
+            "options": [
+              "A email their manager",
+              "B telephone the office",
+              "C add their name to a list on the noticeboard",
+              "D complete the online portal"
+            ],
+            "answer": "C add their name to a list on the noticeboard",
+            "explanation": "Staff add their name to the list on the noticeboard to reserve a place."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "title": "Section 3 — General reading",
+        "intro": "You should spend about 20 minutes on Questions 27–40.",
+        "paragraphs": [
+          "THE STORY OF THE LIGHTHOUSE",
+          "A  For as long as people have sailed, they have needed a way to warn ships away from dangerous coasts and to guide them safely into harbour. The earliest 'lighthouses' were simply fires lit on hilltops near the shore. The most famous structure of the ancient world built for this purpose was the Pharos of Alexandria, a tower of pale stone completed in Egypt more than two thousand years ago. Said to stand over a hundred metres high, it burned a fire at its summit and was counted among the Seven Wonders of the ancient world. It survived for many centuries before a series of earthquakes finally brought it down.",
+          "B  For most of history, the greatest difficulty facing lighthouse builders was not the tower itself but the light. An open fire of wood or coal gave a strong glow but was hungry for fuel and threw out as much smoke as light. Candles were cleaner but far too weak to be seen at any distance. A real improvement came with oil lamps fitted with mirrors behind the flame, which gathered the scattered light and threw it outward in a beam. Even so, a keeper might burn through hundreds of litres of oil in a single long winter night.",
+          "C  The problem of weak light was finally solved in the early nineteenth century by a French engineer, Augustin-Jean Fresnel. Instead of relying on mirrors, he designed a lens made up of many separate rings of glass, each one bending the light a little so that almost all of it was concentrated into a single powerful beam. A Fresnel lens could make the light of a modest lamp visible for tens of kilometres out to sea. The design was so effective that lenses of this kind were installed in lighthouses all over the world and remained in use for well over a century.",
+          "D  Placing a tower where it was most needed often meant building on a bare rock battered by waves, far from land. The engineers who took on such work faced enormous difficulties. Stone had to be shaped on shore, numbered, and carried out by boat to be fitted together on the rock, sometimes during only a few calm hours each day. One celebrated tower on the Eddystone rocks off the English coast was rebuilt several times after storms and fire destroyed earlier versions. Its builders learned to lock the heavy blocks of stone together like the pieces of a puzzle, so that the sea could not pull them apart.",
+          "E  Running a lighthouse was a lonely business. Keepers, often working in pairs or threes, might spend weeks at a time cut off from the mainland, especially at the remote rock stations. Their days were ruled by routine: the lamp had to be cleaned, the oil topped up and the great lens polished every morning, and through the night at least one keeper stayed awake to watch the light. Supplies arrived by boat when the weather allowed, and bad storms could leave a station without fresh food for longer than anyone wished.",
+          "F  During the twentieth century, new technology slowly made the human keeper unnecessary. Electric lamps replaced oil, and timers, sensors and remote controls meant that a light could switch itself on at dusk and raise the alarm if anything went wrong. One by one, the keepers were withdrawn, until by the end of the century almost every lighthouse was automatic. For some the change was a relief from a hard and isolated life; for others it marked the end of a proud tradition that had often passed from parent to child over several generations.",
+          "G  Satellite navigation now guides most large ships, and some have questioned whether lighthouses are needed at all. Yet many still shine, serving as a dependable backup for when electronic systems fail and as a clear warning close to rocks and shallows. Beyond their practical use, the towers have become much-loved landmarks. A number of former keepers' cottages have been turned into holiday homes, and visitors climb the spiral stairs to enjoy the view and imagine the lives of those who once kept the light burning."
+        ],
+        "questions": [
+          {
+            "id": "q27",
+            "number": 27,
+            "type": "heading",
+            "prompt": "Paragraph B",
+            "options": [
+              "i. The challenge of producing a bright light",
+              "ii. A breakthrough in glass",
+              "iii. Building where the sea is cruellest",
+              "iv. A solitary and demanding job",
+              "v. Machines take over",
+              "vi. Still shining in the modern age",
+              "vii. The cost of running a lighthouse",
+              "viii. How ships navigate by the stars",
+              "ix. Famous shipwrecks of the past"
+            ],
+            "answer": "i. The challenge of producing a bright light",
+            "explanation": "Paragraph B explains that the hardest problem was the light itself — fire, candles and oil lamps all had drawbacks."
+          },
+          {
+            "id": "q28",
+            "number": 28,
+            "type": "heading",
+            "prompt": "Paragraph C",
+            "options": [
+              "i. The challenge of producing a bright light",
+              "ii. A breakthrough in glass",
+              "iii. Building where the sea is cruellest",
+              "iv. A solitary and demanding job",
+              "v. Machines take over",
+              "vi. Still shining in the modern age",
+              "vii. The cost of running a lighthouse",
+              "viii. How ships navigate by the stars",
+              "ix. Famous shipwrecks of the past"
+            ],
+            "answer": "ii. A breakthrough in glass",
+            "explanation": "Paragraph C describes Fresnel's lens made of rings of glass that concentrated the light."
+          },
+          {
+            "id": "q29",
+            "number": 29,
+            "type": "heading",
+            "prompt": "Paragraph D",
+            "options": [
+              "i. The challenge of producing a bright light",
+              "ii. A breakthrough in glass",
+              "iii. Building where the sea is cruellest",
+              "iv. A solitary and demanding job",
+              "v. Machines take over",
+              "vi. Still shining in the modern age",
+              "vii. The cost of running a lighthouse",
+              "viii. How ships navigate by the stars",
+              "ix. Famous shipwrecks of the past"
+            ],
+            "answer": "iii. Building where the sea is cruellest",
+            "explanation": "Paragraph D covers the difficulty of building towers on wave-battered rocks far from land."
+          },
+          {
+            "id": "q30",
+            "number": 30,
+            "type": "heading",
+            "prompt": "Paragraph E",
+            "options": [
+              "i. The challenge of producing a bright light",
+              "ii. A breakthrough in glass",
+              "iii. Building where the sea is cruellest",
+              "iv. A solitary and demanding job",
+              "v. Machines take over",
+              "vi. Still shining in the modern age",
+              "vii. The cost of running a lighthouse",
+              "viii. How ships navigate by the stars",
+              "ix. Famous shipwrecks of the past"
+            ],
+            "answer": "iv. A solitary and demanding job",
+            "explanation": "Paragraph E describes the lonely, routine-bound life of the keepers."
+          },
+          {
+            "id": "q31",
+            "number": 31,
+            "type": "heading",
+            "prompt": "Paragraph F",
+            "options": [
+              "i. The challenge of producing a bright light",
+              "ii. A breakthrough in glass",
+              "iii. Building where the sea is cruellest",
+              "iv. A solitary and demanding job",
+              "v. Machines take over",
+              "vi. Still shining in the modern age",
+              "vii. The cost of running a lighthouse",
+              "viii. How ships navigate by the stars",
+              "ix. Famous shipwrecks of the past"
+            ],
+            "answer": "v. Machines take over",
+            "explanation": "Paragraph F describes automation replacing the human keeper during the twentieth century."
+          },
+          {
+            "id": "q32",
+            "number": 32,
+            "type": "heading",
+            "prompt": "Paragraph G",
+            "options": [
+              "i. The challenge of producing a bright light",
+              "ii. A breakthrough in glass",
+              "iii. Building where the sea is cruellest",
+              "iv. A solitary and demanding job",
+              "v. Machines take over",
+              "vi. Still shining in the modern age",
+              "vii. The cost of running a lighthouse",
+              "viii. How ships navigate by the stars",
+              "ix. Famous shipwrecks of the past"
+            ],
+            "answer": "vi. Still shining in the modern age",
+            "explanation": "Paragraph G explains that lighthouses still serve as a backup and have become loved landmarks."
+          },
+          {
+            "id": "q33",
+            "number": 33,
+            "type": "tfng",
+            "prompt": "The Pharos of Alexandria was destroyed by enemies during a war.",
+            "answer": "FALSE",
+            "explanation": "The text says a series of earthquakes finally brought it down, not war."
+          },
+          {
+            "id": "q34",
+            "number": 34,
+            "type": "tfng",
+            "prompt": "Candles produced a light strong enough to be seen far out to sea.",
+            "answer": "FALSE",
+            "explanation": "Candles were cleaner than fire but far too weak to be seen at any distance."
+          },
+          {
+            "id": "q35",
+            "number": 35,
+            "type": "tfng",
+            "prompt": "The Fresnel lens used rings of glass rather than mirrors to focus the light.",
+            "answer": "TRUE",
+            "explanation": "Instead of relying on mirrors, Fresnel designed a lens made of many rings of glass."
+          },
+          {
+            "id": "q36",
+            "number": 36,
+            "type": "tfng",
+            "prompt": "The Eddystone lighthouse was the first tower ever built on a sea rock.",
+            "answer": "NOT GIVEN",
+            "explanation": "The text says the Eddystone tower was rebuilt several times but never claims it was the first ever built on a rock."
+          },
+          {
+            "id": "q37",
+            "number": 37,
+            "type": "gap",
+            "prompt": "Early oil lamps used ____ behind the flame to gather the light into a beam.",
+            "answer": "mirrors",
+            "accept": [
+              "mirrors"
+            ],
+            "maxWords": 1,
+            "explanation": "Oil lamps were fitted with mirrors behind the flame, which gathered the scattered light."
+          },
+          {
+            "id": "q38",
+            "number": 38,
+            "type": "gap",
+            "prompt": "A Fresnel lens could make a lamp visible for tens of ____ out to sea.",
+            "answer": "kilometres",
+            "accept": [
+              "kilometres",
+              "kilometers",
+              "km"
+            ],
+            "maxWords": 1,
+            "explanation": "A Fresnel lens could make the light visible for tens of kilometres out to sea."
+          },
+          {
+            "id": "q39",
+            "number": 39,
+            "type": "gap",
+            "prompt": "Builders locked the heavy blocks of stone together like the pieces of a ____.",
+            "answer": "puzzle",
+            "accept": [
+              "puzzle"
+            ],
+            "maxWords": 1,
+            "explanation": "Builders learned to lock the stone blocks together like the pieces of a puzzle."
+          },
+          {
+            "id": "q40",
+            "number": 40,
+            "type": "gap",
+            "prompt": "Many former keepers' ____ have been turned into holiday homes.",
+            "answer": "cottages",
+            "accept": [
+              "cottages"
+            ],
+            "maxWords": 1,
+            "explanation": "A number of former keepers' cottages have been turned into holiday homes."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gt-3",
+    "variant": "general",
+    "title": "General Training Reading — Test 3",
+    "passages": [
+      {
+        "id": "s1",
+        "title": "Section 1 — Social survival",
+        "intro": "You should spend about 20 minutes on Questions 1–13.",
+        "paragraphs": [
+          "HILLCREST LEISURE CENTRE — MEMBERSHIP\n\nHillcrest Leisure Centre offers three types of membership. The Standard membership (£28 per month) gives unlimited use of the gym and swimming pool. The Plus membership (£38 per month) adds free entry to all fitness classes and the sauna. The Off-Peak membership (£20 per month) may be used only before 4 p.m. on weekdays and is popular with students and retired people.\n\nAll new members must attend a free introductory session with a trainer before using the gym for the first time. Memberships are paid monthly by direct debit and can be cancelled with one month's notice. Members may freeze their membership for up to two months a year, for example while on holiday or recovering from injury, at no extra cost.\n\nTowels are not provided and must be brought from home or hired at reception for £1. Lockers require a £1 coin, which is returned at the end of your visit.",
+          "HOUSEHOLD RECYCLING — WESTBROOK AREA\n\nFrom Monday 6 April, household waste collections in the Westbrook area will change. General waste, in the grey bin, will be collected every two weeks on a Tuesday. Recycling, in the green bin, will also be collected every two weeks, on the alternate Tuesday. Garden waste, in the brown bin, will be collected monthly between March and November only; there is no garden-waste collection in winter.\n\nBins must be placed at the edge of your property by 7 a.m. on collection day. Glass bottles and jars should not be placed in the green bin but taken to one of the bottle banks in the town. Large items such as furniture cannot be collected with household waste; please book a special collection online or take them to the recycling centre on Mill Lane, which is open daily except Wednesday.",
+          "WESTBROOK ADULT EDUCATION — EVENING CLASSES\n\nWestbrook Adult Education Centre is now taking enrolments for its spring term, which begins on 13 April. Courses include conversational Spanish, watercolour painting, creative writing and digital photography. Most classes meet one evening a week for ten weeks.\n\nFees vary by course, but a 20 per cent discount is available to anyone who enrols before 30 March. Places on the photography course are limited, as each student needs access to a computer, and early booking is advised. Enrolment is online only; the centre no longer accepts enrolments by post or in person."
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "number": 1,
+            "type": "tfng",
+            "prompt": "The Off-Peak membership can be used at any time of day.",
+            "answer": "FALSE",
+            "explanation": "The Off-Peak membership may be used only before 4 p.m. on weekdays."
+          },
+          {
+            "id": "q2",
+            "number": 2,
+            "type": "tfng",
+            "prompt": "The Plus membership includes use of the sauna.",
+            "answer": "TRUE",
+            "explanation": "The Plus membership adds free entry to all fitness classes and the sauna."
+          },
+          {
+            "id": "q3",
+            "number": 3,
+            "type": "tfng",
+            "prompt": "Members can pause their membership for up to two months each year.",
+            "answer": "TRUE",
+            "explanation": "Members may freeze their membership for up to two months a year."
+          },
+          {
+            "id": "q4",
+            "number": 4,
+            "type": "tfng",
+            "prompt": "Recycling in the green bin is collected every week.",
+            "answer": "FALSE",
+            "explanation": "Recycling is collected every two weeks, on the alternate Tuesday."
+          },
+          {
+            "id": "q5",
+            "number": 5,
+            "type": "tfng",
+            "prompt": "Large items of furniture can be left out with the general waste.",
+            "answer": "FALSE",
+            "explanation": "Large items such as furniture cannot be collected with household waste."
+          },
+          {
+            "id": "q6",
+            "number": 6,
+            "type": "tfng",
+            "prompt": "The adult education centre offers a cookery course this term.",
+            "answer": "NOT GIVEN",
+            "explanation": "The listed courses are Spanish, watercolour painting, creative writing and photography; cookery is not mentioned."
+          },
+          {
+            "id": "q7",
+            "number": 7,
+            "type": "gap",
+            "prompt": "Before using the gym for the first time, new members must attend a free ____ session.",
+            "answer": "introductory",
+            "accept": [
+              "introductory",
+              "introduction"
+            ],
+            "maxWords": 1,
+            "explanation": "New members must attend a free introductory session with a trainer."
+          },
+          {
+            "id": "q8",
+            "number": 8,
+            "type": "gap",
+            "prompt": "Lockers at the leisure centre are operated with a ____ coin.",
+            "answer": "£1",
+            "accept": [
+              "£1",
+              "1 pound",
+              "one pound",
+              "pound"
+            ],
+            "maxWords": 2,
+            "explanation": "Lockers require a £1 coin, which is returned at the end of the visit."
+          },
+          {
+            "id": "q9",
+            "number": 9,
+            "type": "gap",
+            "prompt": "General waste is collected in the ____ bin.",
+            "answer": "grey",
+            "accept": [
+              "grey",
+              "gray"
+            ],
+            "maxWords": 1,
+            "explanation": "General waste goes in the grey bin."
+          },
+          {
+            "id": "q10",
+            "number": 10,
+            "type": "gap",
+            "prompt": "Bins must be put out by ____ on collection day.",
+            "answer": "7 a.m.",
+            "accept": [
+              "7 a.m.",
+              "7am",
+              "7 am",
+              "seven a.m."
+            ],
+            "maxWords": 2,
+            "explanation": "Bins must be placed at the edge of the property by 7 a.m."
+          },
+          {
+            "id": "q11",
+            "number": 11,
+            "type": "gap",
+            "prompt": "Furniture can be taken to the recycling centre on ____.",
+            "answer": "Mill Lane",
+            "accept": [
+              "Mill Lane"
+            ],
+            "maxWords": 2,
+            "explanation": "Large items can be taken to the recycling centre on Mill Lane."
+          },
+          {
+            "id": "q12",
+            "number": 12,
+            "type": "gap",
+            "prompt": "The spring term of evening classes begins on ____.",
+            "answer": "13 April",
+            "accept": [
+              "13 April",
+              "April 13",
+              "13th April"
+            ],
+            "maxWords": 2,
+            "explanation": "The spring term begins on 13 April."
+          },
+          {
+            "id": "q13",
+            "number": 13,
+            "type": "gap",
+            "prompt": "A discount of ____ is available to people who enrol before 30 March.",
+            "answer": "20%",
+            "accept": [
+              "20%",
+              "20 per cent",
+              "twenty per cent",
+              "20 percent",
+              "20"
+            ],
+            "maxWords": 2,
+            "explanation": "A 20 per cent discount is available for enrolling before 30 March."
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "title": "Section 2 — Workplace survival",
+        "intro": "You should spend about 20 minutes on Questions 14–26.",
+        "paragraphs": [
+          "BRIGHTWAY LOGISTICS — SUMMARY OF EMPLOYMENT TERMS\n\nHours and Pay\nYour standard working week is 37.5 hours, worked Monday to Friday between 8 a.m. and 6 p.m. Your exact start and finish times will be agreed with your supervisor. Salaries are paid monthly, on the last working day of each month, directly into your bank account. Any overtime must be approved in advance by your manager and is paid at the normal hourly rate plus 25 per cent.",
+          "Remote Working\nOffice-based employees may work from home for up to two days a week, by agreement with their line manager. Staff working remotely are expected to be contactable during normal working hours and to attend the office in person for team meetings, which are held every Monday. The company provides a laptop; employees are responsible for ensuring they have a reliable internet connection at home.",
+          "Notice\nDuring the first two years of employment, either party may end the contract by giving four weeks' notice. After two years, the notice the company must give increases by one week for each additional year of service, up to a maximum of twelve weeks. Employees are never required to give more than four weeks' notice.",
+          "Health and Safety\nEmployees who work at a computer for long periods are entitled to a free eye test every two years, paid for by the company. All staff must complete the online manual-handling course within their first month. Accidents, however minor, must be recorded in the accident book kept at the main reception."
+        ],
+        "questions": [
+          {
+            "id": "q14",
+            "number": 14,
+            "type": "tfng",
+            "prompt": "The standard working week at Brightway Logistics is 37.5 hours.",
+            "answer": "TRUE",
+            "explanation": "The standard working week is stated as 37.5 hours."
+          },
+          {
+            "id": "q15",
+            "number": 15,
+            "type": "tfng",
+            "prompt": "Overtime is paid at the same rate as normal working hours.",
+            "answer": "FALSE",
+            "explanation": "Overtime is paid at the normal hourly rate plus 25 per cent."
+          },
+          {
+            "id": "q16",
+            "number": 16,
+            "type": "tfng",
+            "prompt": "Remote workers must attend the office for the weekly team meeting.",
+            "answer": "TRUE",
+            "explanation": "Remote staff must attend the office in person for team meetings, held every Monday."
+          },
+          {
+            "id": "q17",
+            "number": 17,
+            "type": "tfng",
+            "prompt": "Employees must provide their own laptop when working from home.",
+            "answer": "FALSE",
+            "explanation": "The company provides a laptop; employees provide the internet connection."
+          },
+          {
+            "id": "q18",
+            "number": 18,
+            "type": "tfng",
+            "prompt": "An employee with ten years' service must give twelve weeks' notice to leave.",
+            "answer": "FALSE",
+            "explanation": "Employees are never required to give more than four weeks' notice; the increasing scale applies only to the company."
+          },
+          {
+            "id": "q19",
+            "number": 19,
+            "type": "tfng",
+            "prompt": "The company pays a higher salary to staff who work from home.",
+            "answer": "NOT GIVEN",
+            "explanation": "The text describes remote-working arrangements but says nothing about different pay for home workers."
+          },
+          {
+            "id": "q20",
+            "number": 20,
+            "type": "gap",
+            "prompt": "Computer users are entitled to a free ____ every two years.",
+            "answer": "eye test",
+            "accept": [
+              "eye test",
+              "eye-test"
+            ],
+            "maxWords": 2,
+            "explanation": "Employees who work at a computer are entitled to a free eye test every two years."
+          },
+          {
+            "id": "q21",
+            "number": 21,
+            "type": "gap",
+            "prompt": "New staff must complete the online ____ course within their first month.",
+            "answer": "manual-handling",
+            "accept": [
+              "manual-handling",
+              "manual handling"
+            ],
+            "maxWords": 2,
+            "explanation": "All staff must complete the online manual-handling course within their first month."
+          },
+          {
+            "id": "q22",
+            "number": 22,
+            "type": "gap",
+            "prompt": "Minor accidents must be recorded in the ____ at the main reception.",
+            "answer": "accident book",
+            "accept": [
+              "accident book"
+            ],
+            "maxWords": 2,
+            "explanation": "Accidents must be recorded in the accident book kept at the main reception."
+          },
+          {
+            "id": "q23",
+            "number": 23,
+            "type": "gap",
+            "prompt": "Staff working remotely must ensure they have a reliable ____ at home.",
+            "answer": "internet connection",
+            "accept": [
+              "internet connection",
+              "internet"
+            ],
+            "maxWords": 2,
+            "explanation": "Employees are responsible for having a reliable internet connection at home."
+          },
+          {
+            "id": "q24",
+            "number": 24,
+            "type": "mcq",
+            "prompt": "Overtime at Brightway Logistics:",
+            "options": [
+              "A is not paid",
+              "B must be approved beforehand",
+              "C can be taken as extra holiday",
+              "D is paid at double the normal rate"
+            ],
+            "answer": "B must be approved beforehand",
+            "explanation": "Any overtime must be approved in advance by the manager."
+          },
+          {
+            "id": "q25",
+            "number": 25,
+            "type": "mcq",
+            "prompt": "Office staff may work from home:",
+            "options": [
+              "A every day",
+              "B up to two days a week",
+              "C only on Mondays",
+              "D only with the director's approval"
+            ],
+            "answer": "B up to two days a week",
+            "explanation": "Office-based employees may work from home for up to two days a week."
+          },
+          {
+            "id": "q26",
+            "number": 26,
+            "type": "mcq",
+            "prompt": "The maximum notice the company must give an employee is:",
+            "options": [
+              "A four weeks",
+              "B eight weeks",
+              "C twelve weeks",
+              "D one year"
+            ],
+            "answer": "C twelve weeks",
+            "explanation": "The notice the company gives rises up to a maximum of twelve weeks."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "title": "Section 3 — General reading",
+        "intro": "You should spend about 20 minutes on Questions 27–40.",
+        "paragraphs": [
+          "THE REMARKABLE JOURNEY OF THE TOMATO",
+          "A  The tomato is so firmly associated with the cooking of Italy and the Mediterranean that many people are surprised to learn it is not native to Europe at all. Its wild ancestors grew along the western coast of South America, in the dry foothills of the Andes in what is now Peru and Ecuador. These wild plants bore fruits no larger than a pea. It was further north, in Mexico, that the tomato was first domesticated by the peoples of Central America, who grew larger varieties and gave the fruit the name from which our modern word derives.",
+          "B  When Spanish explorers brought the tomato back to Europe in the sixteenth century, it met with suspicion. The plant belongs to the nightshade family, some members of which are highly poisonous, and its bright fruit was widely believed to be dangerous. For many years it was grown only as a curiosity in gardens, admired for its appearance but not eaten. A persistent rumour that the tomato caused illness may in fact have had an unusual cause: wealthy diners ate from plates made with a high lead content, and the acid in the fruit drew the poisonous metal out of the dishware.",
+          "C  Acceptance came slowly, and it came first in the warm south. In the kitchens of Spain and especially Italy, cooks discovered that the tomato's rich flavour suited the local oil, garlic and herbs. By the eighteenth century it was being grown widely across southern Europe and had become an everyday ingredient. The cooler, wetter climate of northern Europe was less suited to the plant, and there the tomato remained a luxury for far longer.",
+          "D  From Europe the tomato travelled on around the world, carried by traders and settlers to Asia, Africa and North America. Today it is one of the most widely grown food plants on earth, and few cuisines have been left untouched by it. The sauces of Italy, the salads of Greece, the curries of India and the ketchup of the United States all depend on a fruit that, a few centuries ago, most of the world had never seen.",
+          "E  The tomato has also been at the centre of a long-running argument: is it a fruit or a vegetable? To a botanist the answer is clear. Because it develops from the flower of the plant and contains seeds, the tomato is without question a fruit. Cooks and shoppers, however, treat it as a vegetable, since it is used in savoury dishes rather than sweet ones. The dispute even reached the highest court in the United States in 1893, which ruled that, for the purposes of trade and taxation, the tomato should be classed as a vegetable.",
+          "F  In the twentieth century, growers concentrated on producing tomatoes that were large, uniform in colour and able to survive long journeys to distant markets. In achieving these aims, however, something was lost. Many shoppers complained that the perfect-looking fruit on supermarket shelves had little taste. Research later confirmed what they suspected: in breeding for appearance and durability, growers had unintentionally removed some of the genes responsible for the tomato's flavour.",
+          "G  In recent years the tide has begun to turn. Gardeners and specialist growers have rediscovered older, so-called heritage varieties, prized for their flavour even when their shape is irregular or their skin easily bruised. Farmers' markets and some supermarkets now sell tomatoes in a range of colours, from deep purple to golden yellow. Scientists, too, are working to breed back the flavour that was lost, proving that even a fruit as familiar as the tomato still has a story that is far from finished."
+        ],
+        "questions": [
+          {
+            "id": "q27",
+            "number": 27,
+            "type": "heading",
+            "prompt": "Paragraph B",
+            "options": [
+              "i. A frosty reception in a new land",
+              "ii. Winning over the southern cook",
+              "iii. Conquering the globe",
+              "iv. An argument settled in court",
+              "v. The price of the perfect-looking fruit",
+              "vi. Rediscovering forgotten flavours",
+              "vii. How to grow tomatoes at home",
+              "viii. The world's most profitable crop",
+              "ix. A food reserved for the rich"
+            ],
+            "answer": "i. A frosty reception in a new land",
+            "explanation": "Paragraph B describes the suspicion the tomato met with when it reached Europe."
+          },
+          {
+            "id": "q28",
+            "number": 28,
+            "type": "heading",
+            "prompt": "Paragraph C",
+            "options": [
+              "i. A frosty reception in a new land",
+              "ii. Winning over the southern cook",
+              "iii. Conquering the globe",
+              "iv. An argument settled in court",
+              "v. The price of the perfect-looking fruit",
+              "vi. Rediscovering forgotten flavours",
+              "vii. How to grow tomatoes at home",
+              "viii. The world's most profitable crop",
+              "ix. A food reserved for the rich"
+            ],
+            "answer": "ii. Winning over the southern cook",
+            "explanation": "Paragraph C explains that acceptance came first in the kitchens of the warm south."
+          },
+          {
+            "id": "q29",
+            "number": 29,
+            "type": "heading",
+            "prompt": "Paragraph D",
+            "options": [
+              "i. A frosty reception in a new land",
+              "ii. Winning over the southern cook",
+              "iii. Conquering the globe",
+              "iv. An argument settled in court",
+              "v. The price of the perfect-looking fruit",
+              "vi. Rediscovering forgotten flavours",
+              "vii. How to grow tomatoes at home",
+              "viii. The world's most profitable crop",
+              "ix. A food reserved for the rich"
+            ],
+            "answer": "iii. Conquering the globe",
+            "explanation": "Paragraph D describes the tomato spreading around the world into many cuisines."
+          },
+          {
+            "id": "q30",
+            "number": 30,
+            "type": "heading",
+            "prompt": "Paragraph E",
+            "options": [
+              "i. A frosty reception in a new land",
+              "ii. Winning over the southern cook",
+              "iii. Conquering the globe",
+              "iv. An argument settled in court",
+              "v. The price of the perfect-looking fruit",
+              "vi. Rediscovering forgotten flavours",
+              "vii. How to grow tomatoes at home",
+              "viii. The world's most profitable crop",
+              "ix. A food reserved for the rich"
+            ],
+            "answer": "iv. An argument settled in court",
+            "explanation": "Paragraph E covers the fruit-or-vegetable dispute and the 1893 US court ruling."
+          },
+          {
+            "id": "q31",
+            "number": 31,
+            "type": "heading",
+            "prompt": "Paragraph F",
+            "options": [
+              "i. A frosty reception in a new land",
+              "ii. Winning over the southern cook",
+              "iii. Conquering the globe",
+              "iv. An argument settled in court",
+              "v. The price of the perfect-looking fruit",
+              "vi. Rediscovering forgotten flavours",
+              "vii. How to grow tomatoes at home",
+              "viii. The world's most profitable crop",
+              "ix. A food reserved for the rich"
+            ],
+            "answer": "v. The price of the perfect-looking fruit",
+            "explanation": "Paragraph F explains that breeding for appearance and durability cost the tomato its flavour."
+          },
+          {
+            "id": "q32",
+            "number": 32,
+            "type": "heading",
+            "prompt": "Paragraph G",
+            "options": [
+              "i. A frosty reception in a new land",
+              "ii. Winning over the southern cook",
+              "iii. Conquering the globe",
+              "iv. An argument settled in court",
+              "v. The price of the perfect-looking fruit",
+              "vi. Rediscovering forgotten flavours",
+              "vii. How to grow tomatoes at home",
+              "viii. The world's most profitable crop",
+              "ix. A food reserved for the rich"
+            ],
+            "answer": "vi. Rediscovering forgotten flavours",
+            "explanation": "Paragraph G describes the revival of heritage varieties and efforts to breed back flavour."
+          },
+          {
+            "id": "q33",
+            "number": 33,
+            "type": "tfng",
+            "prompt": "Wild tomatoes were much larger than the tomatoes we eat today.",
+            "answer": "FALSE",
+            "explanation": "Wild plants bore fruits no larger than a pea."
+          },
+          {
+            "id": "q34",
+            "number": 34,
+            "type": "tfng",
+            "prompt": "The tomato belongs to the same plant family as some poisonous plants.",
+            "answer": "TRUE",
+            "explanation": "The plant belongs to the nightshade family, some members of which are highly poisonous."
+          },
+          {
+            "id": "q35",
+            "number": 35,
+            "type": "tfng",
+            "prompt": "The tomato was accepted more quickly in northern Europe than in the south.",
+            "answer": "FALSE",
+            "explanation": "Acceptance came first in the warm south; in the north the tomato remained a luxury far longer."
+          },
+          {
+            "id": "q36",
+            "number": 36,
+            "type": "tfng",
+            "prompt": "Ketchup was invented in the United States.",
+            "answer": "NOT GIVEN",
+            "explanation": "The text mentions the ketchup of the United States but says nothing about where or when it was invented."
+          },
+          {
+            "id": "q37",
+            "number": 37,
+            "type": "gap",
+            "prompt": "The wild ancestors of the tomato grew in the foothills of the ____.",
+            "answer": "Andes",
+            "accept": [
+              "Andes"
+            ],
+            "maxWords": 1,
+            "explanation": "Its wild ancestors grew in the dry foothills of the Andes."
+          },
+          {
+            "id": "q38",
+            "number": 38,
+            "type": "gap",
+            "prompt": "A US court in 1893 decided that, for trade purposes, the tomato was a ____.",
+            "answer": "vegetable",
+            "accept": [
+              "vegetable"
+            ],
+            "maxWords": 1,
+            "explanation": "The court ruled the tomato should be classed as a vegetable for trade and taxation."
+          },
+          {
+            "id": "q39",
+            "number": 39,
+            "type": "gap",
+            "prompt": "Twentieth-century growers bred tomatoes that could survive long ____ to market.",
+            "answer": "journeys",
+            "accept": [
+              "journeys",
+              "journey"
+            ],
+            "maxWords": 1,
+            "explanation": "Growers wanted tomatoes able to survive long journeys to distant markets."
+          },
+          {
+            "id": "q40",
+            "number": 40,
+            "type": "gap",
+            "prompt": "Older ____ varieties are valued for their flavour despite their irregular shape.",
+            "answer": "heritage",
+            "accept": [
+              "heritage"
+            ],
+            "maxWords": 1,
+            "explanation": "Growers have rediscovered older heritage varieties, prized for their flavour."
           }
         ]
       }
