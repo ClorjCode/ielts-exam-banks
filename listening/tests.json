@@ -473,7 +473,32 @@
             "explanation": "The free beginners' session runs on Tuesdays.",
             "evidence": "And every Tuesday we run a special free session for beginners, so do come along and try something new."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Plan of the ground floor. The main entrance is at the bottom; the reception desk is straight ahead of it.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Large area immediately to the right of the main entrance"
+            },
+            {
+              "label": "B",
+              "text": "Door immediately to the left of the reception desk"
+            },
+            {
+              "label": "C",
+              "text": "Quiet corner directly behind the reception desk"
+            },
+            {
+              "label": "D",
+              "text": "Room to the left of the main entrance, by the front windows"
+            },
+            {
+              "label": "E",
+              "text": "Far end of the corridor beyond reception, overlooking the garden"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -1412,7 +1437,36 @@
             "explanation": "Visitors may take photographs anywhere.",
             "evidence": "please don't pick any of the flowers, but you are very welcome to take photographs anywhere in the grounds."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Plan of the gardens. The main gate is at the bottom; from it the path splits into a right-hand path and a left-hand path.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Far corner, just beyond the first building on the right-hand path"
+            },
+            {
+              "label": "B",
+              "text": "First building on the right-hand path"
+            },
+            {
+              "label": "C",
+              "text": "Beside the main gate, on the left"
+            },
+            {
+              "label": "D",
+              "text": "Centre of the gardens, on the left-hand path"
+            },
+            {
+              "label": "E",
+              "text": "Next to D, on the side nearest the main gate"
+            },
+            {
+              "label": "F",
+              "text": "Far corner at the end of the left-hand path"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -2359,7 +2413,40 @@
             "explanation": "The next event is a plant sale on the last Saturday of the month.",
             "evidence": "our next big event is a plant sale on the last Saturday of the month, and we'd love your help."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Plan of the garden. The main gate is at the bottom; the main path runs from the gate to the far end.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Just inside the main gate, on the right"
+            },
+            {
+              "label": "B",
+              "text": "Just inside the main gate, on the left"
+            },
+            {
+              "label": "C",
+              "text": "Halfway along the main path, on the left, beside the water tap"
+            },
+            {
+              "label": "D",
+              "text": "Far end of the main path, back-left corner"
+            },
+            {
+              "label": "E",
+              "text": "Far end of the main path, back-right corner"
+            },
+            {
+              "label": "F",
+              "text": "Bottom-right corner of the plan"
+            },
+            {
+              "label": "G",
+              "text": "Halfway along the main path, on the right"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -3243,7 +3330,40 @@
             "explanation": "The newest addition is the butterfly house.",
             "evidence": "the newest addition this year is our butterfly house, which everyone loves."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Map of the park. The main entrance is at the bottom (south); the north trail leads to the top of the park.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Just to the right of the main entrance"
+            },
+            {
+              "label": "B",
+              "text": "Just to the left of the main entrance"
+            },
+            {
+              "label": "C",
+              "text": "Round building next to B"
+            },
+            {
+              "label": "D",
+              "text": "West side of the park, about halfway up"
+            },
+            {
+              "label": "E",
+              "text": "Top of the park, at the end of the north trail"
+            },
+            {
+              "label": "F",
+              "text": "On the north trail, just below E"
+            },
+            {
+              "label": "G",
+              "text": "South-east corner, beside the lake"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -4143,7 +4263,40 @@
             "explanation": "Visitors may take photographs anywhere in the gardens.",
             "evidence": "you're welcome to take photographs anywhere in the gardens, so do capture the flowers at their best."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Map of the gardens. The entrance gate is at the bottom; the visitor centre is just inside the gate on the right, and the central path runs straight ahead.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Immediately on the left as you enter"
+            },
+            {
+              "label": "B",
+              "text": "Halfway along the central path, on the left"
+            },
+            {
+              "label": "C",
+              "text": "Just behind the visitor centre"
+            },
+            {
+              "label": "D",
+              "text": "Straight ahead, at the end of the central path"
+            },
+            {
+              "label": "E",
+              "text": "Far-left corner"
+            },
+            {
+              "label": "F",
+              "text": "Far-right corner"
+            },
+            {
+              "label": "G",
+              "text": "Halfway along the central path, on the right"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -5055,7 +5208,44 @@
             "explanation": "You can borrow an umbrella free of charge.",
             "evidence": "you can borrow an umbrella free of charge from the visitor centre."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Map of the park. The main gate is at the bottom (south); the ticket office is directly ahead of it, and the main path runs straight up to the top.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Just inside the entrance, on the left"
+            },
+            {
+              "label": "B",
+              "text": "Just inside the entrance, on the right"
+            },
+            {
+              "label": "C",
+              "text": "Near the top of the main path, on the left-hand side"
+            },
+            {
+              "label": "D",
+              "text": "Near the top of the main path, on the right-hand side"
+            },
+            {
+              "label": "E",
+              "text": "At the very end of the main path, at the top"
+            },
+            {
+              "label": "F",
+              "text": "East side of the park, about halfway along"
+            },
+            {
+              "label": "G",
+              "text": "West side of the park, about halfway along, by the large trees"
+            },
+            {
+              "label": "H",
+              "text": "Top-left corner"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -5996,7 +6186,44 @@
             "explanation": "You can buy packets of seeds in the gift shop.",
             "evidence": "where you can buy packets of seeds grown here in the gardens."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Map of the gardens. The entrance is at the bottom (south); the central path runs straight ahead and divides the gardens in two.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Immediately on the left as you enter"
+            },
+            {
+              "label": "B",
+              "text": "Immediately on the right as you enter"
+            },
+            {
+              "label": "C",
+              "text": "Halfway along the central path, on the left"
+            },
+            {
+              "label": "D",
+              "text": "Halfway along the central path, on the right"
+            },
+            {
+              "label": "E",
+              "text": "Straight ahead, at the far end of the central path"
+            },
+            {
+              "label": "F",
+              "text": "Eastern corner, at the end of the path to the right"
+            },
+            {
+              "label": "G",
+              "text": "Western corner, next to the old stone wall"
+            },
+            {
+              "label": "H",
+              "text": "Outside the entrance, beside the car park"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -6932,7 +7159,44 @@
             "explanation": "Lost children should be taken to the information point.",
             "evidence": "if a child gets lost, please bring them to the information point near the entrance."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Map of the farm park. The entrance turnstile is at the bottom (south); the main track runs straight ahead from it.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Immediately on the left as you come through the entrance"
+            },
+            {
+              "label": "B",
+              "text": "Immediately on the right as you come through the entrance"
+            },
+            {
+              "label": "C",
+              "text": "On the main track, about halfway to the centre"
+            },
+            {
+              "label": "D",
+              "text": "The very centre of the park"
+            },
+            {
+              "label": "E",
+              "text": "At the far end of the main track"
+            },
+            {
+              "label": "F",
+              "text": "Eastern side, next to the duck pond"
+            },
+            {
+              "label": "G",
+              "text": "Western side, opposite F"
+            },
+            {
+              "label": "H",
+              "text": "Top-left (north-west) corner"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -7873,7 +8137,40 @@
             "explanation": "Weekday closing time is ten pm.",
             "evidence": "And finally, on weekdays the centre closes at ten pm, a little earlier at weekends."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Floor plan of the centre. The front doors are at the bottom; reception is just inside them.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Reception, just inside the front doors"
+            },
+            {
+              "label": "B",
+              "text": "Room directly opposite reception"
+            },
+            {
+              "label": "C",
+              "text": "Just to the left as you pass reception"
+            },
+            {
+              "label": "D",
+              "text": "Halfway along, on the right"
+            },
+            {
+              "label": "E",
+              "text": "Large area at the far end, on the right"
+            },
+            {
+              "label": "F",
+              "text": "Next to E"
+            },
+            {
+              "label": "G",
+              "text": "Far end, on the left"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -8799,7 +9096,40 @@
             "explanation": "A new Japanese garden opens next spring.",
             "evidence": "And I'm delighted to say that a new Japanese garden will open next spring."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Plan of the gardens. The main gate is at the bottom; the central path runs straight ahead from it.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Main gate"
+            },
+            {
+              "label": "B",
+              "text": "To the right of the main gate"
+            },
+            {
+              "label": "C",
+              "text": "To the left of the main gate"
+            },
+            {
+              "label": "D",
+              "text": "Straight ahead along the central path"
+            },
+            {
+              "label": "E",
+              "text": "Just behind D"
+            },
+            {
+              "label": "F",
+              "text": "Far-left corner"
+            },
+            {
+              "label": "G",
+              "text": "By the exit"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -9715,7 +10045,40 @@
             "explanation": "Concerts are held every Sunday in summer.",
             "evidence": "And to celebrate, free outdoor concerts will be held every Sunday in summer."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Plan of the park. The main entrance is at the bottom.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Main entrance"
+            },
+            {
+              "label": "B",
+              "text": "Right next to the entrance"
+            },
+            {
+              "label": "C",
+              "text": "Just inside the gates, on the left"
+            },
+            {
+              "label": "D",
+              "text": "Just inside the gates, on the right"
+            },
+            {
+              "label": "E",
+              "text": "Centre of the park"
+            },
+            {
+              "label": "F",
+              "text": "Far corner"
+            },
+            {
+              "label": "G",
+              "text": "By the side gate"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -10649,7 +11012,44 @@
             "explanation": "A pound coin is needed and is returned afterwards.",
             "evidence": "you will need to bring a pound coin, which is returned to you afterwards."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Floor plan of the centre. The main entrance is at the bottom, with reception directly in front of it and a central corridor running up to the large area at the top.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Far left of reception, in the corner by the big windows"
+            },
+            {
+              "label": "B",
+              "text": "Small room in the corner beside the large area at the top, on the left"
+            },
+            {
+              "label": "C",
+              "text": "First door on the left along the central corridor"
+            },
+            {
+              "label": "D",
+              "text": "Last door on the left along the central corridor"
+            },
+            {
+              "label": "E",
+              "text": "Right-hand side as you come in, opposite A"
+            },
+            {
+              "label": "F",
+              "text": "Halfway along the central corridor, on the right"
+            },
+            {
+              "label": "G",
+              "text": "Large area at the very top of the plan"
+            },
+            {
+              "label": "H",
+              "text": "Corner beside the large area at the top, on the right"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -11563,7 +11963,44 @@
             "explanation": "Charging costs two pounds per device.",
             "evidence": "where charging costs two pounds per device."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Site map. The main gate is at the bottom; the field stretches up to the top.",
+          "key": [
+            {
+              "label": "A",
+              "text": "Gate in the far-left corner"
+            },
+            {
+              "label": "B",
+              "text": "First on the left as you walk in"
+            },
+            {
+              "label": "C",
+              "text": "First on the right as you walk in"
+            },
+            {
+              "label": "D",
+              "text": "Large area at the very top of the field"
+            },
+            {
+              "label": "E",
+              "text": "Left-hand side, about halfway up the field"
+            },
+            {
+              "label": "F",
+              "text": "Small cabin just behind the main gate"
+            },
+            {
+              "label": "G",
+              "text": "Right-hand side, about halfway up the field"
+            },
+            {
+              "label": "H",
+              "text": "Top-right corner"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
@@ -12461,7 +12898,44 @@
             "explanation": "Spare waterproofs are in a large wooden box by the tool shed entrance.",
             "evidence": "you'll find spare waterproofs in a large wooden box by the entrance to the tool shed."
           }
-        ]
+        ],
+        "plan": {
+          "intro": "Site map. The entrance and main car park are at the bottom; the main path runs up the middle to the lake at the top.",
+          "key": [
+            {
+              "label": "A",
+              "text": "By the lake, top left"
+            },
+            {
+              "label": "B",
+              "text": "Top right"
+            },
+            {
+              "label": "C",
+              "text": "Building just to the right of the entrance"
+            },
+            {
+              "label": "D",
+              "text": "Tucked behind C"
+            },
+            {
+              "label": "E",
+              "text": "Halfway up the main path, on the right"
+            },
+            {
+              "label": "F",
+              "text": "Far bottom-left corner"
+            },
+            {
+              "label": "G",
+              "text": "Halfway up the main path, on the left"
+            },
+            {
+              "label": "H",
+              "text": "Just to the left of the entrance"
+            }
+          ]
+        }
       },
       {
         "id": "s3",
