@@ -1,0 +1,2830 @@
+[
+  {
+    "id": "oet-l-1",
+    "exam": "oet",
+    "title": "OET Listening: Test 1",
+    "sections": [
+      {
+        "id": "a1",
+        "number": 1,
+        "title": "Part A: Extract 1",
+        "context": "A GP talking to a patient with recurrent headaches.",
+        "notesTitle": "Patient: Mr Daniel Hughes (case notes)",
+        "cast": {
+          "Narrator": "female",
+          "Doctor": "male",
+          "Patient": "male"
+        },
+        "script": [
+          {
+            "speaker": "Narrator",
+            "text": "Part A. In this part of the test, you'll hear two different extracts. In each extract, a health professional is talking to a patient. For questions one to twenty-four, complete the notes with information you hear. You'll hear each extract once only.",
+            "audio": "oet/listening/audio/3b93020758fe20b1815e3e79a2fea03b.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract one. Questions one to twelve. You hear a GP talking to a patient called Daniel Hughes. For questions one to twelve, complete the notes with a word or short phrase. You now have thirty seconds to look at the notes.",
+            "audio": "oet/listening/audio/f32e24a64a0a7497e51a6dd4a6a86a8d.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Hello, Mr Hughes, come on in and take a seat. I'm Dr Patel. I see from the note you left with reception that it's about headaches. Is that right?",
+            "audio": "oet/listening/audio/dfff639a8aae7232dc009b6717d03582.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Yes, that's it. Well, I've put it off for ages, to be honest. My wife finally said, look, just go and get it checked.",
+            "audio": "oet/listening/audio/638b1659b6b3544f97ac611cc6ad93b4.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Fair enough. So, when did these headaches first start?",
+            "audio": "oet/listening/audio/11215e5558f5b7e424bc4ff053ff891b.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Ooh, I'd have said about a year, but actually, no, thinking about it, it was just after we moved house, and that was in the spring. So, six months, give or take.",
+            "audio": "oet/listening/audio/50768d4138a842cd82926aabb18b2b4d.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Six months. And how often are you getting them now?",
+            "audio": "oet/listening/audio/539c9489472deefb06f3ac6a724a9f8e.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "It's got worse, that's the thing. At first it was maybe twice a week, which I could live with. But these days it's more like four times a week.",
+            "audio": "oet/listening/audio/9a744a511d0677d46531fd40bfd02fda.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Okay. And can you show me where you feel the pain?",
+            "audio": "oet/listening/audio/704fdf7e15b152aaed41b60c5de0d87b.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "My wife's convinced it's my temples, because I rub them, but really it's more here. Behind the eyes. Both sides, sort of pressing.",
+            "audio": "oet/listening/audio/9582fbc6d3c3002b4ff78509fcf0805d.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "So both sides, behind the eyes. How would you describe the pain itself? Is it throbbing, or stabbing, or something else?",
+            "audio": "oet/listening/audio/f127255ff87c268e33660c31a0a81448.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Not throbbing, no. It's more like a tight band, you know, squeezing round my head. Like a hat that's two sizes too small.",
+            "audio": "oet/listening/audio/1f3118e458bc8a95bc898898f664d86a.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "That's a very helpful description. Is there a particular time of day when it's worse?",
+            "audio": "oet/listening/audio/9c0a9cdafc71957e4fb727815b26b0eb.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "I sometimes wake up with a bit of a dull ache, but it usually clears after breakfast. It's the late afternoon that's the worst. By about four o'clock I'm really struggling.",
+            "audio": "oet/listening/audio/aea5c517d86ff337962054225c4cdf07.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "And when you have one, do you get any other symptoms? Feeling sick, being sick, anything with your vision?",
+            "audio": "oet/listening/audio/977250da3ce210bef462f4aad26bbbfa.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "No sickness, no. And my vision's fine, I think. I mean, I don't see zigzags or anything like that. But bright light really bothers me when it's bad. I end up turning the brightness right down on my screen.",
+            "audio": "oet/listening/audio/ecde3c4b89c8740eae2adaf9c24b3c54.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Right. Any numbness, weakness, trouble with your speech, or a headache that came on suddenly, like being hit on the head?",
+            "audio": "oet/listening/audio/81f823cb87adf4c74977bc0d70f2d613.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "No, nothing like that. Nothing dramatic.",
+            "audio": "oet/listening/audio/d19ce7acdafdbb605f71d1fe8e1bae8b.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Good. Now, what have you been taking for them?",
+            "audio": "oet/listening/audio/42f0122bcec6f5ae43e75e546876e52b.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "I started with ibuprofen, but it gave me terrible indigestion, so I stopped that pretty quickly. Now I just buy co-codamol from the chemist.",
+            "audio": "oet/listening/audio/2b29a717197d8457df298696daaf7624.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "And roughly how many days in a month would you say you take it?",
+            "audio": "oet/listening/audio/b2cc61c428713d0c55e149cd16d121b3.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Well, I'd like to say only now and then. But if I'm honest, it's probably fifteen days a month. Maybe a bit more.",
+            "audio": "oet/listening/audio/fe078c3aa035ed2f1f700db686b3979c.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Okay. That's quite important, and I'll come back to it in a minute. Can you tell me a bit about your work?",
+            "audio": "oet/listening/audio/fe8ab1e22a34a41bfc336e95482cf8cb.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "I'm an accountant. I used to be a maths teacher, years ago, but I retrained. And this time of year, with deadlines coming up, I'm at the computer ten, eleven hours a day.",
+            "audio": "oet/listening/audio/58d55cb79018354ef7d06447ecf4358e.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "And how are you sleeping?",
+            "audio": "oet/listening/audio/506a004a75d4d27fad1fa19731440580.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Not brilliantly. I'd tell you six hours, but realistically it's about five. I'm often up answering emails late. Oh, and the new house is on a main road, so the buses wake me up.",
+            "audio": "oet/listening/audio/7780a14e6072b2c3ec89ffcbfb3af8b8.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Honestly, the buses round there, they start at half five. We didn't notice when we viewed the place because it was a Sunday, and of course on a Sunday it's lovely and quiet. My wife says we should've gone back on a weekday. She's right, as usual.",
+            "audio": "oet/listening/audio/712f2bb48264c4e15ab8c5737752b2ef.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "That does sound frustrating. What about caffeine? Coffee, tea?",
+            "audio": "oet/listening/audio/5218d8d8932506e18db7af56eeb50cbc.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "I've actually cut right down on coffee, I just have one in the morning now. But, er, I've been getting through a fair few energy drinks in the afternoon to keep going. Two or three cans, probably.",
+            "audio": "oet/listening/audio/74fd349122e168d72a1c4abb20369b2a.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Okay. That could well be playing a part. So, from what you've told me, and your blood pressure's fine today, by the way, this sounds very much like tension-type headache.",
+            "audio": "oet/listening/audio/56d904077f7421ea6e1db86b51a4d204.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "But I'm also concerned that taking painkillers so often may now be causing headaches of its own. We call that medication overuse headache.",
+            "audio": "oet/listening/audio/fe8cc0c1ac1413263ea6c9f95972fee2.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Really? So the tablets are actually making it worse?",
+            "audio": "oet/listening/audio/780d2a809906f0f0985e8236aa90f249.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "It's surprisingly common. So what I'd suggest is that you stop the co-codamol altogether. The headaches might be a bit worse for a week or two before they improve, so I'd like you to keep a headache diary. And we'll gradually cut down the energy drinks too.",
+            "audio": "oet/listening/audio/cb0d0fd904af2c46ac38c2f65c5facb2.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Should I have a brain scan, just to be on the safe side?",
+            "audio": "oet/listening/audio/2fcdf7232778e989676efe2f9b8dd21d.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "I understand why you'd ask, but there's nothing in what you've described that suggests you need one. What I would like is for you to book an eye test, because squinting at a screen for hours with an uncorrected sight problem can contribute. Then come back and see me in four weeks with your diary.",
+            "audio": "oet/listening/audio/9c252c791b7c37a5ae2ad4451d691657.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Okay. That sounds sensible. Thanks, Doctor.",
+            "audio": "oet/listening/audio/44de0d54225e6ab2244fcd791404c095.mp3"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "number": 1,
+            "type": "gap",
+            "prompt": "Headaches began: ____ ago",
+            "answer": "six months",
+            "accept": [
+              "6 months",
+              "six months",
+              "6 mths"
+            ],
+            "maxWords": 2,
+            "explanation": "He first suggests a year, then corrects himself: the headaches started after the house move in the spring, about six months ago.",
+            "evidence": "So, six months, give or take."
+          },
+          {
+            "id": "q2",
+            "number": 2,
+            "type": "gap",
+            "prompt": "Current frequency: ____ a week (initially twice)",
+            "answer": "four times",
+            "accept": [
+              "4 times",
+              "four",
+              "4"
+            ],
+            "maxWords": 2,
+            "explanation": "Twice a week was the original frequency; it is now four times a week on average.",
+            "evidence": "But these days it's more like four times a week."
+          },
+          {
+            "id": "q3",
+            "number": 3,
+            "type": "gap",
+            "prompt": "Site of pain: bilateral, ____ (not temples)",
+            "answer": "behind the eyes",
+            "accept": [
+              "behind eyes",
+              "behind his eyes",
+              "behind the eye"
+            ],
+            "maxWords": 3,
+            "explanation": "His wife thinks it is his temples, but he locates it behind the eyes.",
+            "evidence": "Behind the eyes. Both sides, sort of pressing."
+          },
+          {
+            "id": "q4",
+            "number": 4,
+            "type": "gap",
+            "prompt": "Character: non-throbbing, like a ____",
+            "answer": "tight band",
+            "accept": [
+              "a tight band",
+              "tight band round head"
+            ],
+            "maxWords": 3,
+            "explanation": "He rejects throbbing and describes a squeezing, tight band.",
+            "evidence": "It's more like a tight band, you know, squeezing round my head."
+          },
+          {
+            "id": "q5",
+            "number": 5,
+            "type": "gap",
+            "prompt": "Worst in the ____",
+            "answer": "late afternoon",
+            "accept": [
+              "the late afternoon",
+              "afternoon"
+            ],
+            "maxWords": 2,
+            "explanation": "Morning ache clears after breakfast; the worst time is the late afternoon.",
+            "evidence": "It's the late afternoon that's the worst."
+          },
+          {
+            "id": "q6",
+            "number": 6,
+            "type": "gap",
+            "prompt": "No nausea or visual aura; sensitive to ____",
+            "answer": "bright light",
+            "accept": [
+              "light",
+              "bright lights"
+            ],
+            "maxWords": 2,
+            "explanation": "He denies sickness and zigzags but says bright light bothers him.",
+            "evidence": "But bright light really bothers me when it's bad."
+          },
+          {
+            "id": "q7",
+            "number": 7,
+            "type": "gap",
+            "prompt": "Analgesia: ibuprofen stopped (indigestion); now buys ____",
+            "answer": "co-codamol",
+            "accept": [
+              "cocodamol",
+              "co codamol",
+              "co-codamol tablets"
+            ],
+            "maxWords": 1,
+            "explanation": "Ibuprofen was stopped because of indigestion; he now buys co-codamol over the counter.",
+            "evidence": "Now I just buy co-codamol from the chemist."
+          },
+          {
+            "id": "q8",
+            "number": 8,
+            "type": "gap",
+            "prompt": "Analgesia taken on approx. ____ days per month",
+            "answer": "fifteen",
+            "accept": [
+              "15",
+              "fifteen days",
+              "15 days"
+            ],
+            "maxWords": 2,
+            "explanation": "He admits it is probably fifteen days a month, which raises concern about medication overuse headache.",
+            "evidence": "it's probably fifteen days a month."
+          },
+          {
+            "id": "q9",
+            "number": 9,
+            "type": "gap",
+            "prompt": "Occupation: ____ (long hours at computer)",
+            "answer": "accountant",
+            "accept": [
+              "an accountant"
+            ],
+            "maxWords": 2,
+            "explanation": "He used to be a maths teacher but is now an accountant.",
+            "evidence": "I'm an accountant."
+          },
+          {
+            "id": "q10",
+            "number": 10,
+            "type": "gap",
+            "prompt": "Sleep: approx. ____ hours per night",
+            "answer": "five",
+            "accept": [
+              "5",
+              "five hours",
+              "5 hours"
+            ],
+            "maxWords": 2,
+            "explanation": "He first says six hours, then corrects this to about five.",
+            "evidence": "I'd tell you six hours, but realistically it's about five."
+          },
+          {
+            "id": "q11",
+            "number": 11,
+            "type": "gap",
+            "prompt": "Caffeine: one coffee a day; mainly ____ in afternoons",
+            "answer": "energy drinks",
+            "accept": [
+              "energy drink"
+            ],
+            "maxWords": 2,
+            "explanation": "He has cut down on coffee, but drinks energy drinks in the afternoon.",
+            "evidence": "I've been getting through a fair few energy drinks in the afternoon to keep going."
+          },
+          {
+            "id": "q12",
+            "number": 12,
+            "type": "gap",
+            "prompt": "Plan: stop co-codamol, headache diary, book ____, review 4 weeks",
+            "answer": "eye test",
+            "accept": [
+              "an eye test",
+              "eye tests"
+            ],
+            "maxWords": 2,
+            "explanation": "A brain scan is not needed; the GP asks him to book an eye test.",
+            "evidence": "What I would like is for you to book an eye test"
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "number": 2,
+        "title": "Part A: Extract 2",
+        "context": "A nurse talking to a patient before discharge after a total knee replacement.",
+        "notesTitle": "Patient: Mrs Patricia Lowe (discharge notes)",
+        "cast": {
+          "Narrator": "female",
+          "Nurse": "male",
+          "Patient": "female"
+        },
+        "script": [
+          {
+            "speaker": "Narrator",
+            "text": "Extract two. Questions thirteen to twenty-four. You hear a nurse talking to a patient called Patricia Lowe, who is about to be discharged after a knee replacement. For questions thirteen to twenty-four, complete the notes with a word or short phrase. You now have thirty seconds to look at the notes.",
+            "audio": "oet/listening/audio/4eb6d9ee5a36a200b1da02a3ad04966c.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Morning, Mrs Lowe. I hear the physio's signed you off, so you're going home today. Before you go, I just want to run through a few things with you. Is that okay?",
+            "audio": "oet/listening/audio/287074e562eefaed33656923de4dd2d0.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Oh, please, call me Pat. Yes, of course. I've been looking forward to my own bed, I can tell you.",
+            "audio": "oet/listening/audio/30bbdf1aaa0995fac6d3e52e24b64081.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "I'm sure. So, just to confirm, it was your right knee that was replaced, a total knee replacement, on Tuesday. And who's at home with you?",
+            "audio": "oet/listening/audio/1276231c4a8cdad1b3a56fef66dc4548.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "My husband, Geoff. My daughter wanted me to go and stay with her, but she's got three children under ten, so I don't think I'd get much rest. No, it'll be me and Geoff. He's not very quick on his feet himself, mind, with his hip.",
+            "audio": "oet/listening/audio/089bae30faeb2f44db5914c9265b1556.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Okay, so he might not be able to do much lifting or carrying for you. Now, the occupational therapist mentioned your bedroom's upstairs.",
+            "audio": "oet/listening/audio/0853b59cf3330692f01fc20ae9349642.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "It is. We talked about bringing a bed downstairs, but there just isn't the room. So my son-in-law came round at the weekend and fitted a second banister, so I've got something to hold on both sides.",
+            "audio": "oet/listening/audio/56ddb56d1425eb8a445cde35d329eaa3.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Brilliant, that'll make a big difference. Right, medication. In here you've been having the injections in your tummy to prevent blood clots, but you're going home on a tablet instead. It's called rivaroxaban, and you take one a day.",
+            "audio": "oet/listening/audio/62143502faaf1aecfa33dff0c40f0d81.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Thank goodness for that. I hated those injections. How long do I take it for?",
+            "audio": "oet/listening/audio/0f00eb95631ea391473114f0c31dd8f1.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "The leaflet you were given might say up to five weeks, but that's for hip replacements. For your knee, it's fourteen days in total, so two weeks, counting from the operation. You've got enough in the pack.",
+            "audio": "oet/listening/audio/50abd07367c6653dbd60feb47e8ec74e.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Fourteen days. I'll write it on the calendar.",
+            "audio": "oet/listening/audio/03bf2e81b4c763e2bb028d9cb3cc84d5.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Good idea. For pain, the main thing is to take paracetamol regularly, four times a day, rather than waiting until the pain's bad. That way you'll be able to do your exercises.",
+            "audio": "oet/listening/audio/eecc4aac23ab0458708de6344ddfae9b.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "And what about the stronger ones? The codeine?",
+            "audio": "oet/listening/audio/13d2f8dd24a8d97bb967a3ca77d850fb.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "You've got a small supply of those for when you really need them. But I know you had a problem with them in here.",
+            "audio": "oet/listening/audio/cb38f23e5d47e8016cef90d7b39fb153.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Oh, yes. Constipation. I won't go into detail, but it wasn't pleasant. I'd rather manage without them if I can.",
+            "audio": "oet/listening/audio/dd5c5c4f6dc7ded6a67aa43a70086881.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "That's understandable. If you do need them, keep your fluids up and take the laxative we've given you. Now, ice can really help with swelling. Use a cold pack wrapped in a tea towel, never straight on the skin, for twenty minutes at a time, a few times a day.",
+            "audio": "oet/listening/audio/7852ae90d42db19bd6bdd0a33ca50208.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "A bag of frozen peas, my mother always swore by. Is that alright?",
+            "audio": "oet/listening/audio/9f6fe4aa7c45e33fdf2b35be9f37b292.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Peas are perfect. Just don't eat them afterwards! Now, your wound. The dressing is waterproof, so you can shower, but please don't soak in the bath.",
+            "audio": "oet/listening/audio/30891a0495f16d3a5ceec50e8dba2b29.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "The clips will be taken out by the practice nurse at your surgery. The general leaflet says day ten, but your surgeon has asked for day twelve, so I've booked you in for that.",
+            "audio": "oet/listening/audio/dbe24588807f5bac565a67f4057411d8.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Day twelve. Right.",
+            "audio": "oet/listening/audio/2964b15d6538027ab45cdb4e8ff20d41.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "And there are some warning signs to look out for. If the wound gets red and hot, or starts leaking, ring the ward. And this one's really important. If you get pain or swelling in the calf, or you're suddenly short of breath, that could be a clot, and you'd need to be seen straight away.",
+            "audio": "oet/listening/audio/f8fd4edfb8daf52f661450298812ca3c.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Goodness. Okay, the calf. I'll keep an eye on it.",
+            "audio": "oet/listening/audio/5175a1573ebbe37bf22c26af89e11fc6.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "And keep going with the exercises the physio showed you. The aim is to get your knee bending to at least ninety degrees by the time you see the surgeon at your follow-up. At the moment you're at about seventy-five, which is good for this stage.",
+            "audio": "oet/listening/audio/1d38fa9af6905bfc1f70793b16b6a89f.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Can I ask, when will I be able to drive? Only, my granddaughter's getting married in Cornwall next month, and I'd planned to drive us down. Geoff hates motorways.",
+            "audio": "oet/listening/audio/860d8555b5c83496ed657d858916d3eb.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "We've booked a lovely little hotel near the harbour, and I've bought a hat, and the shoes, though I suppose I'll be wearing flat ones now, won't I?",
+            "audio": "oet/listening/audio/404505a2e9f3b5a0f71bb4664aa8aee1.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Probably wise! I'm afraid driving's a no for at least six weeks. Because it's your right knee, you need to be able to do an emergency stop safely. And you should check with your insurance company too.",
+            "audio": "oet/listening/audio/9d8d1fb54c1246a6009d9f146ef6dea9.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Six weeks. Well, maybe Geoff will have to brave the motorway after all. Or we'll get the train.",
+            "audio": "oet/listening/audio/3a7987b57eccaf2eb329d3ab64952f43.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "The train sounds a lot less stressful. Last thing, your outpatient physiotherapy. We'd pencilled in this Friday, but that's a bit too soon, so it's now next Wednesday, at ten o'clock. The letter's in your pack.",
+            "audio": "oet/listening/audio/5c194fc3925726f7cc70cfbc6ba792e9.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Next Wednesday. Lovely. You've been very thorough, thank you.",
+            "audio": "oet/listening/audio/8af68ebb872136bd65568a18bf669e9e.mp3"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q13",
+            "number": 13,
+            "type": "gap",
+            "prompt": "Lives with: ____ (has limited mobility himself)",
+            "answer": "husband",
+            "accept": [
+              "her husband",
+              "husband Geoff",
+              "Geoff"
+            ],
+            "maxWords": 2,
+            "explanation": "She rejects staying with her daughter and will be at home with her husband, who has a hip problem.",
+            "evidence": "My husband, Geoff."
+          },
+          {
+            "id": "q14",
+            "number": 14,
+            "type": "gap",
+            "prompt": "Bedroom upstairs; ____ fitted on stairs",
+            "answer": "second banister",
+            "accept": [
+              "banister",
+              "second bannister",
+              "bannister",
+              "a second banister",
+              "second handrail"
+            ],
+            "maxWords": 2,
+            "explanation": "Moving a bed downstairs was rejected; her son-in-law fitted a second banister.",
+            "evidence": "fitted a second banister, so I've got something to hold on both sides."
+          },
+          {
+            "id": "q15",
+            "number": 15,
+            "type": "gap",
+            "prompt": "VTE prophylaxis: injections switched to oral ____ once daily",
+            "answer": "rivaroxaban",
+            "accept": [
+              "rivaroxaban tablets"
+            ],
+            "maxWords": 1,
+            "explanation": "The injections used in hospital are replaced by a once-daily rivaroxaban tablet.",
+            "evidence": "It's called rivaroxaban, and you take one a day."
+          },
+          {
+            "id": "q16",
+            "number": 16,
+            "type": "gap",
+            "prompt": "Duration: ____ in total from date of surgery",
+            "answer": "fourteen days",
+            "accept": [
+              "14 days",
+              "two weeks",
+              "2 weeks"
+            ],
+            "maxWords": 2,
+            "explanation": "Five weeks applies to hip replacements; for her knee it is fourteen days in total.",
+            "evidence": "For your knee, it's fourteen days in total, so two weeks, counting from the operation."
+          },
+          {
+            "id": "q17",
+            "number": 17,
+            "type": "gap",
+            "prompt": "Analgesia: regular ____ QDS",
+            "answer": "paracetamol",
+            "accept": [],
+            "maxWords": 1,
+            "explanation": "She should take paracetamol regularly, four times a day.",
+            "evidence": "the main thing is to take paracetamol regularly, four times a day"
+          },
+          {
+            "id": "q18",
+            "number": 18,
+            "type": "gap",
+            "prompt": "Codeine PRN only; previously caused ____",
+            "answer": "constipation",
+            "accept": [],
+            "maxWords": 1,
+            "explanation": "She had constipation from codeine in hospital.",
+            "evidence": "Oh, yes. Constipation."
+          },
+          {
+            "id": "q19",
+            "number": 19,
+            "type": "gap",
+            "prompt": "Ice pack (wrapped) for ____ at a time",
+            "answer": "twenty minutes",
+            "accept": [
+              "20 minutes",
+              "20 mins",
+              "twenty mins"
+            ],
+            "maxWords": 2,
+            "explanation": "Cold pack wrapped in a tea towel for twenty minutes at a time.",
+            "evidence": "for twenty minutes at a time, a few times a day."
+          },
+          {
+            "id": "q20",
+            "number": 20,
+            "type": "gap",
+            "prompt": "Clips removed by practice nurse on ____",
+            "answer": "day twelve",
+            "accept": [
+              "day 12",
+              "12th day",
+              "the twelfth day"
+            ],
+            "maxWords": 2,
+            "explanation": "The leaflet says day ten, but the surgeon has asked for day twelve.",
+            "evidence": "but your surgeon has asked for day twelve"
+          },
+          {
+            "id": "q21",
+            "number": 21,
+            "type": "gap",
+            "prompt": "Seek urgent help if pain/swelling in ____ or sudden breathlessness",
+            "answer": "calf",
+            "accept": [
+              "the calf",
+              "her calf",
+              "calves"
+            ],
+            "maxWords": 2,
+            "explanation": "Calf pain or swelling, or sudden shortness of breath, could indicate a clot.",
+            "evidence": "If you get pain or swelling in the calf"
+          },
+          {
+            "id": "q22",
+            "number": 22,
+            "type": "gap",
+            "prompt": "Target knee flexion by follow-up: ____ (currently approx. 75)",
+            "answer": "ninety degrees",
+            "accept": [
+              "90 degrees",
+              "90",
+              "ninety",
+              "90°"
+            ],
+            "maxWords": 2,
+            "explanation": "The current figure is seventy-five; the target is at least ninety degrees.",
+            "evidence": "The aim is to get your knee bending to at least ninety degrees"
+          },
+          {
+            "id": "q23",
+            "number": 23,
+            "type": "gap",
+            "prompt": "No driving for at least ____ (right knee)",
+            "answer": "six weeks",
+            "accept": [
+              "6 weeks",
+              "6 wks"
+            ],
+            "maxWords": 2,
+            "explanation": "Because it is her right knee, she must not drive for at least six weeks.",
+            "evidence": "I'm afraid driving's a no for at least six weeks."
+          },
+          {
+            "id": "q24",
+            "number": 24,
+            "type": "gap",
+            "prompt": "Outpatient physio: ____ at 10 a.m.",
+            "answer": "next Wednesday",
+            "accept": [
+              "Wednesday",
+              "next Wed"
+            ],
+            "maxWords": 2,
+            "explanation": "Friday was pencilled in but rejected as too soon; the appointment is next Wednesday.",
+            "evidence": "so it's now next Wednesday, at ten o'clock."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "number": 3,
+        "title": "Part B",
+        "context": "Six short workplace extracts.",
+        "cast": {
+          "Narrator": "female",
+          "Ward Manager": "female",
+          "Nurse": "female",
+          "Charge Nurse": "male",
+          "Pharmacist": "male",
+          "Doctor": "female",
+          "Practice Manager": "male",
+          "Speech and Language Therapist": "female",
+          "Dietitian": "male",
+          "Infection Prevention Nurse": "male"
+        },
+        "script": [
+          {
+            "speaker": "Narrator",
+            "text": "That is the end of Part A. Now turn to Part B. In this part of the test, you'll hear six different extracts. In each extract, you'll hear people talking in a different healthcare setting. For questions twenty-five to thirty, choose the answer, A, B or C, which fits best according to what you hear. You'll have time to read each question before you listen. You'll hear each extract once only.",
+            "audio": "oet/listening/audio/fe3d9bc204f2d969b8f4048859635b73.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract one. You hear a ward manager briefing nurses about controlled drug checks. Now read the question.",
+            "audio": "oet/listening/audio/31ca328b22a1972909cb656f5d0fa9a8.mp3"
+          },
+          {
+            "speaker": "Ward Manager",
+            "text": "Okay, everyone, quick one before handover. As you know, the last audit picked up some gaps in the controlled drugs register. Not missing stock, I want to be clear about that, the counts were all correct. The problem was signatures. Second checkers were signing for doses they hadn't actually watched being given.",
+            "audio": "oet/listening/audio/a0317a609881fdbf56fcc1c6f1be654d.mp3"
+          },
+          {
+            "speaker": "Ward Manager",
+            "text": "Now, I know how busy nights are, and I know people mean well, but a second signature means you witnessed the whole thing, from checking the prescription to seeing the patient take it. So, from Monday, if you can't find a second checker, don't just sign and catch up later. Bleep the site practitioner, and they'll come and witness it.",
+            "audio": "oet/listening/audio/2489b179c1714120bd45b325b0897ba3.mp3"
+          },
+          {
+            "speaker": "Ward Manager",
+            "text": "I'd rather a dose was ten minutes late than have the register signed for something nobody saw. Pharmacy are going to do spot checks next month, so please take this seriously.",
+            "audio": "oet/listening/audio/3d05b93259d2c3a371525447cfed4767.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract two. You hear a nurse handing over a patient to a colleague on a surgical ward. Now read the question.",
+            "audio": "oet/listening/audio/375dfbc2124fb4e19c98f81919d40962.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Bed six is Mr Okafor, day two after a bowel resection. He's type 2 diabetic, normally on metformin, but that's on hold while he's nil by mouth, so he's on the variable rate insulin infusion. His sugars have been fine overnight, between six and nine.",
+            "audio": "oet/listening/audio/4d01dc2d296bb6f9f6dc0595e6aa8ea2.mp3"
+          },
+          {
+            "speaker": "Charge Nurse",
+            "text": "Okay. Any pain issues?",
+            "audio": "oet/listening/audio/6f59fd3ae28af22334f7cfd967d99588.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "His epidural's working well, pain score's two. What I'm a bit uneasy about is his urine output. It was fine yesterday, but it's been dropping since about three this morning, and for the last two hours he's only passed about fifteen mils an hour. His catheter's draining, I've flushed it, so I don't think it's blocked.",
+            "audio": "oet/listening/audio/fcbcf3cd489deb2e02358d9502f1d7bc.mp3"
+          },
+          {
+            "speaker": "Charge Nurse",
+            "text": "Blood pressure?",
+            "audio": "oet/listening/audio/74e900e79b77323995338073c9e890ba.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "A bit lower than it was, but still within his range. I've let the F1 know, and she's coming to review him first thing, but it'd be worth chasing her if she's not here by eight.",
+            "audio": "oet/listening/audio/c94b2cbb2fcfcfdeb664c57a7fd73a6f.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract three. You hear a hospital pharmacist talking to a doctor about a prescription. Now read the question.",
+            "audio": "oet/listening/audio/7f29f5240ad6ea8b6d134349b37aacc1.mp3"
+          },
+          {
+            "speaker": "Pharmacist",
+            "text": "Hi, it's Sam from pharmacy. I'm just ringing about Mrs Brennan in bay three. You've prescribed clarithromycin for her chest infection.",
+            "audio": "oet/listening/audio/13d2a49d71498f7cbfbe5a841380486a.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Yes, she's penicillin allergic, so I went for that. Is there a problem?",
+            "audio": "oet/listening/audio/a34e20db456dfd2812aae6287eebd6e1.mp3"
+          },
+          {
+            "speaker": "Pharmacist",
+            "text": "She's also on simvastatin, forty milligrams at night. Clarithromycin really pushes up simvastatin levels, so there's a risk of muscle damage. I did think about suggesting doxycycline instead, but she's had a bad reaction to it before, it's in her notes.",
+            "audio": "oet/listening/audio/fca686178a5f978962055a12625b70ac.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Ah, I hadn't seen that. So what would you advise?",
+            "audio": "oet/listening/audio/4e8ec3ae87ab01d3e08d755ab1ab3b6b.mp3"
+          },
+          {
+            "speaker": "Pharmacist",
+            "text": "Honestly, the simplest thing is to keep the clarithromycin and just stop the simvastatin while she's on the course. Missing a week of a statin isn't going to do her any harm. Then restart it a couple of days after she finishes.",
+            "audio": "oet/listening/audio/250e923ebb8067cc3fecf724c33c2cad.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Okay, that makes sense. I'll put a note on her chart.",
+            "audio": "oet/listening/audio/a2f0261be3233bed5b22c69d5068b991.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract four. You hear a practice manager speaking at a GP surgery staff meeting. Now read the question.",
+            "audio": "oet/listening/audio/7db7c64e6b280207c46441c786cd27ec.mp3"
+          },
+          {
+            "speaker": "Practice Manager",
+            "text": "Right, thanks for staying on. Just a quick update on the online consultation system. I know there were a lot of worries when we brought it in, especially about patients who don't use the internet. So I wanted to share the figures from the first three months.",
+            "audio": "oet/listening/audio/95a03bfc5997df5b148ebc806f7b32e8.mp3"
+          },
+          {
+            "speaker": "Practice Manager",
+            "text": "Requests are being dealt with faster, about a day quicker on average, and the phone queues at eight o'clock have more or less halved. But, and this is the reason I'm bringing it up, the number of older patients contacting us has dropped noticeably, and we don't think that's because they're suddenly healthier.",
+            "audio": "oet/listening/audio/f348d61b02841cbca127b8bf9fcecdc7.mp3"
+          },
+          {
+            "speaker": "Practice Manager",
+            "text": "So, reception, from next week, if someone rings and says they can't manage the online form, please fill it in with them over the phone, rather than suggesting they ask a relative. We don't want the system to keep people away.",
+            "audio": "oet/listening/audio/36a3310ead974000f83f1b17dc21db85.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract five. You hear a speech and language therapist and a dietitian discussing a patient on a stroke unit. Now read the question.",
+            "audio": "oet/listening/audio/b41e5cbc29e686be2a4f3b3b21c9e171.mp3"
+          },
+          {
+            "speaker": "Speech and Language Therapist",
+            "text": "I reassessed Mr Hargreaves this morning. His swallow's definitely improving. He managed thin fluids without any coughing, which is great, but he's still struggling to chew anything firm, so I'd like him to stay on soft and bite-sized food for now.",
+            "audio": "oet/listening/audio/6b8d0148e2764edb1bfb63cb70657798.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "That's good news about the fluids. My worry is his weight. He's lost nearly four kilos since admission, and he's only eating about half of each meal. I was going to suggest adding prescribed supplement drinks.",
+            "audio": "oet/listening/audio/e712dbd73d0dcee0e344ddc765b225cc.mp3"
+          },
+          {
+            "speaker": "Speech and Language Therapist",
+            "text": "No problem from my point of view, now that he's safe on thin fluids. Though I've noticed he tires quickly, so he might do better with smaller, more frequent snacks rather than three big meals.",
+            "audio": "oet/listening/audio/989d8764df3b58d51ac4252ab2c766da.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "Good point. Let's do both, then. I'll start the supplements twice a day and ask the ward to offer snacks between meals.",
+            "audio": "oet/listening/audio/4a64664296e574d9a0fc75c73f28c058.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract six. You hear an infection prevention nurse talking to healthcare assistants during a training session. Now read the question.",
+            "audio": "oet/listening/audio/926f2d4d48be942dd60266b75736e3ee.mp3"
+          },
+          {
+            "speaker": "Infection Prevention Nurse",
+            "text": "So, gloves. Everyone thinks gloves keep you safe, and in the right situation they do. If you're likely to touch blood or body fluids, wear them, absolutely. But what we found in our observations last month was people wearing the same pair of gloves going from one patient to the next, or wearing them to do the drug round, or to push a wheelchair.",
+            "audio": "oet/listening/audio/1d4337b9a73590966bf45e0ff9242690.mp3"
+          },
+          {
+            "speaker": "Infection Prevention Nurse",
+            "text": "And the thing is, a glove that's been on for twenty minutes is no cleaner than your hand, it's just giving you a false sense of security. Wearing them when you don't need to actually means more infections spread, not fewer, and it's one reason we've seen a rise in skin problems among staff. So, gloves for the right task, off straight afterwards, and hand hygiene every time.",
+            "audio": "oet/listening/audio/f1a761bb3fa66b78a6e1d5790ee4ed0c.mp3"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q25",
+            "number": 25,
+            "type": "mcq",
+            "prompt": "Extract 1. What is the ward manager asking the nurses to do?",
+            "options": [
+              "recount the controlled drug stock at the start of each shift",
+              "call for help instead of signing for doses they have not witnessed",
+              "record the reason whenever a controlled drug dose is given late"
+            ],
+            "answer": "call for help instead of signing for doses they have not witnessed",
+            "explanation": "The stock counts were correct; the problem was unwitnessed signatures. Nurses must bleep the site practitioner rather than sign and catch up later.",
+            "evidence": "Bleep the site practitioner, and they'll come and witness it."
+          },
+          {
+            "id": "q26",
+            "number": 26,
+            "type": "mcq",
+            "prompt": "Extract 2. What is the nurse concerned about?",
+            "options": [
+              "the patient's blood glucose control overnight",
+              "a possible blockage in the patient's urinary catheter tubing",
+              "a fall in the amount of urine the patient is passing"
+            ],
+            "answer": "a fall in the amount of urine the patient is passing",
+            "explanation": "Sugars are fine and the catheter has been flushed and is draining; her concern is the dropping urine output.",
+            "evidence": "What I'm a bit uneasy about is his urine output."
+          },
+          {
+            "id": "q27",
+            "number": 27,
+            "type": "mcq",
+            "prompt": "Extract 3. What does the pharmacist recommend?",
+            "options": [
+              "changing the antibiotic to doxycycline",
+              "reducing the dose of simvastatin",
+              "temporarily stopping the statin"
+            ],
+            "answer": "temporarily stopping the statin",
+            "explanation": "Doxycycline is considered but rejected because of a previous reaction; the advice is to withhold simvastatin during the course and restart afterwards.",
+            "evidence": "the simplest thing is to keep the clarithromycin and just stop the simvastatin while she's on the course."
+          },
+          {
+            "id": "q28",
+            "number": 28,
+            "type": "mcq",
+            "prompt": "Extract 4. Why is the practice manager making this announcement?",
+            "options": [
+              "to highlight that some patients may be missing out",
+              "to report that phone waiting times have improved",
+              "to ask staff to encourage patients to get help from family"
+            ],
+            "answer": "to highlight that some patients may be missing out",
+            "explanation": "Improved figures are mentioned, but the reason he raises the topic is the drop in older patients making contact. He explicitly asks reception not to suggest relatives.",
+            "evidence": "But, and this is the reason I'm bringing it up, the number of older patients contacting us has dropped noticeably"
+          },
+          {
+            "id": "q29",
+            "number": 29,
+            "type": "mcq",
+            "prompt": "Extract 5. What do the two professionals agree to do?",
+            "options": [
+              "move the patient on to a normal diet",
+              "add supplements and offer food more often",
+              "thicken the patient's drinks to make swallowing safer"
+            ],
+            "answer": "add supplements and offer food more often",
+            "explanation": "He stays on soft, bite-sized food and is safe on thin fluids; they agree to supplements and between-meal snacks.",
+            "evidence": "I'll start the supplements twice a day and ask the ward to offer snacks between meals."
+          },
+          {
+            "id": "q30",
+            "number": 30,
+            "type": "mcq",
+            "prompt": "Extract 6. What point does the nurse make about gloves?",
+            "options": [
+              "They are being worn in situations where they are not needed.",
+              "They should be changed every twenty minutes during patient care.",
+              "They should be worn whenever staff touch a patient."
+            ],
+            "answer": "They are being worn in situations where they are not needed.",
+            "explanation": "The twenty minutes is an illustration, not a rule. The point is that gloves are worn for tasks such as drug rounds and pushing wheelchairs where they are not needed.",
+            "evidence": "Wearing them when you don't need to actually means more infections spread, not fewer"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "number": 4,
+        "title": "Part C: Extract 1",
+        "context": "An interview with a physiotherapist about falls prevention in older people.",
+        "cast": {
+          "Narrator": "female",
+          "Interviewer": "female",
+          "Physiotherapist": "male"
+        },
+        "script": [
+          {
+            "speaker": "Narrator",
+            "text": "That is the end of Part B. Now turn to Part C. In this part of the test, you'll hear two different extracts. In each extract, you'll hear health professionals talking about aspects of their work. For questions thirty-one to forty-two, choose the answer, A, B, C or D, which fits best according to what you hear. You'll hear each extract once only.",
+            "audio": "oet/listening/audio/68018d25bdd8fb30c622c3d7806ad710.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract one. Questions thirty-one to thirty-six. You hear a physiotherapist called Tom Ashworth being interviewed about preventing falls in older people. You now have ninety seconds to read questions thirty-one to thirty-six.",
+            "audio": "oet/listening/audio/992ac4b98add1aae296b3f62c9bfc318.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "My guest today is Tom Ashworth, a physiotherapist who leads a community falls service. Tom, welcome. Falls among older people get a lot of attention these days. Why do you think that is?",
+            "audio": "oet/listening/audio/fceff5c8602065f26b5f505e483f8f09.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "Well, partly it's the numbers. Around a third of people over sixty-five have a fall each year, and for the over-eighties it's more like half. But I think the bigger shift is that we've stopped seeing falls as just bad luck.",
+            "audio": "oet/listening/audio/ad17f5897a9cc3dd0c256ba27e5a184f.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "For a long time, and I mean even within the health service, a fall in an older person was treated as, you know, an inevitable part of ageing. Somebody fell, you patched them up, sent them home, and waited for the next one.",
+            "audio": "oet/listening/audio/b0a841958b994131e31b2fa176420f2b.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "And that's changed?",
+            "audio": "oet/listening/audio/0b7606baf59628e62db0b1ffd1c474bf.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "It's changing. Not as fast as I'd like, I have to say. I still see referral letters that say something like, frail, elderly, keeps falling, as if that's the whole explanation. A fall is a symptom. There's nearly always a reason behind it, or more often several reasons, and if you find them, you can usually do something about them.",
+            "audio": "oet/listening/audio/3c4f8a4641fa83879f27cc7121ca1c50.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "So what are those reasons, typically?",
+            "audio": "oet/listening/audio/edf9af2133241a4e9c1a6af86b86f802.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "Muscle weakness is a big one, especially in the legs, and poor balance. Then you've got medication, eyesight, blood pressure dropping when someone stands up, problems with feet and footwear, and of course things around the home. Most people, when they think of falls prevention, think of the home. Loose rugs, poor lighting, that sort of thing.",
+            "audio": "oet/listening/audio/49208b2fe213df8be1e83bf9d02ce7f7.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "And is that not where the focus should be?",
+            "audio": "oet/listening/audio/de01429de00f2164e08250e133cf7b71.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "It's part of it, and home hazard assessments definitely have a place, particularly for people who've already fallen or who've got poor sight. But if I'm honest, I think they've been oversold. You can take every rug out of someone's house, but if their legs aren't strong enough to get them out of a chair safely, they're still going to fall.",
+            "audio": "oet/listening/audio/16cdfa84470960413d161eba7ed797ec.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "Where the evidence is really strong is exercise, and specifically exercise that challenges balance and builds strength.",
+            "audio": "oet/listening/audio/c7876255b6acc468bbdab5ef2cecd911.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "When you say exercise, what kind are we talking about? A gentle walk?",
+            "audio": "oet/listening/audio/edfbbecbee1aa88c16d83cfe3ff3c62c.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "Walking's great for lots of reasons, heart health, mood, but on its own it doesn't do much for falls. What works is a programme that progressively challenges balance, so things like standing on one leg, stepping in different directions, heel-to-toe walking, along with strengthening. And crucially, it has to be done for long enough.",
+            "audio": "oet/listening/audio/212c378e7779cccc9cb1de05cee9d009.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "The trials that show a real reduction in falls, and we're talking around a quarter fewer falls, involve something like three hours a week, sustained over at least three months, often longer. A six-week class once a week, which is what's sometimes on offer, frankly isn't going to cut it.",
+            "audio": "oet/listening/audio/f789d9f361da951aafd613f8bd904e9b.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "That's quite a commitment for someone in their eighties.",
+            "audio": "oet/listening/audio/df4d87e523e4c88bb02685d3cdbe8225.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "It is, and that's the real challenge. Getting people started is one thing, keeping them going is another. One thing I've learned is not to sell it as falls prevention. People don't like to think of themselves as someone who's at risk of falling. If you say, come to the falls class, a lot of them say, that's not for me, I'm not one of those old people.",
+            "audio": "oet/listening/audio/785ce52440d47ce6965e7bd6b56d0bc0.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "But if you talk about staying independent, being able to carry the shopping, play with the grandchildren, get down to the allotment, then they're interested.",
+            "audio": "oet/listening/audio/99ae783efb37ffe78f01560d6321a63f.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "What about fear of falling? I imagine that's an issue for people who've already had a fall.",
+            "audio": "oet/listening/audio/5d94a948b119cfbeb3bffdeb1955c069.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "Oh, hugely. And it's something we underestimate. Someone has a fall, maybe they're on the floor for an hour before anyone finds them, and afterwards they're terrified. So they start doing less. They stop going out, they don't move round the house as much.",
+            "audio": "oet/listening/audio/554b629d45fb529cbd97d011e2cc64e8.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "Which is completely understandable, but it means their muscles get weaker and their balance gets worse, so they actually become more likely to fall. It's a vicious circle. So part of what we do is teach people how to get up from the floor, practise it with them, and that alone can give people a lot of confidence back.",
+            "audio": "oet/listening/audio/51ba1f4448c1bc3d5f84435d4c33db5f.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "And technology? Personal alarms, sensors, wearable devices that detect a fall?",
+            "audio": "oet/listening/audio/8fe798b1e89cd7bc0f5409616b5c6677.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "I've got mixed feelings, to be honest. Alarms are valuable, they mean someone isn't lying on the floor all night, and some of the newer devices are impressive. But I worry a bit when they're presented as falls prevention, because they aren't. They don't stop anyone falling, they just shorten the time before help arrives.",
+            "audio": "oet/listening/audio/e642a025cf0a6b3cf841b2aaed5a7686.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "And I've met plenty of people who've got a pendant alarm and never wear it, because they think it makes them look old, or it's sitting in a drawer next to the bed. So, useful, yes, but no substitute for the strength and balance work.",
+            "audio": "oet/listening/audio/ec39c1787a5c3cc2224c08bc0aa6a50b.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "Tom Ashworth, thank you very much.",
+            "audio": "oet/listening/audio/f47372cd68a923632e369472b0ffaf56.mp3"
+          },
+          {
+            "speaker": "Physiotherapist",
+            "text": "My pleasure.",
+            "audio": "oet/listening/audio/26edb0dc1504c65a1b22d04846745590.mp3"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q31",
+            "number": 31,
+            "type": "mcq",
+            "prompt": "What does Tom say about attitudes towards falls in older people?",
+            "options": [
+              "Health professionals now fully accept that most falls are preventable.",
+              "Some referrers still regard falls as an unavoidable consequence of age.",
+              "Older people are reluctant to report falls to their doctor.",
+              "Falls receive too much attention compared with other conditions."
+            ],
+            "answer": "Some referrers still regard falls as an unavoidable consequence of age.",
+            "explanation": "He says attitudes are changing but not as fast as he would like, citing referral letters that treat 'frail, elderly, keeps falling' as the whole explanation.",
+            "evidence": "I still see referral letters that say something like, frail, elderly, keeps falling, as if that's the whole explanation."
+          },
+          {
+            "id": "q32",
+            "number": 32,
+            "type": "mcq",
+            "prompt": "What is Tom's view of home hazard assessments?",
+            "options": [
+              "They are the most effective single intervention.",
+              "They should only be carried out by physiotherapists in the home.",
+              "They are useful, but their benefits have been overstated.",
+              "They are rarely accepted by older people living alone."
+            ],
+            "answer": "They are useful, but their benefits have been overstated.",
+            "explanation": "He says they 'have a place' but have been 'oversold'.",
+            "evidence": "But if I'm honest, I think they've been oversold."
+          },
+          {
+            "id": "q33",
+            "number": 33,
+            "type": "mcq",
+            "prompt": "According to Tom, an exercise programme that reduces falls must",
+            "options": [
+              "include regular brisk walking outdoors.",
+              "be supervised by a qualified fitness instructor.",
+              "focus mainly on cardiovascular fitness.",
+              "be continued over a sufficient period of time."
+            ],
+            "answer": "be continued over a sufficient period of time.",
+            "explanation": "Walking alone does little for falls; programmes must be sustained, around three hours a week for at least three months.",
+            "evidence": "And crucially, it has to be done for long enough."
+          },
+          {
+            "id": "q34",
+            "number": 34,
+            "type": "mcq",
+            "prompt": "What has Tom learned about encouraging older people to exercise?",
+            "options": [
+              "It is best to focus on what they want to remain able to do.",
+              "Group classes are more popular than exercising at home.",
+              "People respond well to hearing about their risk of falling.",
+              "Family members should be involved from the start."
+            ],
+            "answer": "It is best to focus on what they want to remain able to do.",
+            "explanation": "Labelling it falls prevention puts people off; talking about independence and everyday activities engages them.",
+            "evidence": "But if you talk about staying independent, being able to carry the shopping, play with the grandchildren, get down to the allotment, then they're interested."
+          },
+          {
+            "id": "q35",
+            "number": 35,
+            "type": "mcq",
+            "prompt": "What point does Tom make about fear of falling?",
+            "options": [
+              "It mainly affects people who live alone at home.",
+              "It can lead to behaviour that increases the risk of falling.",
+              "It usually fades once a person has recovered from any injuries.",
+              "It is generally overestimated by health professionals."
+            ],
+            "answer": "It can lead to behaviour that increases the risk of falling.",
+            "explanation": "Fear makes people do less, which weakens muscles and worsens balance, creating a vicious circle. He says it is underestimated, not overestimated.",
+            "evidence": "so they actually become more likely to fall. It's a vicious circle."
+          },
+          {
+            "id": "q36",
+            "number": 36,
+            "type": "mcq",
+            "prompt": "What is Tom's attitude towards falls technology such as alarms?",
+            "options": [
+              "He is enthusiastic about its potential to replace exercise programmes.",
+              "He thinks the devices are too complicated for many older people.",
+              "He doubts that alarms reduce the time people spend on the floor.",
+              "He believes its purpose is sometimes misrepresented."
+            ],
+            "answer": "He believes its purpose is sometimes misrepresented.",
+            "explanation": "He values alarms but worries when they are presented as falls prevention, because they only shorten the time before help arrives.",
+            "evidence": "But I worry a bit when they're presented as falls prevention, because they aren't."
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "number": 5,
+        "title": "Part C: Extract 2",
+        "context": "A presentation by an emergency medicine consultant on recognising sepsis early.",
+        "cast": {
+          "Narrator": "female",
+          "Presenter": "female"
+        },
+        "script": [
+          {
+            "speaker": "Narrator",
+            "text": "Extract two. Questions thirty-seven to forty-two. You hear an emergency medicine consultant called Dr Rachel Byrne giving a presentation about recognising sepsis early. You now have ninety seconds to read questions thirty-seven to forty-two.",
+            "audio": "oet/listening/audio/9335ca9c6e3580a7f4e120fd9d0746b8.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "Good afternoon, everyone. I'm Rachel Byrne, and I'm an emergency medicine consultant. I've been asked to talk about recognising sepsis early, which is a subject I care about a great deal, partly because of a patient I saw as a junior doctor, and I'll come back to him at the end.",
+            "audio": "oet/listening/audio/ab089d84fb71e67dc5159e4d386c3134.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "So, first, what are we actually talking about? Sepsis isn't an infection as such. It's what happens when the body's response to an infection goes wrong and starts damaging its own tissues and organs. The infection itself might be quite ordinary. A chest infection, a urine infection, an infected cut. It's the response that's dangerous.",
+            "audio": "oet/listening/audio/b993153830ab25bff87a02aff714482f.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "Now, the textbook picture is a patient with a high temperature, a racing heart and low blood pressure, and of course some patients look exactly like that. But by the time the blood pressure falls, you're often already late. And in my experience, the patients we miss rarely look like the textbook.",
+            "audio": "oet/listening/audio/44bf31b92395035d18e7ca51f9c63492.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "Older patients, in particular, may not have a fever at all. Some will actually have a low temperature, which is, if anything, an even more worrying sign.",
+            "audio": "oet/listening/audio/578116f866ee3efbafffffd1abc1eaec.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "So what should we be looking for? If I had to pick one observation, it would be the respiratory rate. A raised breathing rate is one of the earliest and most sensitive signs that something's wrong. And yet, when we audit observation charts, it's the one that's most often missing or, let's be honest, estimated.",
+            "audio": "oet/listening/audio/48a484b3be1050419f9cde95ccc553eb.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "You see eighteen written down again and again, because eighteen looks normal. Counting breaths for a full minute takes, well, a minute. It's a minute well spent.",
+            "audio": "oet/listening/audio/f4d7e77bc16858926db031c8683b4e1d.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "The other thing I'd highlight is a change in mental state. New confusion, drowsiness, or just someone being, as relatives often put it, not themselves. I've learned to take that phrase very seriously.",
+            "audio": "oet/listening/audio/e0ff6523edc924ec50c7361a90d497f7.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "A daughter who says, my mum's not right, she's normally sharp as a tack, is giving you crucial information, even if the observations look reasonably normal. Families and carers know the baseline, and we don't. I'd go as far as to say that if a relative is worried, that should count as a warning sign in itself.",
+            "audio": "oet/listening/audio/46b799ee1e261b540780b2ef1e632d2d.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "Other signs include mottled or very pale skin, and not passing much urine. And of course early warning scores, like NEWS2, are a very useful tool. A score of five or more should trigger an urgent review. But a score is only as good as the observations that go into it, which brings us back to that respiratory rate.",
+            "audio": "oet/listening/audio/e03a047beb8c4223deae1dfd9f0c8af4.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "Once you suspect sepsis, speed matters. We use what's called the Sepsis Six, a bundle of actions to be completed within an hour. Giving oxygen if needed, taking blood cultures, giving intravenous antibiotics, giving fluids, measuring lactate, and monitoring urine output.",
+            "audio": "oet/listening/audio/db57f076e3c3bb6347d60d97e0203dfc.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "In septic shock, every hour's delay in giving antibiotics is associated with a measurable increase in mortality.",
+            "audio": "oet/listening/audio/9f711a86a637d8eb0127fd216a160ce3.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "Now, I'm aware that some of you will be thinking about antimicrobial resistance, and it's a fair concern. There's a risk that, in our anxiety not to miss sepsis, we give broad-spectrum antibiotics to everyone with a slightly raised heart rate.",
+            "audio": "oet/listening/audio/aba9273c09475974a615ddb858f9f654.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "I don't think the answer is to hold back on antibiotics when sepsis is likely. But I do think we should review that decision, at forty-eight hours at the latest, with the culture results in front of us, and stop or narrow treatment wherever we can. Being quick and being careful aren't opposites.",
+            "audio": "oet/listening/audio/54850058e769644e8c89845258757da7.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "One more trap I want to mention is what's sometimes called anchoring. A patient comes in with a label already attached, maybe from the GP letter, maybe from the triage note. Query urine infection, or simply, elderly, off legs. And once that label's there, everyone who sees the patient tends to accept it. Nobody steps back and asks, does this still fit?",
+            "audio": "oet/listening/audio/7a283a8a5f9d76579e4327f0844d7714.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "So I'd encourage you, every time you see a deteriorating patient, to question the working diagnosis, however confidently it was written.",
+            "audio": "oet/listening/audio/ddaf711f8bf2ac023f9335f642c479f1.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "And now, that patient I mentioned at the start. When I was a junior doctor, I saw a man in his seventies who'd been sent in after a fall. His observations were, on paper, borderline. He was a bit muddled, but his wife said he'd been like that for a day or two, and I put it down to the fall.",
+            "audio": "oet/listening/audio/c781d7f771f9fedf233096934d05a63f.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "He was moved to a ward, and overnight he became very unwell. It turned out he had a kidney infection that had led to sepsis. He survived, thankfully, but he spent a week in intensive care, and I've always felt that if I'd listened more carefully, and counted his breathing myself, we'd have caught it hours earlier.",
+            "audio": "oet/listening/audio/4318d26f4d2d6efca08ac0f4ac816277.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "I'm not telling you that to be dramatic. I'm telling you because I wasn't careless. I was busy, and I was ordinary. And that's exactly how sepsis gets missed. Thank you.",
+            "audio": "oet/listening/audio/645b273d5632bc5b420260750fb0dc70.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "That is the end of Part C. That is the end of the Listening test.",
+            "audio": "oet/listening/audio/b4fab970a5587216526ea8ac21d0bd1f.mp3"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q37",
+            "number": 37,
+            "type": "mcq",
+            "prompt": "What does Dr Byrne say about the textbook picture of sepsis?",
+            "options": [
+              "It is a reliable guide when assessing older patients.",
+              "It includes signs that may only appear at a late stage.",
+              "It places too much emphasis on the original infection.",
+              "It is mainly seen in patients with chest infections."
+            ],
+            "answer": "It includes signs that may only appear at a late stage.",
+            "explanation": "By the time blood pressure falls, clinicians are often already late, and missed patients rarely match the textbook.",
+            "evidence": "But by the time the blood pressure falls, you're often already late."
+          },
+          {
+            "id": "q38",
+            "number": 38,
+            "type": "mcq",
+            "prompt": "Why does Dr Byrne mention the number eighteen?",
+            "options": [
+              "to give the upper limit of a normal breathing rate",
+              "to show that respiratory rates are often not properly counted",
+              "to indicate how quickly breathing rate rises in sepsis",
+              "to explain a scoring threshold used in her department"
+            ],
+            "answer": "to show that respiratory rates are often not properly counted",
+            "explanation": "Eighteen is written down repeatedly because it looks normal, suggesting the rate has been estimated rather than counted.",
+            "evidence": "You see eighteen written down again and again, because eighteen looks normal."
+          },
+          {
+            "id": "q39",
+            "number": 39,
+            "type": "mcq",
+            "prompt": "What is Dr Byrne's view of concerns raised by relatives?",
+            "options": [
+              "They often lead to unnecessary investigations.",
+              "They are less reliable than formal observations.",
+              "They are mainly relevant for patients with dementia.",
+              "They should be given significant weight."
+            ],
+            "answer": "They should be given significant weight.",
+            "explanation": "She says a relative's worry should count as a warning sign in itself, even when observations look reasonably normal.",
+            "evidence": "I'd go as far as to say that if a relative is worried, that should count as a warning sign in itself."
+          },
+          {
+            "id": "q40",
+            "number": 40,
+            "type": "mcq",
+            "prompt": "What does Dr Byrne suggest about antibiotic use in suspected sepsis?",
+            "options": [
+              "Treatment should wait until culture results are available.",
+              "Concerns about resistance are largely exaggerated.",
+              "Prompt treatment should be followed by a timely review.",
+              "Broad-spectrum antibiotics should generally be avoided."
+            ],
+            "answer": "Prompt treatment should be followed by a timely review.",
+            "explanation": "She calls resistance a fair concern but does not want antibiotics withheld; instead, the decision should be reviewed by forty-eight hours.",
+            "evidence": "But I do think we should review that decision, at forty-eight hours at the latest"
+          },
+          {
+            "id": "q41",
+            "number": 41,
+            "type": "mcq",
+            "prompt": "What does Dr Byrne warn her audience about?",
+            "options": [
+              "failing to reconsider a diagnosis that has already been made",
+              "making a diagnosis before all the observations are complete",
+              "challenging colleagues' decisions in front of patients",
+              "using vague terms when writing triage notes"
+            ],
+            "answer": "failing to reconsider a diagnosis that has already been made",
+            "explanation": "Anchoring means accepting an existing label without asking whether it still fits.",
+            "evidence": "So I'd encourage you, every time you see a deteriorating patient, to question the working diagnosis, however confidently it was written."
+          },
+          {
+            "id": "q42",
+            "number": 42,
+            "type": "mcq",
+            "prompt": "Why does Dr Byrne tell the story about her former patient?",
+            "options": [
+              "to show that sepsis can be missed by any clinician working under normal pressures",
+              "to criticise the way the ward team managed the patient's deterioration overnight",
+              "to argue that every fall in an older patient should be treated as a sign of infection",
+              "to illustrate how uncommon kidney infections are in older men"
+            ],
+            "answer": "to show that sepsis can be missed by any clinician working under normal pressures",
+            "explanation": "She stresses she was not careless, just busy and ordinary, which is how sepsis gets missed.",
+            "evidence": "I'm telling you because I wasn't careless. I was busy, and I was ordinary."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oet-l-2",
+    "exam": "oet",
+    "title": "OET Listening: Test 2",
+    "sections": [
+      {
+        "id": "a1",
+        "number": 1,
+        "title": "Part A: Extract 1",
+        "context": "A respiratory nurse talking to a patient with poorly controlled asthma.",
+        "notesTitle": "Patient: Ms Aisha Rahman (case notes)",
+        "cast": {
+          "Narrator": "female",
+          "Nurse": "female",
+          "Patient": "female"
+        },
+        "script": [
+          {
+            "speaker": "Narrator",
+            "text": "Part A. In this part of the test, you'll hear two different extracts. In each extract, a health professional is talking to a patient. For questions one to twenty-four, complete the notes with information you hear.",
+            "audio": "oet/listening/audio/01ba9f3a0824929e43f04c9fa7424ed4.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract one. Questions one to twelve. You hear a respiratory nurse talking to a patient called Aisha Rahman. For questions one to twelve, complete the notes with a word or short phrase. You now have thirty seconds to look at the notes.",
+            "audio": "oet/listening/audio/e6d9b000ecaa69e9dada15ff8003097b.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Hello, Ms Rahman, come on in. I'm Claire, one of the respiratory nurses. Your GP's asked me to see you because your asthma's been, well, giving you some trouble lately?",
+            "audio": "oet/listening/audio/cf46e87f561ceb9272f2801ca49c20c3.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Yes. Call me Aisha, please. It's been pretty rubbish, honestly. I had it as a kid and then it sort of went quiet for years.",
+            "audio": "oet/listening/audio/f1b1f8a528982545455cf5c5d71f6d30.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "That's quite common. Has anything changed in your life recently? A new job, a new home, anything like that?",
+            "audio": "oet/listening/audio/223c2a4bd39e26a8e20cb88fe5592e3c.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Both, actually. I used to work in a call centre, which was dead boring, but at least the air was clean. Then about six months ago I retrained, and now I'm a hairdresser in a salon on the high street.",
+            "audio": "oet/listening/audio/f18d89bc182aa07dc0f621e8a7128ee2.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Right, okay. We'll come back to that. First, can you tell me how often you're using your blue inhaler, your reliever?",
+            "audio": "oet/listening/audio/b0db3b0b59e9712faa9f6dc3b904830a.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Erm, a couple of times a week, I'd say. Well, no, if I'm being honest, it's most days now. Sometimes twice in a day.",
+            "audio": "oet/listening/audio/b41cef67498b88a2f72da579d249327c.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Okay, thanks for being honest, that's really helpful. And what about at night? Does your asthma wake you up?",
+            "audio": "oet/listening/audio/e71c6ec94d350df056f9de14fe39b632.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Not every night. Last week, let me think, I want to say three nights, but no, it was two nights. I woke up coughing and couldn't get back to sleep.",
+            "audio": "oet/listening/audio/636f5a071176f36c9dd975fafc69fa98.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Two nights last week. And you've got a brown inhaler as well, your preventer. How are you getting on with that one?",
+            "audio": "oet/listening/audio/e50378a4c2d769d92ae91ad65d5b21ab.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "I mean, I do use it. Just not, you know, every day. I sort of save it for when my chest feels tight.",
+            "audio": "oet/listening/audio/d5014a9f79e78fdbf0507cdabda8a953.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "I see. The preventer works best when you take it regularly, morning and evening, even when you feel fine. Is there a reason you've been holding back?",
+            "audio": "oet/listening/audio/70971423e2940d07214b6a3f261def21.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Well, it's a steroid, isn't it? My sister had steroid tablets after an operation and she put on loads of weight. So I was a bit worried about weight gain, to be honest.",
+            "audio": "oet/listening/audio/3b55d2ba9f546cdefbc8399f4e309ab2.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "That's an understandable worry. The dose in your preventer is very low, and it goes straight into your lungs, so very little reaches the rest of your body. Have you noticed any side effects?",
+            "audio": "oet/listening/audio/73c2cb55b1279dfd614740b2c3e044a7.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Not weight, no. But my voice goes a bit funny. I get a hoarse voice after I use it, which isn't great when you're chatting to clients all day.",
+            "audio": "oet/listening/audio/5de44f05410114dab790cfb00e05b1ce.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "That can happen. Rinsing your mouth and gargling with water afterwards usually helps a lot. Now, let's talk about triggers. Is it worse at work?",
+            "audio": "oet/listening/audio/aa370500a097db44c5ac60d0c8a3502b.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Definitely. Everyone assumes it's the hair dye, but the dye's fine, actually. It's when we mix the bleach powder for highlights. You get this sort of cloud, and my chest just closes up.",
+            "audio": "oet/listening/audio/1d601cc80e74d58d97e6acd4a85c6870.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "That's important, because bleaching products are a known cause of work-related asthma. Is there any ventilation where you mix it?",
+            "audio": "oet/listening/audio/652cd277ea7d60ab7ece6436e82c5876.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "There's a little window. Anyway, home's not much better. We moved into a flat by the canal in the spring, and it's lovely, there's a man who plays the accordion on his boat every Sunday, which my partner hates, but I think it's quite charming. Sorry, where was I?",
+            "audio": "oet/listening/audio/cfb4f74040756427ff4331f4433555e2.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Your home.",
+            "audio": "oet/listening/audio/27d04501f343cd0dca52ab91fe78d5b3.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Oh yes. The bathroom hasn't got an extractor fan, and now there's black mould all over the ceiling. The landlord says it's just condensation.",
+            "audio": "oet/listening/audio/6d0e062704bba1ae099ff3a0cab2b18b.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Mould can definitely make asthma worse. I can give you a letter for your landlord. Now, let's check your peak flow. Deep breath in, and blow as hard and fast as you can. Brilliant. And again. And one more.",
+            "audio": "oet/listening/audio/4308f266530e859a0bdd15c271b1df58.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Okay, so the best of those three is 360, no, sorry, I've read that wrong, it's 340. Your best when you're well is around 420, so it's lower than it should be.",
+            "audio": "oet/listening/audio/937a883e2b7e405f79ad2ddc9ce5979d.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Is that bad?",
+            "audio": "oet/listening/audio/bfc02a53c34faaea036defb2f9c62cfb.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "It's not an emergency, but it confirms your asthma isn't well controlled. Can you show me how you use your inhaler?",
+            "audio": "oet/listening/audio/42d29842f1123af66bc9b3ad04778d61.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Okay. So I shake it, breathe out, and then, like that.",
+            "audio": "oet/listening/audio/e850b8d1815a433c1dd8d5bf234c1fcf.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Thanks. You pressed it at the right moment, which is good, but you're breathing in too quickly. You want a slow, steady breath, over about three to four seconds, and then hold it for up to ten seconds.",
+            "audio": "oet/listening/audio/a2f38fdd69e3ac85f1bb131a6c10f79b.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Oh. I always thought you had to sort of gasp it in.",
+            "audio": "oet/listening/audio/449216b32bf35bd3bbdaba981e129d7b.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Lots of people do. So, my first thought was just to give you a spacer, and it's still worth having one, but it's not enough on its own. I'm going to discuss switching you to a combination inhaler with your GP. That's a preventer and a long-acting reliever in one device.",
+            "audio": "oet/listening/audio/5d4d37115a769b930602c0b8f3c0ce20.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "That sounds much easier, actually.",
+            "audio": "oet/listening/audio/f30081671fb3f2ce553a6217b584f88d.mp3"
+          },
+          {
+            "speaker": "Nurse",
+            "text": "Before you go, I'll also fill in a written asthma action plan with you, so you know what to do if things get worse. And I'd like to see you again. I was going to say two weeks, but let's make it four weeks, so the new inhaler has time to work.",
+            "audio": "oet/listening/audio/68eb483bbded9428d850fcd863fc45f3.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Four weeks. Okay, great. Thank you.",
+            "audio": "oet/listening/audio/1b070b390cdf9e1bf93547c5718ff85b.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "That is the end of extract one.",
+            "audio": "oet/listening/audio/0c334c2cc3d80a85cd17a7938ec85ea8.mp3"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q1",
+            "number": 1,
+            "type": "gap",
+            "prompt": "Occupation: ____ (for the past six months)",
+            "answer": "hairdresser",
+            "accept": [
+              "a hairdresser"
+            ],
+            "maxWords": 1,
+            "explanation": "She previously worked in a call centre but retrained six months ago and is now a hairdresser.",
+            "evidence": "now I'm a hairdresser in a salon on the high street"
+          },
+          {
+            "id": "q2",
+            "number": 2,
+            "type": "gap",
+            "prompt": "Uses reliever inhaler: ____",
+            "answer": "most days",
+            "accept": [
+              "on most days"
+            ],
+            "maxWords": 2,
+            "explanation": "She first says a couple of times a week, then corrects herself.",
+            "evidence": "Well, no, if I'm being honest, it's most days now."
+          },
+          {
+            "id": "q3",
+            "number": 3,
+            "type": "gap",
+            "prompt": "Woken by cough: ____ last week",
+            "answer": "two nights",
+            "accept": [
+              "2 nights"
+            ],
+            "maxWords": 2,
+            "explanation": "She considers three nights, then corrects it to two.",
+            "evidence": "I want to say three nights, but no, it was two nights"
+          },
+          {
+            "id": "q4",
+            "number": 4,
+            "type": "gap",
+            "prompt": "Preventer used only when ____",
+            "answer": "chest feels tight",
+            "accept": [
+              "her chest feels tight",
+              "my chest feels tight",
+              "chest is tight"
+            ],
+            "maxWords": 3,
+            "explanation": "She saves the preventer for when symptoms appear rather than taking it regularly.",
+            "evidence": "I sort of save it for when my chest feels tight"
+          },
+          {
+            "id": "q5",
+            "number": 5,
+            "type": "gap",
+            "prompt": "Reason for avoiding preventer: concern about ____",
+            "answer": "weight gain",
+            "accept": [
+              "gaining weight"
+            ],
+            "maxWords": 2,
+            "explanation": "Her sister gained weight on steroid tablets, so she worries about the inhaled steroid.",
+            "evidence": "So I was a bit worried about weight gain, to be honest."
+          },
+          {
+            "id": "q6",
+            "number": 6,
+            "type": "gap",
+            "prompt": "Side effect reported: ____ after preventer use",
+            "answer": "hoarse voice",
+            "accept": [
+              "a hoarse voice",
+              "hoarseness"
+            ],
+            "maxWords": 2,
+            "explanation": "She has not gained weight but gets a hoarse voice.",
+            "evidence": "I get a hoarse voice after I use it"
+          },
+          {
+            "id": "q7",
+            "number": 7,
+            "type": "gap",
+            "prompt": "Trigger at work: ____ (not hair dye)",
+            "answer": "bleach powder",
+            "accept": [
+              "the bleach powder",
+              "bleach"
+            ],
+            "maxWords": 2,
+            "explanation": "Hair dye is mentioned and rejected; mixing bleach powder is the trigger.",
+            "evidence": "It's when we mix the bleach powder for highlights."
+          },
+          {
+            "id": "q8",
+            "number": 8,
+            "type": "gap",
+            "prompt": "Trigger at home: ____ on bathroom ceiling",
+            "answer": "black mould",
+            "accept": [
+              "mould",
+              "black mold",
+              "mold"
+            ],
+            "maxWords": 2,
+            "explanation": "The bathroom has no extractor fan and now has black mould.",
+            "evidence": "now there's black mould all over the ceiling"
+          },
+          {
+            "id": "q9",
+            "number": 9,
+            "type": "gap",
+            "prompt": "Peak flow today: ____ L/min (best approx. 420)",
+            "answer": "340",
+            "accept": [
+              "three hundred and forty",
+              "340 L/min"
+            ],
+            "maxWords": 1,
+            "explanation": "The nurse first reads 360, then corrects herself to 340. 420 is her personal best.",
+            "evidence": "I've read that wrong, it's 340"
+          },
+          {
+            "id": "q10",
+            "number": 10,
+            "type": "gap",
+            "prompt": "Inhaler technique: breathes in too ____",
+            "answer": "quickly",
+            "accept": [
+              "fast"
+            ],
+            "maxWords": 1,
+            "explanation": "Timing of the press is correct, but inhalation is too fast.",
+            "evidence": "but you're breathing in too quickly"
+          },
+          {
+            "id": "q11",
+            "number": 11,
+            "type": "gap",
+            "prompt": "Plan: discuss switch to ____ with GP",
+            "answer": "combination inhaler",
+            "accept": [
+              "a combination inhaler"
+            ],
+            "maxWords": 2,
+            "explanation": "A spacer alone is rejected; the nurse will discuss a combination inhaler with the GP.",
+            "evidence": "I'm going to discuss switching you to a combination inhaler with your GP."
+          },
+          {
+            "id": "q12",
+            "number": 12,
+            "type": "gap",
+            "prompt": "Review appointment in ____",
+            "answer": "four weeks",
+            "accept": [
+              "4 weeks"
+            ],
+            "maxWords": 2,
+            "explanation": "Two weeks is mentioned first, then changed to four weeks.",
+            "evidence": "let's make it four weeks, so the new inhaler has time to work"
+          }
+        ]
+      },
+      {
+        "id": "a2",
+        "number": 2,
+        "title": "Part A: Extract 2",
+        "context": "A dietitian talking to a patient recently diagnosed with type 2 diabetes.",
+        "notesTitle": "Patient: Mr Tomasz Nowak (case notes)",
+        "cast": {
+          "Narrator": "female",
+          "Dietitian": "male",
+          "Patient": "male"
+        },
+        "script": [
+          {
+            "speaker": "Narrator",
+            "text": "Extract two. Questions thirteen to twenty-four. You hear a dietitian talking to a patient called Tomasz Nowak, who has recently been diagnosed with type 2 diabetes. For questions thirteen to twenty-four, complete the notes with a word or short phrase. You now have thirty seconds to look at the notes.",
+            "audio": "oet/listening/audio/36b5fb755316b48eb990dae895b30058.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "Morning, Mr Nowak. I'm Daniel, one of the dietitians here. Thanks for coming in. I understand you were diagnosed with type 2 diabetes a few weeks ago?",
+            "audio": "oet/listening/audio/af7cdaf0d5d54e7e26679d68a4317de5.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Yes, that's right. Tomasz is fine. It was a bit of a shock, to be honest. I only went to the doctor because I was thirsty all the time.",
+            "audio": "oet/listening/audio/c88a581d6c1b6b4001fb73fe40df4ea1.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "That's a very common reason people get tested. Before we talk about food, can you tell me a bit about your routine? What do you do for work?",
+            "audio": "oet/listening/audio/816759dd864104a051d4a3d227911ad0.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "I'm a delivery driver. Parcels, mostly. I used to do days, but now it's nights, ten till six, so my eating's all over the place.",
+            "audio": "oet/listening/audio/f91da4f9ce269dd4d8ce03e7c7f6a1e9.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "Okay, shift work makes it a bit trickier, but it's definitely manageable. Do you remember what your HbA1c was? That's the blood test that shows your average sugar level over the last few months.",
+            "audio": "oet/listening/audio/10ab0fc068c0931d55c2dc6c42c09426.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "It was eighty-five. No, wait, fifty-eight. I always get those numbers the wrong way round. My wife wrote it down for me. Yes, 58.",
+            "audio": "oet/listening/audio/6ed8ff0aea76684280fcb21d9dfe7646.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "58, okay. That's above the diagnostic level of 48, but it's at a point where changes to your diet and activity can make a real difference. Have you been started on any medication?",
+            "audio": "oet/listening/audio/8c4ad49e75c3df2186a33226d1f51a10.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "The doctor mentioned something called gliclazide, but then she said no, we'll start with metformin. I take it twice a day.",
+            "audio": "oet/listening/audio/9f9e82c0b95f2e1fadaa82fc93d5d925.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "And how are you finding it?",
+            "audio": "oet/listening/audio/facb1a400b763137543428a67af9e139.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "It gave me an upset stomach for the first week or so. It's a bit better now.",
+            "audio": "oet/listening/audio/1454ed5fdf799a2e399395fb204eafbf.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "That's quite common at the start. Taking it with or straight after a meal usually helps, and if it doesn't settle, mention it to your GP, because there's a slow-release version. Right, let's go through a typical day. What do you have when you get up?",
+            "audio": "oet/listening/audio/7a51c82908970445d9cb8b0f3782099f.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Well, I sleep until about two in the afternoon, so my breakfast is really lunch, if that makes sense. I used to have cereal, the chocolate kind, I know, I know. Now it's two slices of white toast with jam.",
+            "audio": "oet/listening/audio/85d4ba1bf7432ed1cb85ff9d0b29f253.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "Okay. And during your shift?",
+            "audio": "oet/listening/audio/dbaa8354fc0478a954774de4355aeddb.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Whatever I can grab. Usually from petrol stations, because they're the only places open at three in the morning. Sandwiches, sausage rolls, that sort of thing.",
+            "audio": "oet/listening/audio/bf34f891bf56022499285acf7ad8839d.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "And what do you drink?",
+            "audio": "oet/listening/audio/7dedd775d8d1c4cbf2c2be0f57682cb3.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Cola. I need the caffeine to stay awake. It used to be five cans a night, but I've cut down. It's about three cans now.",
+            "audio": "oet/listening/audio/91a4198aa79bd807c067588bfc552faf.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "That's already a good step. And when do you have a proper meal?",
+            "audio": "oet/listening/audio/b419b1847fbb2114c261e293cdb36a09.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Early evening, before my shift. My wife works late too, so it's usually a takeaway. Our daughter's just started university in Leeds, and since she left we've sort of stopped cooking. She was the one who loved being in the kitchen. She does brilliant pierogi, her grandmother's recipe. Anyway.",
+            "audio": "oet/listening/audio/599d5167c019e422bc19fd320c692853.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "It sounds like you miss her. That's a big change for a family. Have you read anything about diabetes yourself?",
+            "audio": "oet/listening/audio/0b9f645619c9c83125caceb2842ca51c.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "My mate at the depot swears by a low-carb diet, but what I really wanted to ask about was intermittent fasting. I saw a video about it. Is that safe for me?",
+            "audio": "oet/listening/audio/d0f45764f7c9cdf3e5f70036ba0ea73a.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "It can work for some people, but with night shifts and medication, I'd want to plan it carefully, so let's park it for today and come back to it. For now, I'd like us to agree a weight target. Some people aim to lose fifteen kilos, which can sometimes put type 2 diabetes into remission.",
+            "audio": "oet/listening/audio/76d297cf07bf72f918f8fb26b8230502.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "But a realistic first goal for you would be to lose five per cent of your body weight. That alone can improve your blood sugar.",
+            "audio": "oet/listening/audio/7baa590a3be538b59177a4cd65466b29.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Five per cent. That's, what, about five kilos for me?",
+            "audio": "oet/listening/audio/7ec2e8615e65a99c04537d43896bc6c8.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "Roughly, yes. Now, the cola is probably the quickest win. Have you thought about diet cola?",
+            "audio": "oet/listening/audio/7ee2e6768a94a81d14b1e35f252e1904.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "I've tried it. I can't stand the aftertaste.",
+            "audio": "oet/listening/audio/ae868a59d489a66a4a172a33b3e54b59.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "Fair enough. What about sparkling water with a slice of lemon? You still get the fizz. And for caffeine, black coffee or tea without sugar is fine.",
+            "audio": "oet/listening/audio/6bec7a0c21dbbf62f019dfcd995efdfb.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "Sparkling water. Yeah, I could give that a go.",
+            "audio": "oet/listening/audio/e55327b6b76cf0aefafa1581eae7aced.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "Great. I'm also going to refer you to a group education course for people who've been newly diagnosed with type 2 diabetes. It covers food, activity and medication, and there's an evening option that should fit around your shifts.",
+            "audio": "oet/listening/audio/a9a71f38d91285c4bb425a4d063da6f0.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "That'd be useful. Could my wife come too?",
+            "audio": "oet/listening/audio/e1d381cbb9c631408e1cf2852afbabdd.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "Absolutely, partners are welcome. And I'll follow you up in six weeks. We could do a video call, if that's easier?",
+            "audio": "oet/listening/audio/e4edfa3a62f7e4f19559d2e29161d60a.mp3"
+          },
+          {
+            "speaker": "Patient",
+            "text": "I'm usually in the van, and the signal's terrible. Could it be a phone call instead?",
+            "audio": "oet/listening/audio/7064d3f1bf55fd9c55a0b904731f32e7.mp3"
+          },
+          {
+            "speaker": "Dietitian",
+            "text": "Of course. A phone call in six weeks it is.",
+            "audio": "oet/listening/audio/f429024e3019fb9bc5fe9a47215d7a54.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "That is the end of extract two.",
+            "audio": "oet/listening/audio/2436310b6f1b5a946166ad716fac345c.mp3"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q13",
+            "number": 13,
+            "type": "gap",
+            "prompt": "Occupation: ____ (night shifts)",
+            "answer": "delivery driver",
+            "accept": [
+              "a delivery driver"
+            ],
+            "maxWords": 2,
+            "explanation": "He works nights as a delivery driver, which affects his meal timings.",
+            "evidence": "I'm a delivery driver."
+          },
+          {
+            "id": "q14",
+            "number": 14,
+            "type": "gap",
+            "prompt": "HbA1c at diagnosis: ____ mmol/mol",
+            "answer": "58",
+            "accept": [
+              "fifty-eight",
+              "fifty eight"
+            ],
+            "maxWords": 1,
+            "explanation": "He says eighty-five, then corrects it to fifty-eight. 48 is the diagnostic level.",
+            "evidence": "It was eighty-five. No, wait, fifty-eight."
+          },
+          {
+            "id": "q15",
+            "number": 15,
+            "type": "gap",
+            "prompt": "Medication: ____ twice daily",
+            "answer": "metformin",
+            "accept": [],
+            "maxWords": 1,
+            "explanation": "Gliclazide was mentioned but rejected; he takes metformin.",
+            "evidence": "we'll start with metformin"
+          },
+          {
+            "id": "q16",
+            "number": 16,
+            "type": "gap",
+            "prompt": "First meal (afternoon): two slices of ____ with jam",
+            "answer": "white toast",
+            "accept": [
+              "toast"
+            ],
+            "maxWords": 2,
+            "explanation": "He used to eat chocolate cereal; now he has white toast.",
+            "evidence": "Now it's two slices of white toast with jam."
+          },
+          {
+            "id": "q17",
+            "number": 17,
+            "type": "gap",
+            "prompt": "Food during shift usually bought from ____",
+            "answer": "petrol stations",
+            "accept": [
+              "petrol station",
+              "a petrol station",
+              "garages"
+            ],
+            "maxWords": 2,
+            "explanation": "Petrol stations are the only places open during his night shift.",
+            "evidence": "Usually from petrol stations"
+          },
+          {
+            "id": "q18",
+            "number": 18,
+            "type": "gap",
+            "prompt": "Cola intake: ____ per night (previously five)",
+            "answer": "three cans",
+            "accept": [
+              "3 cans"
+            ],
+            "maxWords": 2,
+            "explanation": "He has cut down from five cans to three.",
+            "evidence": "It's about three cans now."
+          },
+          {
+            "id": "q19",
+            "number": 19,
+            "type": "gap",
+            "prompt": "Evening meal: usually a ____",
+            "answer": "takeaway",
+            "accept": [
+              "take-away",
+              "take away"
+            ],
+            "maxWords": 1,
+            "explanation": "Both he and his wife work late, so they rarely cook.",
+            "evidence": "so it's usually a takeaway"
+          },
+          {
+            "id": "q20",
+            "number": 20,
+            "type": "gap",
+            "prompt": "Patient asked about: ____",
+            "answer": "intermittent fasting",
+            "accept": [],
+            "maxWords": 2,
+            "explanation": "A low-carb diet is his friend's idea; his own question is about intermittent fasting.",
+            "evidence": "what I really wanted to ask about was intermittent fasting"
+          },
+          {
+            "id": "q21",
+            "number": 21,
+            "type": "gap",
+            "prompt": "Initial weight-loss goal: ____ of body weight",
+            "answer": "five per cent",
+            "accept": [
+              "5 per cent",
+              "5%",
+              "five percent",
+              "5 percent"
+            ],
+            "maxWords": 2,
+            "explanation": "Fifteen kilos is mentioned as a remission target, but the first goal is five per cent.",
+            "evidence": "a realistic first goal for you would be to lose five per cent of your body weight"
+          },
+          {
+            "id": "q22",
+            "number": 22,
+            "type": "gap",
+            "prompt": "Suggested replacement for cola: ____ with lemon",
+            "answer": "sparkling water",
+            "accept": [],
+            "maxWords": 2,
+            "explanation": "Diet cola is rejected because of the aftertaste.",
+            "evidence": "What about sparkling water with a slice of lemon?"
+          },
+          {
+            "id": "q23",
+            "number": 23,
+            "type": "gap",
+            "prompt": "Referral: group ____",
+            "answer": "education course",
+            "accept": [
+              "education course for newly diagnosed"
+            ],
+            "maxWords": 2,
+            "explanation": "He is referred to a group education course with an evening option.",
+            "evidence": "refer you to a group education course"
+          },
+          {
+            "id": "q24",
+            "number": 24,
+            "type": "gap",
+            "prompt": "Follow-up by ____ in six weeks",
+            "answer": "phone call",
+            "accept": [
+              "telephone",
+              "phone",
+              "telephone call"
+            ],
+            "maxWords": 2,
+            "explanation": "A video call is offered but he prefers a phone call because of poor signal.",
+            "evidence": "A phone call in six weeks it is."
+          }
+        ]
+      },
+      {
+        "id": "b",
+        "number": 3,
+        "title": "Part B",
+        "context": "Six short workplace extracts.",
+        "cast": {
+          "Narrator": "female",
+          "Pharmacist": "male",
+          "Doctor": "female",
+          "Ward Manager": "male",
+          "Nurse 1": "female",
+          "Nurse 2": "male",
+          "Speech and Language Therapist": "female",
+          "Healthcare Assistant": "male",
+          "Infection Control Nurse": "female",
+          "Practice Manager": "male"
+        },
+        "script": [
+          {
+            "speaker": "Narrator",
+            "text": "Part B. In this part of the test, you'll hear six different extracts. In each extract, you'll hear people talking in a different healthcare setting. For questions twenty-five to thirty, choose the answer, A, B or C, which fits best according to what you hear. You'll have time to read each question before you listen. Complete your answers as you listen.",
+            "audio": "oet/listening/audio/01e16c77bb9ca0ed16a389fe33333272.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract one. You hear a hospital pharmacist talking to a junior doctor about a patient's prescription. Now read the question.",
+            "audio": "oet/listening/audio/367b6b4d75a05e820c00af8d8db0c6e4.mp3"
+          },
+          {
+            "speaker": "Pharmacist",
+            "text": "Hi, have you got a minute? It's about Mr Okafor in bed twelve. You've written him up for clarithromycin for his chest infection.",
+            "audio": "oet/listening/audio/c35a98e6232b02fa07c5536438019559.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Yes, he's penicillin allergic, so I went with a macrolide. Is the dose wrong?",
+            "audio": "oet/listening/audio/9170d65cb14c6facc9cbeb255df29822.mp3"
+          },
+          {
+            "speaker": "Pharmacist",
+            "text": "No, the dose is fine, and the allergy's well documented. The thing is, he's on warfarin for his atrial fibrillation. Clarithromycin can boost the effect of warfarin quite significantly, so his INR could shoot up and he'd be at risk of bleeding.",
+            "audio": "oet/listening/audio/2db91016a1e97d287be36ef95720bff8.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Ah. I didn't spot that. Should I hold the warfarin?",
+            "audio": "oet/listening/audio/03d71b55671f3d8a10565c10ec984845.mp3"
+          },
+          {
+            "speaker": "Pharmacist",
+            "text": "I wouldn't stop it. Doxycycline would be a reasonable alternative for his infection, although that can affect the INR too, so whichever you go for, we'll need to check it more often. I'd suggest every two to three days while he's on the antibiotic.",
+            "audio": "oet/listening/audio/069f7b9c1c785996a5cf030e7980d381.mp3"
+          },
+          {
+            "speaker": "Doctor",
+            "text": "Okay, I'll switch him to doxycycline and add the INR checks.",
+            "audio": "oet/listening/audio/baa9d574a4dcef047f432f367b9ad321.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract two. You hear a ward manager speaking to nursing staff at the start of a shift. Now read the question.",
+            "audio": "oet/listening/audio/426e2af518ffe25a6cbe61f9bfe3bc78.mp3"
+          },
+          {
+            "speaker": "Ward Manager",
+            "text": "Morning, everyone. Just a quick one before handover. As most of you know, the new volumetric infusion pumps arrived on Friday. There's a rumour going round that the old pumps are being taken away this week. That's not the case. They'll stay on the ward until the end of the month, so nobody needs to panic.",
+            "audio": "oet/listening/audio/595a811bb32149fd4d78da490cc0005d.mp3"
+          },
+          {
+            "speaker": "Ward Manager",
+            "text": "What I do need is for every registered nurse to complete the online training module before using one of the new pumps. It takes about forty minutes. You'll also need a practical sign-off from one of the practice educators, who'll be on the ward on Tuesday and Thursday afternoons. Until you've got both, please carry on with the old pumps.",
+            "audio": "oet/listening/audio/e9f7a22e868a1c92628e24efcd62eb03.mp3"
+          },
+          {
+            "speaker": "Ward Manager",
+            "text": "If rota time's a problem, come and see me.",
+            "audio": "oet/listening/audio/29f493fa29f102298cf2c702de361e37.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract three. You hear two nurses on a surgical ward during a handover. Now read the question.",
+            "audio": "oet/listening/audio/26688b8a983f666e5728c3d62e90deb0.mp3"
+          },
+          {
+            "speaker": "Nurse 1",
+            "text": "Right, bed four is Mrs Lewis. She's day one after a bowel resection. Pain's well controlled on her PCA, about fifteen presses since midnight, which is fine.",
+            "audio": "oet/listening/audio/63cc0a050ccc578e190e5ecd23bb7667.mp3"
+          },
+          {
+            "speaker": "Nurse 2",
+            "text": "Okay. Anything I need to keep an eye on?",
+            "audio": "oet/listening/audio/9ea6907142bc2b16c95cb45837412e7e.mp3"
+          },
+          {
+            "speaker": "Nurse 1",
+            "text": "Her urine output. She's catheterised, and it's been dropping. She was doing forty mils an hour overnight, but in the last two hours it's only been fifteen and then twenty.",
+            "audio": "oet/listening/audio/5739894fe893a9c39bbf94c9699b89b6.mp3"
+          },
+          {
+            "speaker": "Nurse 2",
+            "text": "Has anyone checked the catheter isn't blocked?",
+            "audio": "oet/listening/audio/fba1b821c0dfe2577b4b5e257cb18873.mp3"
+          },
+          {
+            "speaker": "Nurse 1",
+            "text": "I flushed it at six and it's draining freely, so it's not that. Her blood pressure's holding, but her heart rate's crept up to a hundred and five. I've bleeped the surgical F1 and they said they'd come and review her, but they haven't turned up yet. Keep doing hourly obs, and chase them if they're not here in half an hour.",
+            "audio": "oet/listening/audio/ed5287dc05f3bc5fc25027594eabf1a8.mp3"
+          },
+          {
+            "speaker": "Nurse 2",
+            "text": "Will do.",
+            "audio": "oet/listening/audio/84648cb85874d32621daac3b9060641c.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract four. You hear a speech and language therapist talking to a healthcare assistant on a stroke unit. Now read the question.",
+            "audio": "oet/listening/audio/dfda7ecdf37051125b08de234409796e.mp3"
+          },
+          {
+            "speaker": "Speech and Language Therapist",
+            "text": "Hi, are you looking after Mr Patel today? I've just reassessed his swallow.",
+            "audio": "oet/listening/audio/b39df1d62f16955ede4bc4dc477eeb54.mp3"
+          },
+          {
+            "speaker": "Healthcare Assistant",
+            "text": "Yes, I am. Can he go back to normal food? He keeps asking for toast.",
+            "audio": "oet/listening/audio/7ce48e67814a93ba0c2d60fb19c5c4f3.mp3"
+          },
+          {
+            "speaker": "Speech and Language Therapist",
+            "text": "Not yet, I'm afraid. He's still coughing on thin liquids, so he needs mildly thick drinks for now. I've updated the sign above his bed. The good news is he's managing soft and bite-sized food really well, so he can move up from the puréed diet. But toast is a no for the moment, it's too dry and crumbly.",
+            "audio": "oet/listening/audio/60f3dead5d21287b6268cfc381e9f0f7.mp3"
+          },
+          {
+            "speaker": "Healthcare Assistant",
+            "text": "Okay. He does get quite tired by the evening.",
+            "audio": "oet/listening/audio/adebac8cf18359b68c23d964444b6dd9.mp3"
+          },
+          {
+            "speaker": "Speech and Language Therapist",
+            "text": "That's exactly my worry. Fatigue makes his swallow weaker, so the main thing I'd ask is that someone sits with him for every meal, keeps him upright, and stops if he starts coughing or his voice sounds wet. And let me know straight away if that happens.",
+            "audio": "oet/listening/audio/4b942a6f3aa50dd150e555b2eb0051e5.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract five. You hear an infection prevention and control nurse briefing ward staff. Now read the question.",
+            "audio": "oet/listening/audio/94a3f57e1bfe169399cc3b7c01e3620f.mp3"
+          },
+          {
+            "speaker": "Infection Control Nurse",
+            "text": "Thanks for gathering. As you know, we've had confirmed norovirus in bay C since Wednesday. Four patients and two members of staff have had symptoms, and the bay remains closed to admissions. The change I want to flag today is about hand hygiene.",
+            "audio": "oet/listening/audio/cd53942f27ec293dd77bdfd51c8d93ea.mp3"
+          },
+          {
+            "speaker": "Infection Control Nurse",
+            "text": "I know alcohol gel is quicker, and it's fine for most things, but it doesn't reliably kill norovirus. So in bay C, it's soap and water every time, after any contact with patients or their surroundings. Gloves and aprons as before.",
+            "audio": "oet/listening/audio/eea6a0eb2f60e284f5cc19d36ebf96a4.mp3"
+          },
+          {
+            "speaker": "Infection Control Nurse",
+            "text": "Anyone who's had diarrhoea or vomiting must stay off until they've been symptom-free for forty-eight hours, not twenty-four, as someone suggested in the staff room yesterday. And visiting is restricted, not stopped, so relatives can still come in for patients at the end of life.",
+            "audio": "oet/listening/audio/8bcae1038510dc773143de141cb4c480.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract six. You hear a practice manager speaking at a meeting in a GP surgery. Now read the question.",
+            "audio": "oet/listening/audio/10b901c29dad46fda7af4fece8cfe62e.mp3"
+          },
+          {
+            "speaker": "Practice Manager",
+            "text": "Last item. A fortnight ago we had a near miss with a blood sample. Two patients with the same surname were booked back to back with the healthcare assistant, and one sample was labelled with the wrong date of birth. The lab picked it up and rejected it, so no harm was done.",
+            "audio": "oet/listening/audio/30c810616f37349048c755cbd139f53f.mp3"
+          },
+          {
+            "speaker": "Practice Manager",
+            "text": "I want to be clear this isn't about blaming anyone. The colleague involved did exactly the right thing by reporting it straight away. But it's shown us a weakness. So from next week, samples have to be labelled in front of the patient, immediately after they're taken, and every patient will be asked to state their full name and date of birth.",
+            "audio": "oet/listening/audio/ad6eaed9de6c684fcf7d203ff3a1855d.mp3"
+          },
+          {
+            "speaker": "Practice Manager",
+            "text": "Not just, are you Mrs Smith, because people will often just say yes.",
+            "audio": "oet/listening/audio/b266551464c79ef7ac72e37e3c36e7a7.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "That is the end of Part B.",
+            "audio": "oet/listening/audio/52c02b31157eb50f54f1e17d3b16fa19.mp3"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q25",
+            "number": 25,
+            "type": "mcq",
+            "prompt": "Extract 1. What is the pharmacist concerned about?",
+            "options": [
+              "The antibiotic has been prescribed at too high a dose.",
+              "The patient may have an allergic reaction to the antibiotic.",
+              "The antibiotic could increase the patient's risk of bleeding."
+            ],
+            "answer": "The antibiotic could increase the patient's risk of bleeding.",
+            "explanation": "The dose and allergy are both confirmed as fine; the issue is the interaction with warfarin raising the INR.",
+            "evidence": "so his INR could shoot up and he'd be at risk of bleeding"
+          },
+          {
+            "id": "q26",
+            "number": 26,
+            "type": "mcq",
+            "prompt": "Extract 2. The ward manager is telling staff that",
+            "options": [
+              "the new pumps must be used from this week.",
+              "training must be completed before the new pumps are used.",
+              "the old pumps will be removed from the ward on Friday."
+            ],
+            "answer": "training must be completed before the new pumps are used.",
+            "explanation": "The rumour about the old pumps is denied; nurses must complete the module and a practical sign-off first.",
+            "evidence": "complete the online training module before using one of the new pumps"
+          },
+          {
+            "id": "q27",
+            "number": 27,
+            "type": "mcq",
+            "prompt": "Extract 3. What does the outgoing nurse ask her colleague to do?",
+            "options": [
+              "follow up the medical review if it is delayed",
+              "flush the patient's catheter again if output falls",
+              "reduce the patient's use of her PCA overnight"
+            ],
+            "answer": "follow up the medical review if it is delayed",
+            "explanation": "The catheter has already been flushed and the PCA use is described as fine. The doctor has not yet arrived and should be chased.",
+            "evidence": "chase them if they're not here in half an hour"
+          },
+          {
+            "id": "q28",
+            "number": 28,
+            "type": "mcq",
+            "prompt": "Extract 4. What is the speech and language therapist's main request?",
+            "options": [
+              "that the patient continues on a puréed diet",
+              "that the patient is supervised at mealtimes",
+              "that the patient is given thin drinks in the evening"
+            ],
+            "answer": "that the patient is supervised at mealtimes",
+            "explanation": "He is moving up from puréed food and needs thickened drinks; her main request is that someone sits with him at every meal.",
+            "evidence": "the main thing I'd ask is that someone sits with him for every meal"
+          },
+          {
+            "id": "q29",
+            "number": 29,
+            "type": "mcq",
+            "prompt": "Extract 5. What change does the nurse highlight?",
+            "options": [
+              "Staff must use soap and water rather than alcohol gel in the affected bay.",
+              "Visiting to the affected bay has been stopped for all relatives.",
+              "Staff may return to work once they have been free of symptoms for twenty-four hours."
+            ],
+            "answer": "Staff must use soap and water rather than alcohol gel in the affected bay.",
+            "explanation": "Visiting is restricted, not stopped, and the exclusion period is forty-eight hours, not twenty-four.",
+            "evidence": "So in bay C, it's soap and water every time"
+          },
+          {
+            "id": "q30",
+            "number": 30,
+            "type": "mcq",
+            "prompt": "Extract 6. What is the main purpose of the practice manager's talk?",
+            "options": [
+              "to find out which member of staff made an error",
+              "to explain why the laboratory rejected a sample",
+              "to introduce a new procedure for labelling samples"
+            ],
+            "answer": "to introduce a new procedure for labelling samples",
+            "explanation": "He stresses this is not about blame; the point is the change to labelling from next week.",
+            "evidence": "samples have to be labelled in front of the patient"
+          }
+        ]
+      },
+      {
+        "id": "c1",
+        "number": 4,
+        "title": "Part C: Extract 1",
+        "context": "An interview with a consultant geriatrician about deprescribing in older people.",
+        "cast": {
+          "Narrator": "female",
+          "Interviewer": "female",
+          "Geriatrician": "male"
+        },
+        "script": [
+          {
+            "speaker": "Narrator",
+            "text": "Part C. In this part of the test, you'll hear two different extracts. In each extract, you'll hear health professionals talking about aspects of their work. For questions thirty-one to forty-two, choose the answer, A, B, C or D, which fits best according to what you hear. Complete your answers as you listen.",
+            "audio": "oet/listening/audio/fda96039e4b445748834161fcf19dc7d.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Extract one. Questions thirty-one to thirty-six. You hear an interview with a consultant geriatrician called Dr Martin Hughes, who is talking about deprescribing in older people. You now have ninety seconds to read questions thirty-one to thirty-six.",
+            "audio": "oet/listening/audio/271b5cd1817c65b30ca05039ee4cf010.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "My guest today is Dr Martin Hughes, a consultant geriatrician who's been leading a deprescribing project across several care homes. Dr Hughes, welcome.",
+            "audio": "oet/listening/audio/b3caf731302cf8673659743fb9ddb5fd.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "Thank you. Glad to be here.",
+            "audio": "oet/listening/audio/9882dacd415cebb3a512387eb917b667.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "Let's start with the basics. What do we actually mean by deprescribing?",
+            "audio": "oet/listening/audio/ad13f6173235737b5417144e68f70f64.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "Well, put simply, it's the planned process of reducing or stopping medicines that are no longer doing more good than harm. And I'd stress the word planned. It isn't just crossing things off a list. When people hear the term, they sometimes assume it's a cost-cutting exercise, and I can see why, but honestly, any savings are a side effect. The point is the patient.",
+            "audio": "oet/listening/audio/43459e663c4865436b8e13b4f95e136b.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "So why has it become such a focus?",
+            "audio": "oet/listening/audio/bd5d804d9e3d636c8a8603b7829cfa48.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "Because polypharmacy has crept up on us. It's not unusual for me to see someone of eighty-five on twelve or fifteen medicines. Each one was probably started for a perfectly good reason, often by a different specialist, at a different point in their life. The trouble is that nobody steps back and looks at the whole picture.",
+            "audio": "oet/listening/audio/754a2e4a14c61a83d07a6905c3645e35.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "And in older people, particularly those who are frail, the balance of risk changes. The kidneys clear drugs more slowly, people become more sensitive to side effects, and the interactions multiply.",
+            "audio": "oet/listening/audio/367e9269afa655eda8054d083c5427fd.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "Which medicines concern you most?",
+            "audio": "oet/listening/audio/dfdde2cfd3934e36fe40c74997b03c46.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "I'm reluctant to single out one class, because it really depends on the individual. But if you pushed me, I'd mention drugs with anticholinergic effects, some bladder medicines, certain older antidepressants, which can add up to cause confusion and constipation. Sedatives, too.",
+            "audio": "oet/listening/audio/b6a05634236896f27508d137d06f4aa6.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "And proton pump inhibitors, which are often started in hospital for a short course and then just carry on for years. I mean, I've had patients who couldn't tell me why they were taking half of what was in their dosette box.",
+            "audio": "oet/listening/audio/542baa5af44a7c832b9eb0d9a59de6ef.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "Isn't there a risk, though, of stopping something that's genuinely protecting them?",
+            "audio": "oet/listening/audio/6190892a08af009b44b4314dc84d7277.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "Absolutely, and I'd be worried about any clinician who didn't think about that. Deprescribing done badly is just as harmful as overprescribing. Take statins. In a fit seventy-year-old, I'd generally keep going. In someone in the last year of life, who's struggling to swallow, the benefit may simply not arrive in the time they have.",
+            "audio": "oet/listening/audio/c8fb2343568303f66569cfb9c6ef4345.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "So it's about the timeframe of benefit versus the person's priorities. And with some drugs, benzodiazepines, say, or beta blockers, you can't just stop abruptly. You taper slowly, and you monitor.",
+            "audio": "oet/listening/audio/442f7f4bdcf4fa8853c37acdd6402a8c.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "How do patients react when you suggest stopping a medicine?",
+            "audio": "oet/listening/audio/4a7c16a41be2939b1a68d9b8a6ed68a8.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "More positively than people expect, actually. When I started out, I assumed most patients would feel abandoned, as if we were giving up on them. Some do, and that's why the way you frame it matters. But in our project, the commonest response was relief.",
+            "audio": "oet/listening/audio/8ee6e875d45dec43d15e2837d375bdd6.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "A lot of older people find taking tablets a real burden, and they're quite pleased to have someone ask them what matters to them. The resistance, if I'm honest, more often comes from families, or occasionally from colleagues who started the medicine in the first place.",
+            "audio": "oet/listening/audio/f6bc0086bcf6896be24363697bf36c56.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "That's interesting. How do you handle resistance from colleagues?",
+            "audio": "oet/listening/audio/2e88e9f93d3e4b430a16151a900328e0.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "Communication, mostly. I don't think it helps to go in saying the prescription was wrong. Usually it wasn't wrong at the time. I'll write to the specialist, explain what's changed for the patient, and ask their view. Nine times out of ten, they're happy. Where we disagree, we talk it through. What I won't do is quietly stop a cardiologist's drug without telling them.",
+            "audio": "oet/listening/audio/4561e5c6514db76a396cb2e8e03f3ecf.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "That just erodes trust.",
+            "audio": "oet/listening/audio/0273e938640af6977b66ec05349c3292.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "And what did your care home project actually find?",
+            "audio": "oet/listening/audio/e309f5897781c2f814a8407139c7fa40.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "We reviewed around three hundred residents, and on average we stopped two to three medicines per person. Now, I'd be careful about overclaiming here, because it wasn't a randomised trial, and there were other changes going on in the homes at the same time.",
+            "audio": "oet/listening/audio/5c7c5b8e324aa9765f19ac2f45c288f3.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "But we did see fewer falls over the following six months, and staff said medication rounds were much quicker, which freed up time for actual care. What we didn't see, and I was genuinely nervous about this, was any increase in hospital admissions.",
+            "audio": "oet/listening/audio/6a608fca39560e7bfdbef434729fc6c5.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "So what would you say to a GP who wants to start doing this?",
+            "audio": "oet/listening/audio/d8e902a4d9914b7b921ccd2de8a549b2.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "Start small. Don't try to overhaul someone's entire regime in one appointment. Pick one medicine, agree a plan with the patient, and make sure someone's going to follow it up. And use the tools that exist, the structured criteria for potentially inappropriate prescribing, for example.",
+            "audio": "oet/listening/audio/35cacf5ecd2dc2292b484d7e36bfda0f.mp3"
+          },
+          {
+            "speaker": "Geriatrician",
+            "text": "But don't let a checklist replace a conversation. The tool tells you what might be worth stopping. Only the patient can tell you what's worth keeping.",
+            "audio": "oet/listening/audio/abd552fa1ca3695693001e79a83faf0b.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "Dr Hughes, thank you very much.",
+            "audio": "oet/listening/audio/5b989a10e25ffd36bf3cc4584eea672e.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "That is the end of extract one.",
+            "audio": "oet/listening/audio/0c334c2cc3d80a85cd17a7938ec85ea8.mp3"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q31",
+            "number": 31,
+            "type": "mcq",
+            "prompt": "What does Dr Hughes say is the main aim of deprescribing?",
+            "options": [
+              "to reduce the cost of prescribing",
+              "to stop unnecessary medicines quickly",
+              "to benefit the individual patient",
+              "to reduce the workload of care staff"
+            ],
+            "answer": "to benefit the individual patient",
+            "explanation": "He acknowledges the cost-cutting assumption but says savings are only a side effect.",
+            "evidence": "The point is the patient."
+          },
+          {
+            "id": "q32",
+            "number": 32,
+            "type": "mcq",
+            "prompt": "According to Dr Hughes, polypharmacy has developed mainly because",
+            "options": [
+              "specialists often prescribe inappropriate drugs.",
+              "nobody reviews a patient's medicines as a whole.",
+              "patients ask for additional medication.",
+              "older people tend to have more illnesses."
+            ],
+            "answer": "nobody reviews a patient's medicines as a whole.",
+            "explanation": "Each drug was started for a good reason; the problem is the lack of an overall review.",
+            "evidence": "The trouble is that nobody steps back and looks at the whole picture."
+          },
+          {
+            "id": "q33",
+            "number": 33,
+            "type": "mcq",
+            "prompt": "What is Dr Hughes' view on stopping statins?",
+            "options": [
+              "They should be stopped in most patients over the age of seventy.",
+              "They can usually be stopped abruptly without tapering.",
+              "It depends on whether the patient will live long enough to benefit.",
+              "They are rarely worth continuing in patients who have become frail."
+            ],
+            "answer": "It depends on whether the patient will live long enough to benefit.",
+            "explanation": "He would continue them in a fit seventy-year-old but not necessarily near the end of life; it depends on the timeframe of benefit.",
+            "evidence": "So it's about the timeframe of benefit versus the person's priorities."
+          },
+          {
+            "id": "q34",
+            "number": 34,
+            "type": "mcq",
+            "prompt": "What surprised Dr Hughes about patients' reactions to deprescribing?",
+            "options": [
+              "Most felt that doctors were giving up on them.",
+              "Many were relieved to take fewer tablets.",
+              "They preferred their families to make the decisions.",
+              "They were unwilling to discuss their priorities."
+            ],
+            "answer": "Many were relieved to take fewer tablets.",
+            "explanation": "He expected patients to feel abandoned, but relief was the commonest response.",
+            "evidence": "But in our project, the commonest response was relief."
+          },
+          {
+            "id": "q35",
+            "number": 35,
+            "type": "mcq",
+            "prompt": "How does Dr Hughes deal with colleagues who originally prescribed a medicine?",
+            "options": [
+              "He stops the medicine himself and informs the specialist about it afterwards.",
+              "He points out that their original decision was a mistake.",
+              "He explains the patient's new circumstances and asks for their opinion.",
+              "He leaves the final decision to the patient's family."
+            ],
+            "answer": "He explains the patient's new circumstances and asks for their opinion.",
+            "explanation": "He avoids saying the prescription was wrong and never stops a specialist's drug without telling them.",
+            "evidence": "explain what's changed for the patient, and ask their view"
+          },
+          {
+            "id": "q36",
+            "number": 36,
+            "type": "mcq",
+            "prompt": "What is Dr Hughes' attitude to the results of his project?",
+            "options": [
+              "He believes they prove that deprescribing prevents falls.",
+              "He is cautious about drawing firm conclusions from them.",
+              "He is disappointed that hospital admissions did not fall.",
+              "He thinks the sample was too small to be useful."
+            ],
+            "answer": "He is cautious about drawing firm conclusions from them.",
+            "explanation": "He notes it was not a randomised trial and other changes were happening at the same time.",
+            "evidence": "I'd be careful about overclaiming here"
+          }
+        ]
+      },
+      {
+        "id": "c2",
+        "number": 5,
+        "title": "Part C: Extract 2",
+        "context": "A presentation by an occupational therapist on rehabilitation after long COVID.",
+        "cast": {
+          "Narrator": "female",
+          "Presenter": "male"
+        },
+        "script": [
+          {
+            "speaker": "Narrator",
+            "text": "Extract two. Questions thirty-seven to forty-two. You hear an occupational therapist called Ben Adeyemi giving a presentation about rehabilitation for people with long COVID. You now have ninety seconds to read questions thirty-seven to forty-two.",
+            "audio": "oet/listening/audio/e52c2eb98e3950fa6fc1576c5009dfba.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "Good afternoon, everyone. I'm Ben Adeyemi, and I'm an occupational therapist in a post-COVID rehabilitation service. I've been asked to talk about what rehabilitation actually looks like for people with long COVID, and I'd like to start with a confession.",
+            "audio": "oet/listening/audio/8115351b7dad833aec64481406268a2c.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "When our service first opened, we did what seemed obvious. Many of our patients had been fit, active people, so we gave them exercise programmes that increased a little each week. The logic seemed sound. Build up gradually, and stamina returns. For some patients, that's exactly what happened.",
+            "audio": "oet/listening/audio/328ed0710ab0e7ccdaad958f3e79be34.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "But for a significant group, it backfired. They'd manage a session, feel fine, and then two days later they'd be in bed, completely wiped out, sometimes for a week.",
+            "audio": "oet/listening/audio/464b70f78a17acc7a25f19b74a44823a.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "What we were seeing is what's now called post-exertional symptom exacerbation. The key feature is the delay. The crash doesn't happen during the activity, it happens a day or two later, which is why patients, and frankly clinicians, didn't make the connection.",
+            "audio": "oet/listening/audio/b8306fad9b999d0ee5d2892b3fc676ba.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "National guidance now advises against fixed, incremental exercise programmes for people with this pattern, and we've changed our approach accordingly.",
+            "audio": "oet/listening/audio/eda9b6eaa7238534b230764c93b18aaf.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "So what do we do instead? The cornerstone is pacing. And I want to be clear, pacing isn't the same as resting all day. Too much rest leads to deconditioning, which brings its own problems.",
+            "audio": "oet/listening/audio/1040eaa193cffafa3cd7f14b9a6805ca.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "Pacing means finding a level of activity a person can sustain without triggering a crash, staying within it, and only increasing it once symptoms have been stable for a while. We call that the baseline. Most people overestimate it at first, so we ask them to set their baseline at what they can do on a bad day, not a good one.",
+            "audio": "oet/listening/audio/be43582b9b57ef9d10563391e33ccc43.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "The second point is that activity isn't only physical. This was something of a revelation for many of our patients. A teacher I worked with, let's call her Sarah, couldn't understand why she was exhausted after a day when she'd barely moved.",
+            "audio": "oet/listening/audio/8502132bb1102e7bd34190f23c79ee6b.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "When we went through her diary, it turned out she'd spent three hours on video calls and answering emails. Cognitive and emotional effort draw on the same energy supply. So now we ask everyone to keep an activity diary that includes thinking tasks, social contact, even difficult conversations.",
+            "audio": "oet/listening/audio/28cb085dab844fe9d61076b067fb845e.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "Third, and this is where occupational therapy really comes into its own, we look at how people do everyday tasks, not just how much they do. Can you sit down to prepare vegetables rather than stand? Would a perching stool help in the shower? Could the weekly shop be delivered?",
+            "audio": "oet/listening/audio/44212f4a6af76c0050a487e978f786ec.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "These sound like small things, but they free up energy for what actually matters to the person, whether that's reading a bedtime story or getting back to work.",
+            "audio": "oet/listening/audio/81cad76b67adcecd17470702900390d5.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "Which brings me to returning to work. I'd say this is where we see the most frustration, from patients and employers alike. The temptation is to go back full-time as soon as possible, often because of financial pressure.",
+            "audio": "oet/listening/audio/6ca8a4ad11376bea06c5f9bc888e3b07.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "In our experience, a phased return, starting with a small number of hours and with adjustments like working from home or flexible start times, leads to far better outcomes. People who rush back frequently relapse, and they often end up off sick for longer than if they'd waited.",
+            "audio": "oet/listening/audio/d34eba947c94fd91d53afa349c785ea1.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "We now write directly to employers, with the patient's consent, to explain the condition, because the most common obstacle isn't the work itself, it's a lack of understanding.",
+            "audio": "oet/listening/audio/f6cb05ac1715fd6bf29ea6164bbb79be.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "I should also mention breathlessness and heart rate. Some patients have a breathing pattern disorder, and a respiratory physiotherapist can help a great deal. Others have a racing heart when they stand up, and they need a proper medical assessment.",
+            "audio": "oet/listening/audio/aa6932588cc04c05cdefee900df6318e.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "So rehabilitation isn't something one profession does alone. Our team includes physiotherapists, psychologists and doctors, and the patient, of course, who's the expert in their own symptoms.",
+            "audio": "oet/listening/audio/388839e3fa6e26b90bfb29c0b4020f74.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "To finish, I'd like to go back to my confession. Our early mistake taught us something that I think applies well beyond long COVID. We'd assumed that what works for one condition must work for another. It didn't. Listen to what patients are telling you, even when it doesn't fit the textbook. Thank you.",
+            "audio": "oet/listening/audio/dcd7ca57b0dcfec235d65abd8f573a98.mp3"
+          },
+          {
+            "speaker": "Narrator",
+            "text": "That is the end of Part C. You now have two minutes to check your answers.",
+            "audio": "oet/listening/audio/05da9b7fae2c03ad638d600dc4dee18e.mp3"
+          }
+        ],
+        "questions": [
+          {
+            "id": "q37",
+            "number": 37,
+            "type": "mcq",
+            "prompt": "Why does the speaker begin with a confession?",
+            "options": [
+              "to admit his service once used an approach that made some patients worse",
+              "to explain why his service took so long to open to patients",
+              "to show that exercise is never suitable for people with long COVID",
+              "to question the value of the latest national guidance"
+            ],
+            "answer": "to admit his service once used an approach that made some patients worse",
+            "explanation": "Graded exercise helped some patients but backfired for a significant group. He does not say exercise never works.",
+            "evidence": "But for a significant group, it backfired."
+          },
+          {
+            "id": "q38",
+            "number": 38,
+            "type": "mcq",
+            "prompt": "According to the speaker, why did people fail to link activity with crashes?",
+            "options": [
+              "The symptoms were usually too mild to notice.",
+              "The symptoms appeared some time after the activity.",
+              "Patients did not report their symptoms to clinicians.",
+              "The crashes occurred only after exercise sessions."
+            ],
+            "answer": "The symptoms appeared some time after the activity.",
+            "explanation": "The key feature is the delay of a day or two.",
+            "evidence": "it happens a day or two later"
+          },
+          {
+            "id": "q39",
+            "number": 39,
+            "type": "mcq",
+            "prompt": "The speaker recommends that patients set their baseline",
+            "options": [
+              "at the level they can manage on their best days.",
+              "at the level they can manage when they feel worst.",
+              "after a period of complete rest.",
+              "by increasing their activity each week."
+            ],
+            "answer": "at the level they can manage when they feel worst.",
+            "explanation": "People tend to overestimate their baseline, so it should be based on a bad day.",
+            "evidence": "set their baseline at what they can do on a bad day, not a good one"
+          },
+          {
+            "id": "q40",
+            "number": 40,
+            "type": "mcq",
+            "prompt": "The speaker uses the example of Sarah to show that",
+            "options": [
+              "video calls are a useful part of rehabilitation.",
+              "mental activity can be as draining as physical activity.",
+              "teachers are particularly at risk of long COVID.",
+              "patients find activity diaries difficult to keep accurately."
+            ],
+            "answer": "mental activity can be as draining as physical activity.",
+            "explanation": "She was exhausted despite barely moving, because of hours of calls and emails.",
+            "evidence": "Cognitive and emotional effort draw on the same energy supply."
+          },
+          {
+            "id": "q41",
+            "number": 41,
+            "type": "mcq",
+            "prompt": "What does the speaker say is the main obstacle to returning to work?",
+            "options": [
+              "financial pressure on patients to return full-time",
+              "a shortage of suitable part-time roles",
+              "employers' poor understanding of the condition",
+              "patients' unwillingness to work from home"
+            ],
+            "answer": "employers' poor understanding of the condition",
+            "explanation": "Financial pressure is mentioned as a reason people rush back, but the most common obstacle is lack of understanding.",
+            "evidence": "it's a lack of understanding"
+          },
+          {
+            "id": "q42",
+            "number": 42,
+            "type": "mcq",
+            "prompt": "What is the speaker's main message to his audience?",
+            "options": [
+              "Occupational therapists should take the lead in long COVID rehabilitation services.",
+              "Clinicians should take patients' experiences seriously, even when they are unexpected.",
+              "Exercise programmes should be abandoned for most long-term conditions, not just this one.",
+              "Rehabilitation should focus mainly on physical symptoms."
+            ],
+            "answer": "Clinicians should take patients' experiences seriously, even when they are unexpected.",
+            "explanation": "He closes by urging the audience to listen to patients even when their experience does not match the textbook.",
+            "evidence": "Listen to what patients are telling you, even when it doesn't fit the textbook."
+          }
+        ]
+      }
+    ]
+  }
+]
