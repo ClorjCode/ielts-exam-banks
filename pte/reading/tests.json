@@ -1,0 +1,1669 @@
+[
+  {
+    "id": "pte-r-1",
+    "exam": "pte",
+    "title": "PTE Reading test 1",
+    "items": [
+      {
+        "id": "pte-r-1-01",
+        "type": "pte-rwfib",
+        "text": "Roughly four-fifths of land plant species are thought to form associations with mycorrhizal fungi, whose threadlike hyphae {1} far beyond the reach of the roots themselves. In exchange for carbon fixed during photosynthesis, the fungi supply their hosts with phosphorus and other mineral nutrients that would otherwise remain {2} to the plant. The relationship is not, however, uniformly benign. Where soils are already highly fertile, some fungal partners appear to extract carbon while offering little in return, a pattern that has led ecologists to describe the association as lying on a continuum {3} mutualism and parasitism. Intensive tillage and heavy applications of synthetic fertiliser are known to {4} these fungal networks, which may partly explain why yields on converted farmland sometimes fall once inputs are reduced. Restoring the networks is therefore increasingly {5} as a component of regenerative agriculture.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "extend",
+              "exceed",
+              "prolong",
+              "enlarge"
+            ],
+            "answer": "extend"
+          },
+          {
+            "n": 2,
+            "options": [
+              "inaccessible",
+              "indifferent",
+              "incapable",
+              "insoluble"
+            ],
+            "answer": "inaccessible"
+          },
+          {
+            "n": 3,
+            "options": [
+              "between",
+              "among",
+              "within",
+              "across"
+            ],
+            "answer": "between"
+          },
+          {
+            "n": 4,
+            "options": [
+              "disrupt",
+              "distract",
+              "deprive",
+              "dismiss"
+            ],
+            "answer": "disrupt"
+          },
+          {
+            "n": 5,
+            "options": [
+              "promoted",
+              "promoting",
+              "promotion",
+              "promotes"
+            ],
+            "answer": "promoted"
+          }
+        ],
+        "explanation": "Hyphae 'extend far beyond' the roots (exceed takes a direct object, not 'beyond'); nutrients remain 'inaccessible to' the plant (incapable needs 'of', indifferent has the wrong meaning). A continuum lies 'between' two poles, tillage and fertiliser 'disrupt' networks (deprive needs 'of'), and the passive 'is increasingly promoted' needs the past participle."
+      },
+      {
+        "id": "pte-r-1-02",
+        "type": "pte-rwfib",
+        "text": "Where an oceanic plate converges with a continental one, the denser oceanic lithosphere is forced beneath its neighbour and {1} into the mantle, a process known as subduction. As the sinking slab reaches depths of roughly a hundred kilometres, water released from its hydrated minerals lowers the melting point of the overlying mantle wedge, generating magma that rises to {2} chains of volcanoes such as those of the Andes. Subduction zones also produce the most powerful earthquakes ever recorded, because friction can lock the interface between the plates for centuries, allowing strain to {3} until it is released in a single catastrophic rupture. {4} the instrumental record for such regions spans little more than a century, geologists increasingly rely on buried layers of tsunami sand to reconstruct the {5} of past events.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "descends",
+              "declines",
+              "decreases",
+              "deteriorates"
+            ],
+            "answer": "descends"
+          },
+          {
+            "n": 2,
+            "options": [
+              "feed",
+              "fed",
+              "feeding",
+              "feeds"
+            ],
+            "answer": "feed"
+          },
+          {
+            "n": 3,
+            "options": [
+              "accumulate",
+              "assemble",
+              "congregate",
+              "compile"
+            ],
+            "answer": "accumulate"
+          },
+          {
+            "n": 4,
+            "options": [
+              "Because",
+              "Although",
+              "Unless",
+              "Whereas"
+            ],
+            "answer": "Because"
+          },
+          {
+            "n": 5,
+            "options": [
+              "frequency",
+              "frequent",
+              "frequently",
+              "frequented"
+            ],
+            "answer": "frequency"
+          }
+        ],
+        "explanation": "A slab physically 'descends into the mantle'; declines and decreases describe falling quantities. 'Rises to feed' is an infinitive of purpose, strain is said to 'accumulate' (assemble and congregate describe people or parts), and the short record is the reason geologists turn to tsunami sand, so 'Because' fits. After 'the', a noun ('frequency') is required."
+      },
+      {
+        "id": "pte-r-1-03",
+        "type": "pte-rwfib",
+        "text": "The transit method, which has {1} for the majority of known exoplanets, rests on a simple geometric principle: when a planet passes between its star and an observer, it blocks a minute fraction of the starlight. For a Jupiter-sized planet crossing a Sun-like star, the dip in brightness amounts to about one per cent; for an Earth-sized world it is closer to one hundredth of that, a signal easily {2} by the natural flickering of the star itself. Because a transit can only be seen if the planet's orbit is aligned almost edge-on to our line of sight, the technique inevitably misses the {3} majority of planetary systems. Its great virtue, however, is that the depth of the dip reveals the planet's radius, which, when {4} with a mass derived from other methods, allows astronomers to calculate its density and thus {5} whether it is predominantly rocky or gaseous.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "accounted",
+              "contributed",
+              "resulted",
+              "counted"
+            ],
+            "answer": "accounted"
+          },
+          {
+            "n": 2,
+            "options": [
+              "masked",
+              "masking",
+              "mask",
+              "masks"
+            ],
+            "answer": "masked"
+          },
+          {
+            "n": 3,
+            "options": [
+              "vast",
+              "broad",
+              "wide",
+              "deep"
+            ],
+            "answer": "vast"
+          },
+          {
+            "n": 4,
+            "options": [
+              "combined",
+              "combining",
+              "combine",
+              "combination"
+            ],
+            "answer": "combined"
+          },
+          {
+            "n": 5,
+            "options": [
+              "infer",
+              "imply",
+              "insist",
+              "impose"
+            ],
+            "answer": "infer"
+          }
+        ],
+        "explanation": "'Account for' means 'make up' a proportion; 'contributed for' and 'resulted for' are not English, and 'counted for' means 'had value'. A signal is 'easily masked by' noise (passive participle), 'the vast majority' is the fixed collocation, 'when combined with' is a reduced passive clause, and astronomers 'infer whether' something is true; 'imply' is what evidence does, not what people deduce."
+      },
+      {
+        "id": "pte-r-1-04",
+        "type": "pte-rwfib",
+        "text": "Since the start of the industrial era, the oceans have absorbed roughly a quarter of the carbon dioxide released by human activity, {1} the rate of atmospheric warming considerably. This service, however, comes at a chemical cost. Dissolved carbon dioxide forms carbonic acid, which lowers the pH of seawater and reduces the concentration of the carbonate ions that corals, molluscs and many plankton {2} to build their shells and skeletons. Laboratory studies indicate that responses vary widely between species: some organisms continue to calcify at near-normal rates, {3} at considerable energetic expense, while others produce thinner, more fragile structures. Of particular concern are pteropods, tiny swimming snails whose shells have been observed to dissolve in waters that are already {4} with respect to aragonite, the form of calcium carbonate they secrete. Because pteropods are a staple food for fish such as salmon, their decline could {5} through entire food webs.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "slowing",
+              "slowed",
+              "slows",
+              "slow"
+            ],
+            "answer": "slowing"
+          },
+          {
+            "n": 2,
+            "options": [
+              "require",
+              "request",
+              "inquire",
+              "deserve"
+            ],
+            "answer": "require"
+          },
+          {
+            "n": 3,
+            "options": [
+              "albeit",
+              "despite",
+              "whereas",
+              "unless"
+            ],
+            "answer": "albeit"
+          },
+          {
+            "n": 4,
+            "options": [
+              "undersaturated",
+              "oversaturated",
+              "saturated",
+              "supersaturated"
+            ],
+            "answer": "undersaturated"
+          },
+          {
+            "n": 5,
+            "options": [
+              "reverberate",
+              "deteriorate",
+              "culminate",
+              "evaporate"
+            ],
+            "answer": "reverberate"
+          }
+        ],
+        "explanation": "A participle clause ('slowing') describes the result of absorption; organisms 'require' ions (request and deserve are used of people). 'Albeit' introduces a concession before a phrase ('despite' cannot precede 'at'). Shells dissolve only in water that lacks enough carbonate, i.e. 'undersaturated', and effects 'reverberate through' food webs, whereas culminate and deteriorate do not take 'through' in this sense."
+      },
+      {
+        "id": "pte-r-1-05",
+        "type": "pte-rwfib",
+        "text": "Before the 1960s, applying generous quantities of nitrogen fertiliser to traditional wheat varieties was often self-defeating. The extra nutrients produced tall, heavy stems that tended to {1} over in wind and rain, a problem known as lodging, which could flatten an entire crop shortly before harvest. The breakthrough came from dwarfing genes {2} from a Japanese variety, Norin 10, which breeders crossed with high-yielding lines. The resulting semi-dwarf plants had short, sturdy stems and {3} a greater proportion of their energy to the grain rather than to straw. Combined with irrigation and chemical inputs, these varieties transformed yields in Mexico, India and Pakistan, {4} critics later pointed to the environmental costs and social inequalities that accompanied their {5} adoption.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "topple",
+              "overturn",
+              "subside",
+              "decline"
+            ],
+            "answer": "topple"
+          },
+          {
+            "n": 2,
+            "options": [
+              "derived",
+              "deriving",
+              "derive",
+              "derivation"
+            ],
+            "answer": "derived"
+          },
+          {
+            "n": 3,
+            "options": [
+              "allocated",
+              "accumulated",
+              "attributed",
+              "adapted"
+            ],
+            "answer": "allocated"
+          },
+          {
+            "n": 4,
+            "options": [
+              "although",
+              "despite",
+              "however",
+              "nevertheless"
+            ],
+            "answer": "although"
+          },
+          {
+            "n": 5,
+            "options": [
+              "rapid",
+              "rapidity",
+              "rapidly",
+              "rapids"
+            ],
+            "answer": "rapid"
+          }
+        ],
+        "explanation": "Tall stems 'topple over' (overturn over is redundant; subside and decline do not describe falling plants). Genes 'derived from' a variety is a reduced passive; plants 'allocated' energy 'to' the grain (accumulate does not take 'to', attribute means assign a cause). Only the conjunction 'although' can join a full clause after a comma (however and nevertheless would create a comma splice; despite needs a noun), and an adjective, 'rapid', must modify 'adoption'."
+      },
+      {
+        "id": "pte-r-1-06",
+        "type": "pte-rwfib",
+        "text": "How migratory birds navigate across thousands of kilometres of featureless ocean has long {1} biologists. Experiments with caged robins in the 1960s showed that the birds orient themselves using the Earth's magnetic field, yet the mechanism remained obscure for decades. One leading hypothesis now {2} this ability to cryptochromes, light-sensitive proteins found in the retina. When struck by blue light, these molecules are thought to generate pairs of short-lived radicals whose chemical behaviour is {3} to the orientation of the magnetic field, potentially allowing the bird to 'see' magnetic north as a pattern superimposed on its ordinary vision. The theory is not without its critics, {4} it depends on quantum effects that many physicists once considered far too fragile to {5} in the warm, wet interior of a living cell.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "puzzled",
+              "puzzling",
+              "puzzle",
+              "puzzles"
+            ],
+            "answer": "puzzled"
+          },
+          {
+            "n": 2,
+            "options": [
+              "attributes",
+              "contributes",
+              "distributes",
+              "redistributes"
+            ],
+            "answer": "attributes"
+          },
+          {
+            "n": 3,
+            "options": [
+              "sensitive",
+              "sensible",
+              "sensory",
+              "sensational"
+            ],
+            "answer": "sensitive"
+          },
+          {
+            "n": 4,
+            "options": [
+              "since",
+              "despite",
+              "so",
+              "though"
+            ],
+            "answer": "since"
+          },
+          {
+            "n": 5,
+            "options": [
+              "persist",
+              "insist",
+              "consist",
+              "resist"
+            ],
+            "answer": "persist"
+          }
+        ],
+        "explanation": "The present perfect 'has long puzzled' needs the past participle. To 'attribute' something 'to' a cause is the required collocation, and behaviour that responds to a field is 'sensitive to' it. The clause gives the reason for the criticism, so 'since' fits ('though' would wrongly signal contrast), and fragile effects might fail to 'persist' (survive) inside a cell."
+      },
+      {
+        "id": "pte-r-1-07",
+        "type": "pte-mcma",
+        "text": "Peatlands cover only around three per cent of the world's land surface, yet they are estimated to store more carbon than all of the planet's forests combined. This disproportion arises from waterlogging. In saturated ground, oxygen diffuses slowly, so the microbes that would ordinarily decompose dead plant material work at a fraction of their usual pace. Over millennia, partially decayed mosses, sedges and roots accumulate faster than they break down, building deposits that can exceed ten metres in depth.\n\nThe same conditions that make peat an effective carbon sink also make it vulnerable. When peatlands are drained, historically for agriculture, forestry or the extraction of fuel and horticultural compost, air penetrates the upper layers and decomposition accelerates sharply, releasing carbon dioxide that may have been locked away for thousands of years. Drained peat also shrinks as it dries and oxidises, and in parts of eastern England the land surface has fallen by several metres since the seventeenth century. Dry peat is, moreover, highly flammable; fires in drained tropical peat swamps can smoulder underground for months and are notoriously difficult to extinguish.\n\nRewetting drained sites by blocking ditches can halt much of this loss, but it is not a simple reversal. Raising the water table may temporarily increase emissions of methane, a gas with a far stronger short-term warming effect than carbon dioxide, and the specialised plant communities that originally formed the peat can take decades to re-establish, if they return at all. Most assessments nonetheless conclude that, over the longer term, rewetting delivers a substantial net climate benefit.",
+        "prompt": "According to the passage, which of the following statements about peatlands are true?",
+        "options": [
+          "Their ability to store carbon depends on slow decomposition in oxygen-poor ground.",
+          "They hold more carbon per hectare than forests but less carbon in total.",
+          "Draining them can cause the level of the land to drop.",
+          "Rewetting usually restores their original plant communities within a few years.",
+          "Rewetting them may briefly increase the release of one greenhouse gas.",
+          "Fires in drained peat are most frequent in the east of England.",
+          "The methane released after rewetting outweighs its long-term climate benefit."
+        ],
+        "answers": [
+          "Their ability to store carbon depends on slow decomposition in oxygen-poor ground.",
+          "Draining them can cause the level of the land to drop.",
+          "Rewetting them may briefly increase the release of one greenhouse gas."
+        ],
+        "explanation": "The text says oxygen diffuses slowly so microbes 'work at a fraction of their usual pace', that in eastern England 'the land surface has fallen by several metres', and that rewetting 'may temporarily increase emissions of methane'. Peatlands store more carbon than all forests combined, plants may take decades to return, fires are linked to tropical swamps, and rewetting is said to deliver a net benefit, so the other options are contradicted or not stated."
+      },
+      {
+        "id": "pte-r-1-08",
+        "type": "pte-mcma",
+        "text": "When Mount Tambora, on the Indonesian island of Sumbawa, erupted in April 1815, it ejected so much material that the mountain lost well over a kilometre of its height. Yet the eruption's most far-reaching consequences were felt not in its immediate vicinity, devastating as the local death toll was, but thousands of kilometres away, and only after a delay of more than a year.\n\nThe cause was not ash, most of which fell out of the atmosphere within weeks, but sulphur dioxide. Injected into the stratosphere, the gas reacted with water vapour to form a veil of sulphate droplets that spread around the globe and reflected a portion of incoming sunlight back into space. Because the stratosphere lacks the rain that rapidly cleanses the lower atmosphere, these droplets lingered for many months. As a result, 1816 became known in parts of Europe and North America as 'the year without a summer': New England experienced snowfall in June, and cold, persistent rain ruined harvests across much of western and central Europe, contributing to food shortages and unrest.\n\nHistorians caution, however, against attributing every misfortune of those years to a single eruption. The decade was already unusually cool, partly because of another large eruption a few years earlier whose source has still not been identified with certainty, and the economic dislocation that followed the end of the Napoleonic Wars aggravated the impact of failed harvests. Tambora, in this view, was less the sole cause of the crisis than the factor that tipped an already fragile system into disaster.",
+        "prompt": "Which of the following statements are supported by the passage?",
+        "options": [
+          "The eruption's climatic effects on distant regions were delayed rather than immediate.",
+          "Volcanic ash was chiefly responsible for the cold weather of 1816.",
+          "Sulphate droplets persisted because the stratosphere is not cleansed by rainfall.",
+          "The eruption caused more deaths in Europe than on Sumbawa itself.",
+          "Conditions that existed before 1815 made the effects of the eruption more severe.",
+          "Scientists have now established the source of the earlier eruption.",
+          "Historians argue that Tambora had little real effect on European harvests."
+        ],
+        "answers": [
+          "The eruption's climatic effects on distant regions were delayed rather than immediate.",
+          "Sulphate droplets persisted because the stratosphere is not cleansed by rainfall.",
+          "Conditions that existed before 1815 made the effects of the eruption more severe."
+        ],
+        "explanation": "The consequences came 'only after a delay of more than a year', the droplets 'lingered' because the stratosphere 'lacks the rain' that cleanses the lower air, and an already cool decade and post-war dislocation 'aggravated' the impact of an 'already fragile system'. Ash is ruled out explicitly, death tolls are not compared, the earlier source is 'still not identified', and historians call Tambora the tipping factor, not an insignificant one."
+      },
+      {
+        "id": "pte-r-1-09",
+        "type": "pte-reorder",
+        "paragraphs": [
+          "In 1967, Jocelyn Bell, a doctoral student at Cambridge, noticed an odd trace on the paper charts of a radio telescope she had helped to build.",
+          "The signal consisted of sharp pulses arriving with extraordinary regularity, roughly every 1.3 seconds.",
+          "Such precision seemed so artificial that the team half-seriously labelled the source LGM-1, for 'little green men'.",
+          "That interpretation was soon abandoned, however, when Bell found a second pulsing source in a quite different part of the sky.",
+          "Astronomers now recognise these objects as rapidly spinning neutron stars, and the name 'pulsar' long ago replaced the joking label."
+        ],
+        "explanation": "Only the first box introduces the person, date and trace without referring back to anything. 'The signal' refers to the trace, 'Such precision' to the regular pulses, 'That interpretation' to the 'little green men' label, and 'these objects' to the two pulsing sources, while 'the joking label' closes the sequence."
+      },
+      {
+        "id": "pte-r-1-10",
+        "type": "pte-reorder",
+        "paragraphs": [
+          "On flat floodplains, rivers rarely flow in straight lines; instead, they swing from side to side in loops known as meanders.",
+          "On the outer bank of each bend the current is fastest, so erosion cuts into the land, while slower water on the inner bank deposits sediment.",
+          "Over time, this uneven action exaggerates the curves until only a narrow neck of land separates one loop from the next.",
+          "During a flood, the river may then break through this neck, taking a shorter, straighter course.",
+          "The abandoned loop, gradually sealed off by deposits at both ends, becomes a crescent-shaped lake."
+        ],
+        "explanation": "The first box introduces meanders, which 'each bend' then refers to. 'This uneven action' summarises erosion on one bank and deposition on the other, 'this neck' points back to the narrow neck of land, 'then' marks the next stage, and 'The abandoned loop' can only follow the river's change of course."
+      },
+      {
+        "id": "pte-r-1-11",
+        "type": "pte-fib",
+        "text": "Most plants fix carbon through a pathway in which the enzyme rubisco {1} combines with oxygen instead of carbon dioxide, wasting energy. In hot, dry climates this inefficiency becomes severe. Plants such as maize and sugarcane have evolved a solution: they first {2} carbon dioxide in outer leaf cells, then pump it to inner cells where rubisco operates. This concentrating mechanism {3} them to thrive where high temperatures would {4} cripple other crops.",
+        "answers": {
+          "1": "occasionally",
+          "2": "capture",
+          "3": "enables",
+          "4": "otherwise"
+        },
+        "bank": [
+          "occasionally",
+          "capture",
+          "enables",
+          "otherwise",
+          "captures",
+          "lets",
+          "makes",
+          "nevertheless"
+        ],
+        "explanation": "Rubisco 'occasionally' binds oxygen (an adverb of frequency before the verb), and the plural subject 'they' needs 'capture', not 'captures'. 'Enables them to' takes the to-infinitive (lets and makes do not), and 'would otherwise cripple' describes what would happen without the mechanism."
+      },
+      {
+        "id": "pte-r-1-12",
+        "type": "pte-fib",
+        "text": "Tardigrades, microscopic animals barely half a millimetre long, are renowned for their {1} to extreme conditions. When their surroundings dry out, they {2} their legs, lose almost all their body water and enter a state in which metabolism becomes virtually {3}. In this form they can survive freezing, intense radiation and even the vacuum of space, {4} within hours once water returns.",
+        "answers": {
+          "1": "resistance",
+          "2": "retract",
+          "3": "undetectable",
+          "4": "reviving"
+        },
+        "bank": [
+          "resistance",
+          "retract",
+          "undetectable",
+          "reviving",
+          "resistant",
+          "retreat",
+          "revived",
+          "unbearable"
+        ],
+        "explanation": "After 'their', a noun is needed ('resistance', not 'resistant'). 'Retract' is transitive and takes 'their legs' as its object, whereas 'retreat' is intransitive. Metabolism slows until it is 'virtually undetectable', and the participle clause 'reviving within hours' describes what the animals do next ('revived' would make them the object of an action)."
+      },
+      {
+        "id": "pte-r-1-13",
+        "type": "pte-fib",
+        "text": "The South Asian monsoon is driven by the contrast between land and sea. In early summer the land heats up faster than the ocean, and the rising warm air creates an area of low pressure that {1} moist winds inland. As this air is forced upwards over the Western Ghats, it cools and its moisture {2} as torrential rain. Because hundreds of millions of farmers {3} on these rains, even a modest delay in their {4} can be economically devastating.",
+        "answers": {
+          "1": "draws",
+          "2": "condenses",
+          "3": "depend",
+          "4": "onset"
+        },
+        "bank": [
+          "draws",
+          "condenses",
+          "depend",
+          "onset",
+          "depends",
+          "evaporates",
+          "outset",
+          "insist"
+        ],
+        "explanation": "Low pressure 'draws' winds towards it, and cooling air makes vapour 'condense' into rain, the opposite of evaporation. The plural 'farmers' takes 'depend' (not 'depends'), and a delay in the 'onset' of rains is the correct collocation; 'outset' is used only in fixed phrases such as 'at the outset'."
+      },
+      {
+        "id": "pte-r-1-14",
+        "type": "pte-fib",
+        "text": "Cane toads were introduced to Queensland in 1935 in the hope that they would control beetles {1} the sugarcane crop. The scheme proved a spectacular failure: the toads showed little interest in the beetles but spread rapidly across northern Australia. Because their skin glands secrete powerful toxins, native predators that {2} them frequently die. Populations of some quolls and monitor lizards have {3} sharply wherever the invasion front has {4}.",
+        "answers": {
+          "1": "damaging",
+          "2": "consume",
+          "3": "declined",
+          "4": "advanced"
+        },
+        "bank": [
+          "damaging",
+          "consume",
+          "declined",
+          "advanced",
+          "damaged",
+          "consumption",
+          "declining",
+          "retreated"
+        ],
+        "explanation": "'Beetles damaging the crop' is an active participle phrase (beetles damaged the crop, not the reverse), and 'predators that consume them' needs a present-tense verb matching 'die'. Populations 'have declined' takes the past participle, and the front has 'advanced' as the toads spread; 'retreated' contradicts the text."
+      },
+      {
+        "id": "pte-r-1-15",
+        "type": "pte-fib",
+        "text": "Sunspots are darker, cooler regions of the solar surface where intense magnetic fields {1} the flow of heat from the interior. Their number {2} over a cycle of roughly eleven years, and periods of high activity are {3} by more frequent solar flares, which can disrupt satellites and power grids. Curiously, between about 1645 and 1715 sunspots almost {4} vanished, an episode known as the Maunder Minimum.",
+        "answers": {
+          "1": "inhibit",
+          "2": "fluctuates",
+          "3": "accompanied",
+          "4": "entirely"
+        },
+        "bank": [
+          "inhibit",
+          "fluctuates",
+          "accompanied",
+          "entirely",
+          "inhabit",
+          "exhibit",
+          "fluctuation",
+          "accompanying",
+          "entire"
+        ],
+        "explanation": "Spots are cooler because magnetic fields 'inhibit' (hold back) heat flow; inhabit and exhibit look similar but make no sense. A finite verb is needed after 'Their number' ('fluctuates'), the passive 'are accompanied by' needs the past participle, and the verb 'vanished' is modified by the adverb 'entirely', not the adjective 'entire'."
+      },
+      {
+        "id": "pte-r-1-16",
+        "type": "pte-mcsa",
+        "text": "The Ogallala Aquifer, which underlies parts of eight states on the American Great Plains, supplies roughly a third of the groundwater used for irrigation in the United States. Much of the water it holds accumulated thousands of years ago, and in the southern part of the aquifer, where rainfall is low, natural recharge is now measured in fractions of a centimetre a year. Pumping, by contrast, has lowered the water table by more than thirty metres in parts of Texas and Kansas. In such areas groundwater is effectively being mined: once withdrawn, it will not be replaced on any timescale relevant to human planning.",
+        "prompt": "What does the writer mean by saying that groundwater 'is effectively being mined'?",
+        "options": [
+          "Wells are being drilled ever deeper into the rock as the water table falls.",
+          "The water is being used up as though it were a non-renewable resource.",
+          "Recharge from ancient water stores will eventually make up for the losses.",
+          "Pumping has been restricted to the driest southern part of the aquifer."
+        ],
+        "answer": "The water is being used up as though it were a non-renewable resource.",
+        "explanation": "The colon explains the metaphor: 'once withdrawn, it will not be replaced on any timescale relevant to human planning', so the water behaves like a mineral that is extracted and exhausted. Deeper drilling is not mentioned, recharge is described as tiny, and no restriction on pumping is stated."
+      },
+      {
+        "id": "pte-r-1-17",
+        "type": "pte-mcsa",
+        "text": "The reintroduction of grey wolves to Yellowstone National Park in 1995 is often cited as a textbook trophic cascade: by reducing elk numbers and making the survivors warier, the wolves supposedly allowed willow and aspen to recover along riverbanks. More recent research has complicated this narrative. Elk were also being reduced by human hunting, drought and a growing population of bears, while willow recovery appears to have been limited wherever the earlier loss of beavers had lowered the water table. Few ecologists dispute that wolves have had some effect, but most now regard the park's recovery as the product of several interacting factors.",
+        "prompt": "Which of the following best summarises the point made in the passage?",
+        "options": [
+          "Wolves have been shown to have had no measurable effect on the park's vegetation.",
+          "The wolves' role in the park's recovery is real but has been oversimplified.",
+          "Wolves reduced elk numbers more sharply than hunting and drought combined.",
+          "The reintroduction failed because beavers had already disappeared from the park."
+        ],
+        "answer": "The wolves' role in the park's recovery is real but has been oversimplified.",
+        "explanation": "The passage says research has 'complicated this narrative', yet 'few ecologists dispute that wolves have had some effect' and recovery reflects 'several interacting factors'. It never says wolves had no effect, never ranks their impact against hunting and drought, and treats the loss of beavers as a limit on willow recovery, not as a reason the reintroduction failed."
+      }
+    ]
+  },
+  {
+    "id": "pte-r-2",
+    "exam": "pte",
+    "title": "PTE Reading test 2",
+    "items": [
+      {
+        "id": "pte-r-2-01",
+        "type": "pte-rwfib",
+        "text": "Standard economic models assume that individuals saving for retirement weigh present consumption against future security and act {1}. Yet the empirical record has proved stubbornly at odds with this picture. When employers in several countries replaced schemes that required workers to opt in with schemes that enrolled them automatically, participation rose dramatically, {2} the financial incentives were identical under both arrangements. Behavioural economists attribute this to inertia and to present bias, the tendency to give disproportionate weight to immediate costs relative to deferred benefits. Because completing a form is a small but immediate burden, many employees who fully {3} to join simply never get round to it. Critics caution, however, that defaults are not neutral: by setting the contribution rate, policymakers send an implicit {4} that individuals may mistakenly treat as expert advice, and a default pitched too low can leave savers {5} unprepared for old age.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "accordingly",
+              "consequently",
+              "respectively",
+              "subsequently"
+            ],
+            "answer": "accordingly"
+          },
+          {
+            "n": 2,
+            "options": [
+              "although",
+              "despite",
+              "however",
+              "unless"
+            ],
+            "answer": "although"
+          },
+          {
+            "n": 3,
+            "options": [
+              "intend",
+              "consider",
+              "regard",
+              "contemplate"
+            ],
+            "answer": "intend"
+          },
+          {
+            "n": 4,
+            "options": [
+              "signal",
+              "sign",
+              "signature",
+              "significance"
+            ],
+            "answer": "signal"
+          },
+          {
+            "n": 5,
+            "options": [
+              "woefully",
+              "wilfully",
+              "wistfully",
+              "warily"
+            ],
+            "answer": "woefully"
+          }
+        ],
+        "explanation": "'Act accordingly' is the fixed phrase for behaving in line with a calculation; 'although' is the only conjunction that can introduce the contrasting clause 'the financial incentives were identical' ('despite' needs a noun, 'however' needs a new clause, 'unless' gives the wrong meaning). 'Intend to join' is the only verb taking a to-infinitive here ('consider/contemplate joining'), 'send a signal' is the standard collocation, and 'woefully unprepared' is the set intensifier for inadequate preparation."
+      },
+      {
+        "id": "pte-r-2-02",
+        "type": "pte-rwfib",
+        "text": "Between roughly 1400 and 1700, the long vowels of English underwent changes so {1} that the language of Chaucer now sounds almost foreign to modern ears. In what is known as the Great Vowel Shift, each long vowel was raised, and those that could rise no further became diphthongs: the vowel of 'bite', once pronounced much like modern 'beet', acquired the glide it has today. Because English spelling had begun to {2} during the same period, partly under the influence of printing, many words retain spellings that reflect pronunciations long since abandoned. The mechanism behind the shift remains a matter of {3}. Some linguists argue that the raising of one vowel crowded its neighbour, which then moved to preserve the distinction between words; others contend that the changes were neither simultaneous nor as orderly as the textbook account {4}, and that the 'shift' is partly a retrospective construction imposed on scattered, regionally {5} developments.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "extensive",
+              "expansive",
+              "extended",
+              "extending"
+            ],
+            "answer": "extensive"
+          },
+          {
+            "n": 2,
+            "options": [
+              "stabilise",
+              "stable",
+              "stability",
+              "stably"
+            ],
+            "answer": "stabilise"
+          },
+          {
+            "n": 3,
+            "options": [
+              "contention",
+              "contentment",
+              "content",
+              "contender"
+            ],
+            "answer": "contention"
+          },
+          {
+            "n": 4,
+            "options": [
+              "implies",
+              "infers",
+              "deduces",
+              "concludes"
+            ],
+            "answer": "implies"
+          },
+          {
+            "n": 5,
+            "options": [
+              "specific",
+              "special",
+              "especial",
+              "specified"
+            ],
+            "answer": "specific"
+          }
+        ],
+        "explanation": "The changes were far-reaching, so 'extensive' fits ('expansive' means open or wide-ranging in manner, 'extended' means lengthened). After 'begun to' a verb is needed, so 'stabilise'; 'a matter of contention' means disputed, which the competing theories that follow confirm. An account 'implies' something (a reader infers it), and developments limited to particular areas are 'regionally specific'."
+      },
+      {
+        "id": "pte-r-2-03",
+        "type": "pte-rwfib",
+        "text": "When Ebenezer Howard published his proposals in 1898, he was responding to a dilemma that had {1} reformers for decades: the industrial city offered employment and society, but at the cost of overcrowding and polluted air, while the countryside offered health but little opportunity. His solution was the garden city, a planned settlement of limited size, {2} by a permanent agricultural belt and owned collectively, so that rising land values would benefit the community rather than private landlords. Letchworth, begun in 1903, put these ideas into practice, although financial pressures obliged its developers to {3} several of Howard's more radical principles. The movement's legacy is ambiguous. Its emphasis on low density and green space {4} the planning of the post-war new towns, yet critics argue that, once stripped of its cooperative economics, the model too readily {5} itself to the very suburban sprawl Howard had hoped to prevent.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "vexed",
+              "vexing",
+              "vexation",
+              "vex"
+            ],
+            "answer": "vexed"
+          },
+          {
+            "n": 2,
+            "options": [
+              "ringed",
+              "rung",
+              "wrung",
+              "rang"
+            ],
+            "answer": "ringed"
+          },
+          {
+            "n": 3,
+            "options": [
+              "dilute",
+              "dissolve",
+              "diffuse",
+              "distil"
+            ],
+            "answer": "dilute"
+          },
+          {
+            "n": 4,
+            "options": [
+              "informed",
+              "instructed",
+              "notified",
+              "advised"
+            ],
+            "answer": "informed"
+          },
+          {
+            "n": 5,
+            "options": [
+              "lent",
+              "gave",
+              "offered",
+              "owed"
+            ],
+            "answer": "lent"
+          }
+        ],
+        "explanation": "'Had' requires a past participle, so 'vexed' (troubled). A settlement encircled by a belt is 'ringed' – the participle of 'ring' meaning to surround – whereas 'rung' belongs to the bell sense. Developers forced to weaken principles 'dilute' them; ideas that shaped later planning 'informed' it; and 'lend itself to' is the fixed idiom meaning 'be easily used for'."
+      },
+      {
+        "id": "pte-r-2-04",
+        "type": "pte-rwfib",
+        "text": "In a study of how professional workers in a Boston suburb had found their jobs, the sociologist Mark Granovetter made a {1} discovery: respondents were more likely to have heard about their position through acquaintances than through close friends. The explanation, he argued, lies in the structure of social networks. Close friends tend to know one another and to move in the same circles, so the information they {2} is largely redundant. Acquaintances, by contrast, act as bridges to otherwise disconnected clusters, giving access to news that would never otherwise {3} the members of a tightly knit group. The argument has since been applied to fields as diverse as the diffusion of innovations and the spread of political opinion, though later research has {4} it: for people in precarious circumstances, strong ties may matter more, because they provide the trust and material help that acquaintances seldom {5}.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "counterintuitive",
+              "counterproductive",
+              "counterfeit",
+              "countervailing"
+            ],
+            "answer": "counterintuitive"
+          },
+          {
+            "n": 2,
+            "options": [
+              "circulate",
+              "circle",
+              "circuit",
+              "circular"
+            ],
+            "answer": "circulate"
+          },
+          {
+            "n": 3,
+            "options": [
+              "reach",
+              "arrive",
+              "attain",
+              "approach"
+            ],
+            "answer": "reach"
+          },
+          {
+            "n": 4,
+            "options": [
+              "qualified",
+              "quantified",
+              "quarrelled",
+              "quashed"
+            ],
+            "answer": "qualified"
+          },
+          {
+            "n": 5,
+            "options": [
+              "extend",
+              "expand",
+              "extent",
+              "extensive"
+            ],
+            "answer": "extend"
+          }
+        ],
+        "explanation": "The finding contradicts the expectation that close friends help most, so it is 'counterintuitive'. Friends pass information around among themselves – they 'circulate' it; news 'reaches' people ('arrive' would need 'at'). Later research added a limitation rather than overturning the theory, so it 'qualified' it ('quashed' is too strong given 'may matter more'), and help is something people 'extend' to others."
+      },
+      {
+        "id": "pte-r-2-05",
+        "type": "pte-rwfib",
+        "text": "Students commonly revise by rereading their notes, a strategy that feels productive because the material grows steadily more familiar. Cognitive psychologists, however, have shown that familiarity is a poor {1} of durable learning. In a typical experiment, one group rereads a passage several times while another reads it once and then tries to recall it without looking. On an immediate test the rereaders often perform as well or better, but after a delay of a week the pattern is {2}, with the retrieval group remembering substantially more. The effort of retrieval appears to strengthen the memory itself, a phenomenon known as the testing effect. Paradoxically, the very difficulty that makes the technique effective also makes it {3}: learners who struggle to recall information tend to {4} that the method is failing them, and revert to strategies that offer a comforting, if {5}, sense of mastery.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "predictor",
+              "predicament",
+              "precursor",
+              "prediction"
+            ],
+            "answer": "predictor"
+          },
+          {
+            "n": 2,
+            "options": [
+              "reversed",
+              "reverted",
+              "revised",
+              "revoked"
+            ],
+            "answer": "reversed"
+          },
+          {
+            "n": 3,
+            "options": [
+              "unpopular",
+              "unfamiliar",
+              "unrealistic",
+              "unreliable"
+            ],
+            "answer": "unpopular"
+          },
+          {
+            "n": 4,
+            "options": [
+              "conclude",
+              "include",
+              "preclude",
+              "exclude"
+            ],
+            "answer": "conclude"
+          },
+          {
+            "n": 5,
+            "options": [
+              "illusory",
+              "illustrious",
+              "illuminating",
+              "illustrative"
+            ],
+            "answer": "illusory"
+          }
+        ],
+        "explanation": "Familiarity fails to forecast long-term learning, so it is a poor 'predictor' of it. After a week the rereaders' advantage switches to the other group, so the pattern is 'reversed' ('reverted' cannot be used in the passive like this). The colon explains why learners abandon the method, so it is 'unpopular' (not 'unreliable', since the passage says it works); learners wrongly 'conclude' it is failing, and the sense of mastery from rereading is false, i.e. 'illusory'."
+      },
+      {
+        "id": "pte-r-2-06",
+        "type": "pte-rwfib",
+        "text": "The Black Death, which killed perhaps a third to a half of Europe's population between 1347 and 1351, transformed the {1} of power between landlords and labourers. With so many workers dead, those who survived found their labour suddenly scarce, and wages rose sharply. Alarmed, the English Crown issued the Ordinance of Labourers in 1349, which {2} to fix wages at their pre-plague levels and to prevent workers from leaving their masters in search of better terms. Enforcement proved difficult, for employers desperate to bring in the harvest were often willing to {3} the law themselves. Economic historians have long debated how far these changes {4} to the decline of serfdom in western Europe; the contrast with eastern Europe, where comparable labour shortages were followed by a tightening of feudal obligations, suggests that demography alone cannot have been {5}.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "balance",
+              "scale",
+              "weight",
+              "measure"
+            ],
+            "answer": "balance"
+          },
+          {
+            "n": 2,
+            "options": [
+              "sought",
+              "seeked",
+              "searched",
+              "pursued"
+            ],
+            "answer": "sought"
+          },
+          {
+            "n": 3,
+            "options": [
+              "flout",
+              "flaunt",
+              "float",
+              "flatter"
+            ],
+            "answer": "flout"
+          },
+          {
+            "n": 4,
+            "options": [
+              "contributed",
+              "attributed",
+              "distributed",
+              "constituted"
+            ],
+            "answer": "contributed"
+          },
+          {
+            "n": 5,
+            "options": [
+              "decisive",
+              "decided",
+              "decision",
+              "deciding"
+            ],
+            "answer": "decisive"
+          }
+        ],
+        "explanation": "'The balance of power' is the fixed collocation. 'Sought to' (past of 'seek') means attempted; 'seeked' is not a word and 'searched/pursued' do not take a to-infinitive. Employers broke the law openly, so they 'flouted' it ('flaunt' means show off); changes 'contributed to' a decline; and the eastern European contrast shows population loss alone was not the 'decisive' factor."
+      },
+      {
+        "id": "pte-r-2-07",
+        "type": "pte-mcma",
+        "text": "For much of the twentieth century, raising children with two languages was widely regarded as a risk, a source of confusion that might hold back their intellectual development. From the 1990s onwards, that view was dramatically reversed. A series of laboratory studies reported that bilingual children and adults outperformed monolinguals on tasks requiring executive control, such as ignoring distracting information or switching rapidly between rules. The proposed mechanism was intuitively appealing: because both languages are active in the bilingual mind, speakers must constantly suppress the one they are not using, and this daily exercise was thought to strengthen general-purpose attentional systems. More recent work has been considerably less encouraging. Several large studies, some involving thousands of participants, have found no reliable difference between the groups once background variables are taken into account. Critics point out that many of the early experiments recruited only a few dozen people, a sample size at which chance results are relatively likely, and that a review of conference abstracts suggested that studies reporting an advantage were far more likely to reach print than those that did not. Comparisons have been further complicated by the fact that, in some countries, bilingual participants are disproportionately drawn from immigrant communities whose educational and economic circumstances differ systematically from those of the monolingual comparison group. None of this implies that bilingualism is harmful; its social and cultural benefits are not in question. The dispute concerns only whether it confers a measurable cognitive dividend beyond language itself.",
+        "prompt": "According to the passage, which of the following are reasons to doubt the early evidence that bilingualism improves executive control?",
+        "options": [
+          "Many early studies tested too few people to rule out chance findings.",
+          "Studies finding an advantage were more likely to be published than others.",
+          "Bilingual and monolingual groups sometimes differed in ways unrelated to language.",
+          "Large recent studies show that bilinguals perform worse on executive control tasks.",
+          "The tasks used in early experiments did not genuinely measure executive control.",
+          "Bilingualism has since been shown to delay children's intellectual development."
+        ],
+        "answers": [
+          "Many early studies tested too few people to rule out chance findings.",
+          "Studies finding an advantage were more likely to be published than others.",
+          "Bilingual and monolingual groups sometimes differed in ways unrelated to language."
+        ],
+        "explanation": "The passage cites early samples of 'only a few dozen people' where 'chance results are relatively likely', a review showing studies reporting an advantage were 'far more likely to reach print', and bilingual groups drawn from communities whose 'educational and economic circumstances differ systematically'. Large studies found 'no reliable difference', not worse performance; the validity of the tasks is never questioned; and the writer states that bilingualism is not harmful."
+      },
+      {
+        "id": "pte-r-2-08",
+        "type": "pte-mcma",
+        "text": "Oral history, the systematic recording of people's recollections of the past, was long treated with condescension by historians trained to prize written documents. Memory, the objection ran, is selective, malleable and coloured by hindsight; an interview conducted forty years after an event may tell us as much about the present as about the past. Practitioners have responded not by denying these limitations but by reframing them. Suppose that veterans of a dock strike consistently recall it as having lasted for months, when contemporary newspapers record a dispute of barely three weeks. A traditional historian would simply correct the error. An oral historian would ask why so many people remember it in the same mistaken way, and might find in the discrepancy evidence of how the strike came to occupy a central place in the community's sense of itself. Advocates also point out that the written archive is far from neutral. Most surviving documents were produced by the literate, the propertied and the state, and they record the lives of ordinary people, if at all, through the eyes of officials, employers and courts. Testimony, for all its flaws, gives access to experiences that would otherwise leave no trace. More recent scholarship has added a further complication: an interview is not a window onto a pre-existing memory but a conversation, and the questions asked, the interviewer's identity and the setting all shape what is remembered and how it is told.",
+        "prompt": "Which of the following views are attributed to oral historians or their advocates in the passage?",
+        "options": [
+          "Shared inaccuracies in testimony can reveal how a community understands its past.",
+          "Written records reflect the perspectives of the groups that produced them.",
+          "Memory is generally a more reliable guide to events than written documents.",
+          "Oral testimony should be consulted only where no documents survive.",
+          "A skilled interviewer can avoid influencing what an interviewee remembers.",
+          "Interviews should be conducted as soon as possible after the events concerned."
+        ],
+        "answers": [
+          "Shared inaccuracies in testimony can reveal how a community understands its past.",
+          "Written records reflect the perspectives of the groups that produced them."
+        ],
+        "explanation": "In the dock-strike example the oral historian finds in a widely shared error 'evidence of how the strike came to occupy a central place in the community's sense of itself', and advocates argue that the archive 'is far from neutral', being produced by 'the literate, the propertied and the state'. Practitioners do not claim memory is more reliable (they accept its limitations), never restrict testimony to cases without documents, and recent scholarship says the interviewer inevitably shapes testimony; the timing of interviews is not discussed."
+      },
+      {
+        "id": "pte-r-2-09",
+        "type": "pte-reorder",
+        "paragraphs": [
+          "After the First World War, the German government faced obligations it had little hope of meeting from taxation alone.",
+          "To cover the shortfall, it relied increasingly on the printing press, financing its deficits with newly created money.",
+          "This approach became untenable in 1923, when the occupation of the Ruhr cut industrial output while the state kept paying striking workers.",
+          "The result was hyperinflation on a scale rarely seen: by November, a loaf of bread cost billions of marks.",
+          "Only a new currency, backed by a mortgage on the nation's land and industry, finally restored confidence."
+        ],
+        "explanation": "The first box sets the scene with a full noun phrase ('the German government'); 'the shortfall' and 'it' in the second refer back to the unmet obligations and the government. 'This approach' picks up printing money, 'The result' follows from the 1923 crisis, and 'Only… finally' marks the resolution, so it cannot open the text."
+      },
+      {
+        "id": "pte-r-2-10",
+        "type": "pte-reorder",
+        "paragraphs": [
+          "In the late 1960s, two American social psychologists set out to explain why witnesses to an emergency so often fail to intervene.",
+          "Their experiments suggested a counterintuitive answer: the more people present, the less likely any one of them is to help.",
+          "They attributed this inverse relationship to a diffusion of responsibility, whereby each onlooker assumes that someone else will act.",
+          "More recently, however, analyses of real incidents captured on security cameras have complicated the picture, finding that someone intervenes in most cases."
+        ],
+        "explanation": "Only the first box introduces the researchers with a full noun phrase; 'Their experiments' and 'They' depend on it. 'This inverse relationship' must follow the box that states it ('the more people present, the less likely'), and 'More recently, however' signals a later challenge to the established account, so it comes last."
+      },
+      {
+        "id": "pte-r-2-11",
+        "type": "pte-fib",
+        "text": "Code-switching, the alternation between two languages within a single conversation, was once {1} as evidence that speakers had fully mastered neither. Sociolinguists now reject this view. Switches typically occur at grammatically permissible points and are rarely {2}; speakers use them to signal a change of topic, to mark solidarity with an in-group, or to {3} a quotation from someone else. Far from betraying deficiency, fluent switching {4} a sophisticated command of both systems.",
+        "answers": {
+          "1": "dismissed",
+          "2": "random",
+          "3": "introduce",
+          "4": "demonstrates"
+        },
+        "bank": [
+          "dismissed",
+          "random",
+          "introduce",
+          "demonstrates",
+          "deliberate",
+          "conceals",
+          "ignored"
+        ],
+        "explanation": "Switching used to be 'dismissed as' a sign of incompetence. Because switches follow grammatical rules and serve purposes, they are rarely 'random' ('deliberate' contradicts the purposes listed). Speakers 'introduce' a quotation, and 'Far from betraying deficiency' requires a verb of showing, 'demonstrates', not its opposite 'conceals'."
+      },
+      {
+        "id": "pte-r-2-12",
+        "type": "pte-fib",
+        "text": "The 'tragedy of the commons' holds that shared resources such as pastures or fisheries will inevitably be {1}, because each user enjoys the full benefit of additional use while bearing only a fraction of its cost. Field studies of long-lived communal institutions, however, have {2} this pessimism. Where users can monitor one another, impose graduated {3} on rule-breakers and take part in making the rules, commons have been sustained for centuries without either privatisation or state {4}.",
+        "answers": {
+          "1": "depleted",
+          "2": "challenged",
+          "3": "sanctions",
+          "4": "control"
+        },
+        "bank": [
+          "depleted",
+          "challenged",
+          "sanctions",
+          "control",
+          "replenished",
+          "confirmed",
+          "incentives"
+        ],
+        "explanation": "Overuse means the resource is 'depleted', not 'replenished'. 'However' and the evidence of commons surviving for centuries show the studies 'challenged' rather than 'confirmed' the pessimism. Rule-breakers face 'sanctions' (penalties), not 'incentives', and the alternative to privatisation is 'state control'."
+      },
+      {
+        "id": "pte-r-2-13",
+        "type": "pte-fib",
+        "text": "When a single quantitative indicator is used to make high-stakes decisions, it tends to {1} the very processes it was intended to monitor. In education, schools judged chiefly on examination results may narrow the curriculum, {2} disproportionate attention on pupils near the pass threshold. Scores rise, but the gains often fail to {3} to independent assessments, suggesting that what has improved is performance on one particular test rather than underlying {4}.",
+        "answers": {
+          "1": "distort",
+          "2": "lavishing",
+          "3": "transfer",
+          "4": "learning"
+        },
+        "bank": [
+          "distort",
+          "lavishing",
+          "transfer",
+          "learning",
+          "reflect",
+          "withdrawing",
+          "attendance"
+        ],
+        "explanation": "Narrowing the curriculum shows the indicator 'distorts' the processes it measures, rather than simply 'reflecting' them. 'Lavish attention on' is the collocation (and 'withdrawing… on' is ungrammatical); gains that do not appear in other tests fail to 'transfer', and what has not truly improved is 'learning'."
+      },
+      {
+        "id": "pte-r-2-14",
+        "type": "pte-fib",
+        "text": "According to the theory of cognitive dissonance, people experience discomfort when their actions {1} with their beliefs, and they are motivated to reduce it. Because past behaviour cannot be undone, the easiest route is often to {2} the belief instead. In a classic experiment, participants paid a trivial sum to describe a tedious task as enjoyable later rated it more {3} than those paid generously, who had an external {4} for their deception.",
+        "answers": {
+          "1": "conflict",
+          "2": "revise",
+          "3": "favourably",
+          "4": "justification"
+        },
+        "bank": [
+          "conflict",
+          "revise",
+          "favourably",
+          "justification",
+          "comply",
+          "reinforce",
+          "favourable",
+          "justice"
+        ],
+        "explanation": "Dissonance arises when actions 'conflict with' beliefs ('comply with' would remove the discomfort). Since behaviour cannot change, people 'revise' the belief; 'reinforcing' it would keep the conflict. 'Rated it' needs the adverb 'favourably', and the large payment gave the well-paid group an external 'justification' for lying."
+      },
+      {
+        "id": "pte-r-2-15",
+        "type": "pte-fib",
+        "text": "The printing press did not cause the Reformation, but it {1} its spread to a degree that earlier movements for church reform had never enjoyed. Within weeks of being written, Luther's arguments were circulating in cheap pamphlets far beyond Wittenberg. Crucially, many were written in the {2} rather than in Latin, addressing lay readers directly. Catholic authorities, slow to {3} the new medium themselves, found that censorship could only {4}, never halt, the flow of ideas.",
+        "answers": {
+          "1": "accelerated",
+          "2": "vernacular",
+          "3": "exploit",
+          "4": "impede"
+        },
+        "bank": [
+          "accelerated",
+          "vernacular",
+          "exploit",
+          "impede",
+          "prevented",
+          "dialect",
+          "censor"
+        ],
+        "explanation": "The contrast with 'did not cause' and the rapid circulation show the press 'accelerated' the spread, not 'prevented' it. 'The vernacular' is the term for the everyday language as opposed to Latin ('the dialect' lacks that meaning). The authorities were slow to 'exploit' the medium for their own ends, and censorship could only 'impede', i.e. slow down, the flow."
+      },
+      {
+        "id": "pte-r-2-16",
+        "type": "pte-mcsa",
+        "text": "For much of the twentieth century, transport planners responded to congested roads by building more of them. The logic seemed unassailable: if traffic exceeds capacity, add capacity. Yet studies tracking traffic volumes over many years have repeatedly found that new road space in growing urban areas fills up, often within a few years, roughly in proportion to the amount added. Shorter journey times encourage people to make trips they previously avoided, to travel at peak rather than off-peak hours, and to live further from work. The lesson is not that roads are useless, but that in a growing city congestion cannot simply be built away.",
+        "prompt": "Which of the following best summarises the writer's point about building new roads?",
+        "options": [
+          "It relieves congestion only temporarily, because better conditions generate extra traffic.",
+          "It has little value and should give way to investment in public transport.",
+          "It is an effective solution in cities whose populations have stopped growing.",
+          "It fails mainly because new roads are often built in the wrong locations."
+        ],
+        "answer": "It relieves congestion only temporarily, because better conditions generate extra traffic.",
+        "explanation": "The writer reports that new road space 'fills up, often within a few years', because shorter journey times encourage extra trips, peak travel and longer commutes. The text explicitly says roads are not useless and never mentions public transport, makes no claim about cities that have stopped growing, and does not discuss road location."
+      },
+      {
+        "id": "pte-r-2-17",
+        "type": "pte-mcsa",
+        "text": "The demographic transition model describes how societies move from high birth and death rates to low ones as they develop. Crucially, the two declines do not occur together. Mortality typically falls first, as improvements in sanitation, nutrition and medicine take effect, while fertility remains high for a generation or more, sustained by norms and institutions that evolved when many children did not survive to adulthood. It is during this lag that populations grow most rapidly. Only when parents come to expect their children to survive, and when the economic value of large families diminishes, does fertility begin to fall towards the new, lower death rate.",
+        "prompt": "According to the passage, why does rapid population growth occur during the demographic transition?",
+        "options": [
+          "Birth rates rise sharply as living standards and nutrition improve.",
+          "Death rates fall before birth rates have adjusted to the change.",
+          "Better medical care increases the number of children families want.",
+          "Birth and death rates decline together, but at different speeds."
+        ],
+        "answer": "Death rates fall before birth rates have adjusted to the change.",
+        "explanation": "The passage states that 'mortality typically falls first' while 'fertility remains high', and that 'it is during this lag that populations grow most rapidly'. Birth rates do not rise, families do not want more children, and the text explicitly says the two declines 'do not occur together'."
+      }
+    ]
+  },
+  {
+    "id": "pte-r-3",
+    "exam": "pte",
+    "title": "PTE Reading test 3",
+    "items": [
+      {
+        "id": "pte-r-3-01",
+        "type": "pte-rwfib",
+        "text": "The emergence of antimicrobial resistance is often {1} as a failure of pharmaceutical innovation, yet its roots lie as much in human behaviour as in microbial biology. Each course of antibiotics exerts selective pressure on bacterial populations, eliminating susceptible strains while allowing those carrying resistance genes to {2}. Where prescriptions are issued for viral infections, against which antibiotics are wholly ineffective, this pressure is applied without any {3} benefit to the patient. The problem is compounded in agriculture, where antimicrobials have routinely been administered to livestock to promote growth rather than to treat disease. Because resistance genes can be transferred horizontally between unrelated species, a mechanism that {4} in one setting may rapidly spread to another. Consequently, many epidemiologists now argue that stewardship must be pursued across human, animal and environmental health simultaneously, rather than {5} to hospitals alone.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "portrayed",
+              "attributed",
+              "blamed",
+              "accused"
+            ],
+            "answer": "portrayed"
+          },
+          {
+            "n": 2,
+            "options": [
+              "proliferate",
+              "proliferating",
+              "eradicate",
+              "diminish"
+            ],
+            "answer": "proliferate"
+          },
+          {
+            "n": 3,
+            "options": [
+              "therapeutic",
+              "therapeutically",
+              "adverse",
+              "terminal"
+            ],
+            "answer": "therapeutic"
+          },
+          {
+            "n": 4,
+            "options": [
+              "arises",
+              "raises",
+              "arouses",
+              "rises"
+            ],
+            "answer": "arises"
+          },
+          {
+            "n": 5,
+            "options": [
+              "confined",
+              "limiting",
+              "contained",
+              "exclusive"
+            ],
+            "answer": "confined"
+          }
+        ],
+        "explanation": "Only 'portrayed' takes 'as' here ('attributed to', 'blamed on', 'accused of'). 'Allowing … to' needs a base verb, and the resistant strains survive, so 'proliferate'; a pill for a virus offers no 'therapeutic' (adjective) benefit; a mechanism 'arises' (intransitive: comes into being), unlike transitive 'raises'/'arouses'; stewardship should not be 'confined to' hospitals ('contained' takes 'in/within')."
+      },
+      {
+        "id": "pte-r-3-02",
+        "type": "pte-rwfib",
+        "text": "Although lithium-ion cells are frequently marketed according to their initial capacity, engineers are more concerned with the rate at which that capacity {1} over repeated cycles of charging and discharging. Much of this degradation can be {2} to the gradual growth of a thin layer, known as the solid electrolyte interphase, on the surface of the anode. In moderation, this layer is protective; it forms during the first charge and prevents further reaction between the electrode and the electrolyte. Over time, however, it thickens, consuming lithium that would otherwise be available to {3} current. High temperatures and rapid charging both accelerate the process, which is why manufacturers increasingly {4} sophisticated management systems that regulate how quickly a cell may be replenished. Such systems involve an unavoidable trade-off between convenience and {5}, since the charging speeds consumers prefer are precisely those that shorten a battery's working life.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "diminishes",
+              "dwindling",
+              "depletes",
+              "deprives"
+            ],
+            "answer": "diminishes"
+          },
+          {
+            "n": 2,
+            "options": [
+              "attributed",
+              "contributed",
+              "accounted",
+              "devoted"
+            ],
+            "answer": "attributed"
+          },
+          {
+            "n": 3,
+            "options": [
+              "carry",
+              "bear",
+              "hold",
+              "wear"
+            ],
+            "answer": "carry"
+          },
+          {
+            "n": 4,
+            "options": [
+              "incorporate",
+              "comprise",
+              "consist",
+              "compose"
+            ],
+            "answer": "incorporate"
+          },
+          {
+            "n": 5,
+            "options": [
+              "longevity",
+              "longitude",
+              "velocity",
+              "lengthy"
+            ],
+            "answer": "longevity"
+          }
+        ],
+        "explanation": "Capacity 'diminishes' (intransitive finite verb; 'depletes' and 'deprives' need objects). Degradation 'can be attributed to' a cause ('accounted for', 'contributed to' do not fit the passive). Lithium ions 'carry current'. Manufacturers 'incorporate' systems ('consist' is intransitive; 'comprise' means 'be made up of'). The trade-off is against battery life, i.e. 'longevity'; the final clause says fast charging shortens working life."
+      },
+      {
+        "id": "pte-r-3-03",
+        "type": "pte-rwfib",
+        "text": "Management scholars have long observed that firms which excel at refining existing products often struggle to {1} genuinely novel ones. The concept of organisational ambidexterity was developed to describe the rare capacity to pursue both activities at once: exploiting current competencies while exploring opportunities that may eventually render those competencies {2}. The difficulty is not merely one of resources. Exploitation rewards efficiency, predictability and incremental improvement, whereas exploration {3} experimentation and a tolerance of failure that efficiency-minded managers find uncomfortable. Some companies resolve this tension structurally, housing exploratory units separately so that they are shielded from the performance metrics applied to the core business. Others rely {4} on leadership, expecting senior executives to arbitrate between competing demands as circumstances change. Neither approach is without cost, and empirical studies suggest that the most successful firms {5} between the two over time rather than committing permanently to either.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "develop",
+              "envelop",
+              "evolve",
+              "devolve"
+            ],
+            "answer": "develop"
+          },
+          {
+            "n": 2,
+            "options": [
+              "obsolete",
+              "obsolescence",
+              "absolute",
+              "outdate"
+            ],
+            "answer": "obsolete"
+          },
+          {
+            "n": 3,
+            "options": [
+              "demands",
+              "demand",
+              "deters",
+              "denies"
+            ],
+            "answer": "demands"
+          },
+          {
+            "n": 4,
+            "options": [
+              "instead",
+              "despite",
+              "whereas",
+              "otherwise"
+            ],
+            "answer": "instead"
+          },
+          {
+            "n": 5,
+            "options": [
+              "alternate",
+              "alter",
+              "alternative",
+              "altercate"
+            ],
+            "answer": "alternate"
+          }
+        ],
+        "explanation": "Firms struggle to 'develop' new products ('evolve'/'devolve' cannot take this object). 'Render X + adjective' needs 'obsolete'. Singular 'exploration' needs 'demands', and the contrast with efficiency rules out 'deters'. 'Others rely instead on leadership' contrasts with the structural solution. Firms 'alternate between' two approaches over time ('alter' does not take 'between'; 'alternative' is a noun/adjective)."
+      },
+      {
+        "id": "pte-r-3-04",
+        "type": "pte-rwfib",
+        "text": "Few interventions in painting conservation provoke as much controversy as the removal of discoloured varnish. Natural resin varnishes, applied by artists or later restorers to saturate colours and protect the paint surface, {1} yellow and opaque as they oxidise, so that a work may appear considerably darker and warmer than its creator intended. Cleaning can therefore be revelatory, restoring a luminosity that generations of viewers had never {2}. Critics, however, contend that some painters deliberately applied thin tinted glazes over their final layers, and that these {3} touches are all too easily dissolved along with the varnish. Since the original glaze and the later coating may be chemically similar, distinguishing between them demands not only scientific analysis but considerable {4} judgement. For this reason, most contemporary conservators favour a cautious, reversible approach, removing coatings in stages and leaving a thin residual layer where any doubt {5}.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "turn",
+              "change",
+              "convert",
+              "transform"
+            ],
+            "answer": "turn"
+          },
+          {
+            "n": 2,
+            "options": [
+              "witnessed",
+              "witnessing",
+              "testified",
+              "attested"
+            ],
+            "answer": "witnessed"
+          },
+          {
+            "n": 3,
+            "options": [
+              "subtle",
+              "subtly",
+              "subtlety",
+              "substantial"
+            ],
+            "answer": "subtle"
+          },
+          {
+            "n": 4,
+            "options": [
+              "aesthetic",
+              "anaesthetic",
+              "aesthetics",
+              "ascetic"
+            ],
+            "answer": "aesthetic"
+          },
+          {
+            "n": 5,
+            "options": [
+              "remains",
+              "retains",
+              "reminds",
+              "remaining"
+            ],
+            "answer": "remains"
+          }
+        ],
+        "explanation": "Only 'turn' works as a linking verb before a colour adjective ('turn yellow'). Viewers 'had never witnessed' the luminosity (past participle after 'had'). An adjective is needed before 'touches', and thin glazes are 'subtle', not 'substantial'. Judgement about appearance is 'aesthetic' ('anaesthetic' is medical, 'ascetic' means self-denying). The clause needs an intransitive finite verb: 'where any doubt remains'."
+      },
+      {
+        "id": "pte-r-3-05",
+        "type": "pte-rwfib",
+        "text": "Few architectural movements have suffered so dramatic a reversal of reputation as Brutalism. In the decades following the Second World War, its raw concrete surfaces and monumental forms were {1} as an honest, egalitarian response to the urgent need for housing, universities and civic buildings. By the 1980s, however, many of these structures had become {2} with urban decline, their weathered façades blamed for everything from vandalism to social isolation. Demolition followed in numerous cases, often with little public {3}. More recently, a younger generation of critics and photographers has begun to reassess the style, emphasising its sculptural ambition and the social ideals that {4} it. This revival of interest has had tangible consequences: several prominent examples have been granted legal protection, although campaigners note that listing a building does little to {5} the considerable cost of repairing decades of neglected concrete.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "celebrated",
+              "celebrating",
+              "commemorated",
+              "congratulated"
+            ],
+            "answer": "celebrated"
+          },
+          {
+            "n": 2,
+            "options": [
+              "associated",
+              "acquainted",
+              "affiliated",
+              "accompanied"
+            ],
+            "answer": "associated"
+          },
+          {
+            "n": 3,
+            "options": [
+              "outcry",
+              "outburst",
+              "outcome",
+              "outlook"
+            ],
+            "answer": "outcry"
+          },
+          {
+            "n": 4,
+            "options": [
+              "underpinned",
+              "undermined",
+              "underwent",
+              "undertook"
+            ],
+            "answer": "underpinned"
+          },
+          {
+            "n": 5,
+            "options": [
+              "offset",
+              "offsetting",
+              "upset",
+              "onset"
+            ],
+            "answer": "offset"
+          }
+        ],
+        "explanation": "The forms were 'celebrated as' a response, matching the later 'reversal of reputation'; 'commemorated' refers to remembering past events and 'congratulated' takes people. Buildings become 'associated with' decline ('acquainted' and 'affiliated' apply to people and organisations). 'Little public outcry' is the fixed collocation for protest. Ideals 'underpinned' (supported) the style; 'undermined' contradicts the positive reassessment. 'Do little to offset a cost' needs the base verb meaning 'compensate for'."
+      },
+      {
+        "id": "pte-r-3-06",
+        "type": "pte-rwfib",
+        "text": "Public-service broadcasting rests on the premise that certain kinds of programming, among them impartial news, educational content and minority-language output, are unlikely to be supplied in sufficient quantity by a purely commercial market. Because such programmes often attract modest audiences, advertisers have little incentive to fund them, and a broadcaster {1} on advertising revenue will tend to favour content with broad, immediate appeal. Licence fees and direct government grants were devised to {2} this gap, although each raises its own difficulties. A licence fee preserves a degree of independence from the state but is increasingly difficult to justify when audiences {3} content through on-demand platforms that bypass conventional television altogether. Direct funding, by contrast, is simpler to administer but leaves broadcasters {4} to political pressure whenever budgets are renegotiated. The future of the model may therefore depend less on technology than on whether the public continues to regard independent journalism as a shared good worth {5} for.",
+        "blanks": [
+          {
+            "n": 1,
+            "options": [
+              "reliant",
+              "reliable",
+              "reliance",
+              "reliably"
+            ],
+            "answer": "reliant"
+          },
+          {
+            "n": 2,
+            "options": [
+              "bridge",
+              "breach",
+              "widen",
+              "broaden"
+            ],
+            "answer": "bridge"
+          },
+          {
+            "n": 3,
+            "options": [
+              "access",
+              "excess",
+              "assess",
+              "accede"
+            ],
+            "answer": "access"
+          },
+          {
+            "n": 4,
+            "options": [
+              "vulnerable",
+              "resistant",
+              "immune",
+              "venerable"
+            ],
+            "answer": "vulnerable"
+          },
+          {
+            "n": 5,
+            "options": [
+              "paying",
+              "pay",
+              "paid",
+              "spending"
+            ],
+            "answer": "paying"
+          }
+        ],
+        "explanation": "A broadcaster 'reliant on' advertising (adjective + 'on'; 'reliable' means trustworthy). Funding schemes were devised to 'bridge' the gap left by advertisers, not 'widen' or 'breach' it. Audiences 'access' content on platforms ('assess' means evaluate; 'accede' takes 'to'). Grants leave broadcasters 'vulnerable to' pressure, as the reference to renegotiated budgets shows; 'resistant' and 'immune' say the opposite. 'Worth' is followed by an -ing form, and the collocation is 'pay for'."
+      },
+      {
+        "id": "pte-r-3-07",
+        "type": "pte-mcma",
+        "text": "The placebo effect is commonly understood as a curiosity: a patient given an inert sugar pill reports feeling better simply because they expect to. Yet for researchers designing clinical trials it represents a serious methodological challenge. If participants who receive no active treatment improve substantially, a new drug must demonstrate an effect beyond this baseline before it can be considered efficacious, and the larger the placebo response, the harder that demonstration becomes. Intriguingly, placebo responses in trials for certain conditions, notably chronic pain and depression, appear to have grown over recent decades, particularly in studies conducted in the United States. Several explanations have been proposed. Longer and more elaborate trials involve more frequent contact with clinical staff, and this attention may itself be therapeutic. Advertising for trials may also raise participants' expectations of benefit. The phenomenon is not confined to positive outcomes. In the so-called nocebo effect, participants who have been warned about possible side effects report experiencing them even when they have received only a placebo. This has prompted ethical debate, since informed consent requires that risks be disclosed, yet disclosure may itself induce harm. Some researchers have experimented with 'open-label' placebos, in which patients are told explicitly that their pills contain no active ingredient. Surprisingly, modest benefits have been reported for some conditions, suggesting that conscious deception may not be essential to the effect, although the evidence remains preliminary.",
+        "prompt": "According to the passage, which of the following statements are true? Select all that apply.",
+        "options": [
+          "A strong placebo response makes it harder to show that a new drug works.",
+          "Placebo responses have risen in clinical trials for every kind of condition worldwide.",
+          "More frequent contact with trial staff has been offered as one explanation for rising placebo responses.",
+          "Participants told about possible side effects may report them despite receiving no active drug.",
+          "Researchers now agree that informed consent should omit details of possible risks.",
+          "Open-label placebos have been proven to work as well as active medication.",
+          "The placebo effect only occurs when patients believe they are receiving real treatment."
+        ],
+        "answers": [
+          "A strong placebo response makes it harder to show that a new drug works.",
+          "More frequent contact with trial staff has been offered as one explanation for rising placebo responses.",
+          "Participants told about possible side effects may report them despite receiving no active drug."
+        ],
+        "explanation": "The text states 'the larger the placebo response, the harder that demonstration becomes', cites 'more frequent contact with clinical staff' as a proposed explanation, and describes the nocebo effect in participants 'who have received only a placebo'. The rise is limited to 'certain conditions', especially US studies; consent is only 'debated'; open-label evidence shows 'modest' and 'preliminary' benefits, which also contradicts the claim that belief in real treatment is required."
+      },
+      {
+        "id": "pte-r-3-08",
+        "type": "pte-mcma",
+        "text": "Long before the advent of mechanical air-conditioning, builders in hot climates developed sophisticated means of keeping interiors habitable. In parts of the Middle East, the wind catcher, a tower open to prevailing breezes, channelled moving air down into living spaces, sometimes across pools of water so that evaporation further lowered its temperature. Elsewhere, thick walls of stone or compacted earth exploited thermal mass: they absorbed heat slowly during the day and released it at night, when cooler outside air could be admitted to carry it away. Such strategies were neither universal nor infallible. Thermal mass performs well in arid regions where days are hot and nights are cold, but offers little advantage in humid tropical climates, where temperatures barely fall after dark; there, traditional dwellings tended instead to be lightweight, raised above the ground and open to cross-ventilation. Contemporary architects have shown renewed interest in these precedents, partly because buildings account for a substantial share of global energy consumption. However, simply copying historical forms is rarely adequate. Modern buildings are typically taller and more densely occupied, and their users expect a narrower range of comfortable temperatures than earlier inhabitants tolerated. The more productive approach, many designers argue, is to understand the physical principles that made vernacular solutions effective and to combine them with modern materials and controls, so that mechanical systems are needed less often rather than eliminated entirely.",
+        "prompt": "Which of the following statements are supported by the passage? Select all that apply.",
+        "options": [
+          "Thermal mass works best where there is a marked difference between day and night temperatures.",
+          "Wind catchers were a common feature of traditional buildings throughout hot regions.",
+          "Traditional houses in humid tropical areas relied mainly on air movement rather than heavy walls.",
+          "Most contemporary architects consider historical cooling methods irrelevant to modern design.",
+          "Modern expectations of comfort make it difficult to depend on traditional techniques alone.",
+          "Applying vernacular principles with modern controls could make air-conditioning unnecessary.",
+          "Buildings with thick earth walls were cooled chiefly by evaporation from pools of water."
+        ],
+        "answers": [
+          "Thermal mass works best where there is a marked difference between day and night temperatures.",
+          "Traditional houses in humid tropical areas relied mainly on air movement rather than heavy walls.",
+          "Modern expectations of comfort make it difficult to depend on traditional techniques alone."
+        ],
+        "explanation": "Thermal mass 'performs well' where 'days are hot and nights are cold' but not where temperatures 'barely fall after dark'; tropical dwellings were 'lightweight … open to cross-ventilation'; and users 'expect a narrower range of comfortable temperatures', so copying is 'rarely adequate'. Wind catchers are placed only 'in parts of the Middle East', architects show 'renewed interest', mechanical systems are to be needed less 'rather than eliminated entirely', and evaporation is linked to wind catchers, not thick walls."
+      },
+      {
+        "id": "pte-r-3-09",
+        "type": "pte-reorder",
+        "paragraphs": [
+          "When the Tacoma Narrows Bridge opened in Washington State in July 1940, its slender deck was admired as a triumph of engineering.",
+          "Even during construction, however, workers had noticed that the roadway rose and fell in moderate winds, earning the structure the nickname 'Galloping Gertie'.",
+          "These vertical undulations were alarming but not in themselves fatal. Four months after the opening, a steady wind induced a different, twisting motion.",
+          "Within an hour, that torsional oscillation had grown so violent that a central section of the deck tore away and plunged into the water below.",
+          "The collapse claimed no human lives, yet it transformed bridge design, making wind-tunnel testing a standard requirement."
+        ],
+        "explanation": "Only the first box names the bridge and sets the scene, so it must open. 'However' and 'the structure' then introduce early problems; 'These vertical undulations' refers back to the roadway that 'rose and fell'; 'that torsional oscillation' picks up the 'twisting motion'; and 'The collapse' sums up the section tearing away."
+      },
+      {
+        "id": "pte-r-3-10",
+        "type": "pte-reorder",
+        "paragraphs": [
+          "Succession is widely regarded as the most hazardous moment in the life of a family business.",
+          "One reason is that founders often postpone the decision for as long as possible, reluctant to relinquish an enterprise bound up with their personal identity.",
+          "Such procrastination leaves little time to prepare a successor, who may then inherit authority before acquiring the credibility needed to exercise it.",
+          "The problem is compounded when several heirs are involved, because choosing between them can turn commercial questions into family disputes.",
+          "For this reason, advisers recommend that successors first gain experience outside the firm and that selection rules be agreed well in advance."
+        ],
+        "explanation": "The general claim about succession opens the text; 'One reason' gives the first cause; 'Such procrastination' must directly follow the founders' delay; 'The problem is compounded' adds a second difficulty; and 'For this reason' introduces advice that answers both the credibility gap (outside experience) and rivalry between heirs (agreed selection rules)."
+      },
+      {
+        "id": "pte-r-3-11",
+        "type": "pte-fib",
+        "text": "Sleep was once regarded as a period of passive rest, but neuroscientists now recognise it as an active state that is {1} to the formation of lasting memories. During deep sleep, the hippocampus appears to replay activity recorded while awake, gradually {2} information to the cortex for long-term storage. Volunteers deprived of sleep after learning consistently show poorer {3}, suggesting that the benefits of revision may be {4} if rest is sacrificed.",
+        "answers": {
+          "1": "essential",
+          "2": "transferring",
+          "3": "recall",
+          "4": "undermined"
+        },
+        "bank": [
+          "essential",
+          "transferring",
+          "recall",
+          "undermined",
+          "crucially",
+          "transmitted",
+          "recollect",
+          "enhanced"
+        ],
+        "explanation": "'Essential to' needs an adjective after 'is'; a participle clause needs 'transferring'; 'poorer' must modify a noun ('recall', not the verb 'recollect'); and losing sleep would 'undermine' the benefits of revision, not enhance them."
+      },
+      {
+        "id": "pte-r-3-12",
+        "type": "pte-fib",
+        "text": "For decades the semiconductor industry has advanced by shrinking the transistors etched onto silicon wafers. This relies on photolithography, in which light is {1} through a patterned mask onto a light-sensitive coating. The smallest feature that can be printed is {2} by the wavelength of that light, which explains the industry's costly {3} to extreme ultraviolet sources. These machines are so intricate that only one company currently {4} them commercially.",
+        "answers": {
+          "1": "projected",
+          "2": "constrained",
+          "3": "transition",
+          "4": "manufactures"
+        },
+        "bank": [
+          "projected",
+          "constrained",
+          "transition",
+          "manufactures",
+          "injected",
+          "conserved",
+          "transmission",
+          "manufacturing"
+        ],
+        "explanation": "Light is 'projected' through a mask; feature size is 'constrained' (limited) by wavelength; a move to new technology is a 'transition to', not a 'transmission'; and the singular subject 'one company' needs the finite verb 'manufactures'."
+      },
+      {
+        "id": "pte-r-3-13",
+        "type": "pte-fib",
+        "text": "Retailers have long understood that consumers rarely judge prices in {1}; instead, they evaluate each option relative to those around it. A seemingly irrational third choice, priced only slightly below a premium product yet offering far less, can therefore make the premium version appear {2} better value. Such decoys are seldom expected to sell. Their purpose is to {3} demand towards the option that the seller {4} to promote.",
+        "answers": {
+          "1": "isolation",
+          "2": "considerably",
+          "3": "steer",
+          "4": "intends"
+        },
+        "bank": [
+          "isolation",
+          "considerably",
+          "steer",
+          "intends",
+          "isolated",
+          "considerable",
+          "steering",
+          "pretends"
+        ],
+        "explanation": "The fixed phrase is 'in isolation', contrasted with 'relative to those around it'; the adverb 'considerably' modifies 'better'; 'to' needs the base verb 'steer'; and the seller genuinely 'intends' to promote the premium option, so 'pretends' contradicts the meaning."
+      },
+      {
+        "id": "pte-r-3-14",
+        "type": "pte-fib",
+        "text": "Although improvisation is often imagined as pure spontaneity, accomplished jazz musicians draw on an extensive {1} of memorised phrases, harmonic patterns and rhythmic figures. What distinguishes a gifted improviser is not the mere {2} of such material but the ability to recombine it fluently in response to fellow performers. In this sense, improvisation {3} less to sudden inspiration than to disciplined listening, {4} upon years of deliberate practice.",
+        "answers": {
+          "1": "repertoire",
+          "2": "possession",
+          "3": "owes",
+          "4": "founded"
+        },
+        "bank": [
+          "repertoire",
+          "possession",
+          "owes",
+          "founded",
+          "possessive",
+          "owing",
+          "found"
+        ],
+        "explanation": "Musicians draw on a 'repertoire' of phrases; 'the mere' needs the noun 'possession', not the adjective 'possessive'; 'owes less to X than to Y' needs a finite verb, so 'owes' not 'owing'; and 'founded upon' is the past participle of 'found' (establish), whereas 'found' is the past of 'find'."
+      },
+      {
+        "id": "pte-r-3-15",
+        "type": "pte-fib",
+        "text": "When newspapers first moved online, most offered their journalism free of charge in the expectation that advertising would {1} the cost. That assumption proved mistaken, as digital advertising revenue flowed {2} to the large platforms that controlled search and social media. Many publishers have since introduced paywalls, although critics warn that restricting access to reliable reporting may leave readers who cannot afford subscriptions more {3} to misinformation.",
+        "answers": {
+          "1": "cover",
+          "2": "disproportionately",
+          "3": "exposed"
+        },
+        "bank": [
+          "cover",
+          "disproportionately",
+          "exposed",
+          "covet",
+          "disproportionate",
+          "exposure",
+          "immune"
+        ],
+        "explanation": "Advertising would 'cover the cost'; an adverb, 'disproportionately', must modify 'flowed'; and 'leave readers more exposed to' needs an adjective/participle. 'Immune' reverses the critics' warning about losing access to reliable reporting."
+      },
+      {
+        "id": "pte-r-3-16",
+        "type": "pte-mcsa",
+        "text": "Green roofs, in which a layer of vegetation is planted over a waterproof membrane, are frequently promoted as a remedy for urban flooding. By retaining rainfall in their soil and releasing it gradually through evaporation, they can reduce the volume of water entering drains during a storm. Their benefit, however, is greatest during light and moderate rainfall. Once the growing medium becomes saturated, which may happen early in a prolonged downpour, additional rain runs off almost as quickly as it would from a conventional roof. Planners who treat green roofs as a substitute for adequate drainage may therefore be disappointed precisely when flooding is most severe.",
+        "prompt": "What is the writer's main point about green roofs?",
+        "options": [
+          "They do little to reduce run-off and should no longer be promoted.",
+          "Their ability to prevent flooding is limited during the heaviest rainfall.",
+          "They cause more run-off than conventional roofs once their soil is saturated.",
+          "They are more effective than drainage systems during moderate storms."
+        ],
+        "answer": "Their ability to prevent flooding is limited during the heaviest rainfall.",
+        "explanation": "The writer accepts that green roofs reduce run-off but says the benefit is 'greatest during light and moderate rainfall' and fails once soil is saturated, 'precisely when flooding is most severe'. Saturated roofs shed rain 'almost as quickly' as conventional ones, not faster, and no comparison with drainage performance is made."
+      },
+      {
+        "id": "pte-r-3-17",
+        "type": "pte-mcsa",
+        "text": "It is a common misconception that audiences in the era of silent cinema watched films in silence. In fact, screenings were almost always accompanied by music, ranging from a single pianist improvising in a small venue to full orchestras in metropolitan picture palaces. Some major productions were released with specially composed scores, but far more often musicians drew on published anthologies of short pieces classified by mood, such as 'agitato' or 'pastoral', which could be assembled to suit the action on screen. Consequently, the same film might be experienced quite differently from one cinema to the next.",
+        "prompt": "Which of the following is implied by the passage?",
+        "options": [
+          "Most silent films were distributed with scores written specifically for them.",
+          "The music heard with a silent film was not determined by the film itself.",
+          "Small venues usually preferred recorded music to live accompaniment.",
+          "Orchestras conveyed mood more effectively than solo pianists did."
+        ],
+        "answer": "The music heard with a silent film was not determined by the film itself.",
+        "explanation": "Musicians usually assembled mood pieces 'to suit the action', so 'the same film might be experienced quite differently from one cinema to the next', which implies the accompaniment varied by venue. Specially composed scores were the exception ('far more often' anthologies were used); recorded music and the relative effectiveness of orchestras are never mentioned."
+      }
+    ]
+  }
+]

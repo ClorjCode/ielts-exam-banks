@@ -1,0 +1,1021 @@
+[
+  {
+    "id": "pte-l-1",
+    "exam": "pte",
+    "title": "PTE Listening test 1",
+    "items": [
+      {
+        "id": "pte-l-1-01",
+        "type": "pte-l-mcma",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Okay, so let's move on to what's sometimes called the 'wood wide web', the idea that trees in a forest are connected underground by fungal networks. Now, the basic biology isn't controversial. Mycorrhizal fungi colonise plant roots, and the arrangement is, broadly speaking, a trade. The fungus extends the reach of the root system, so the plant gets better access to water and to nutrients like phosphorus, and in return the plant hands over sugars it's produced through photosynthesis. Roughly, and the estimates vary a lot, somewhere around a fifth of a plant's carbon may end up going to its fungal partners. What's become contentious, and this is where you need to be a bit careful with the popular books, is the claim that these networks let so-called mother trees deliberately nurture their seedlings, or, you know, warn their neighbours about insect attack. A review published a few years ago went back through the field studies and found that, actually, the evidence was a lot thinner than the headlines suggested. Many of the experiments couldn't rule out that carbon, or chemical signals, had simply moved through the soil itself rather than along the fungal threads. And very few of the studies had been replicated, sorry, independently replicated, by other teams. So the more defensible position, I'd say, is this: shared networks clearly exist in some forests, and resources can move through them, but whether that transfer is large enough to matter for seedling survival, let alone whether it's in any sense cooperative, is still an open question. Which, if you think about it, is exactly the kind of thing good science should be prepared to say out loud.",
+            "audio": "pte/audio/e9bf625afa5f4061ec34dbacf1c81cf5.mp3"
+          }
+        ],
+        "prompt": "According to the lecturer, which of the following statements are accurate? Select all that apply.",
+        "options": [
+          "Mycorrhizal fungi improve a plant's access to water and nutrients in exchange for sugars.",
+          "Around a fifth of all the carbon in a forest is stored in its fungal networks.",
+          "Some field studies could not exclude the possibility that substances travelled through the soil rather than through fungal threads.",
+          "Trees have been shown to warn neighbouring trees of insect attack through fungal networks.",
+          "Most studies of fungal networks have been independently replicated.",
+          "It is still uncertain whether transfer through these networks significantly affects seedling survival.",
+          "Popular books have tended to understate the importance of fungal networks."
+        ],
+        "answers": [
+          "Mycorrhizal fungi improve a plant's access to water and nutrients in exchange for sugars.",
+          "Some field studies could not exclude the possibility that substances travelled through the soil rather than through fungal threads.",
+          "It is still uncertain whether transfer through these networks significantly affects seedling survival."
+        ],
+        "explanation": "The lecturer describes the fungus-plant 'trade' of water and nutrients for sugars, says many experiments 'couldn't rule out' movement 'through the soil itself', and calls the effect on seedling survival 'still an open question'. The 'fifth' refers to a plant's carbon going to fungi, not forest carbon storage; warning neighbours is the contested claim; she says very few studies were replicated; and popular books overstated, not understated, the evidence."
+      },
+      {
+        "id": "pte-l-1-02",
+        "type": "pte-l-mcma",
+        "cast": {
+          "Presenter": "female",
+          "Astronomer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Presenter",
+            "text": "With me in the studio is an astronomer who spends his nights, well, mostly his days actually, analysing data on planets around other stars. So, how do you find a planet you can't actually see?",
+            "audio": "pte/audio/1350142acb17a30b5e245280625be598.mp3"
+          },
+          {
+            "speaker": "Astronomer",
+            "text": "Right, so the method that's given us the bulk of the discoveries is called the transit method. If a planet's orbit happens to be lined up edge-on from our point of view, then once every orbit it passes in front of its star and blocks a tiny fraction of the light. We're talking, for a planet the size of Jupiter around a star like the Sun, a dip of about one per cent. For an Earth-sized planet it's closer to one hundredth of one per cent, which is why you really want a telescope in space, above all the turbulence of the atmosphere.",
+            "audio": "pte/audio/5ba1da04a8b9d18c8bbd71bab53f4ae8.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "And from that dip you can work out what, exactly?",
+            "audio": "pte/audio/d0c143cbee06bf604fed0ed1d9c2bbbb.mp3"
+          },
+          {
+            "speaker": "Astronomer",
+            "text": "Well, the depth of the dip tells you how big the planet is relative to the star. The time between dips gives you the orbital period, so how long its year is. What it doesn't tell you, on its own, is the mass. For that we usually go back with a different technique and measure how much the star wobbles as the planet tugs on it. Now, put size and mass together and you get density, and that's when it gets interesting, because density tells you whether you're looking at something rocky, like the Earth, or a puffed-up ball of gas. The catch, of course, is geometry. Only a small fraction of planetary systems are tilted so that we see transits at all, so for every one we detect, there are a great many more that we simply miss.",
+            "audio": "pte/audio/702d7ef826573a3da5764b939d4e8c57.mp3"
+          }
+        ],
+        "prompt": "Which of the following points does the astronomer make about the transit method? Select all that apply.",
+        "options": [
+          "It depends on a planet blocking part of its star's light as it passes in front of it.",
+          "An Earth-sized planet dims a Sun-like star by roughly one per cent.",
+          "On its own, it cannot reveal how massive a planet is.",
+          "It can only be used for planets orbiting stars similar to the Sun.",
+          "Combined with a second technique, it allows a planet's density to be estimated.",
+          "Most planetary systems are aligned so that their transits are visible from Earth.",
+          "Ground-based telescopes are better suited than space telescopes to detecting small planets."
+        ],
+        "answers": [
+          "It depends on a planet blocking part of its star's light as it passes in front of it.",
+          "On its own, it cannot reveal how massive a planet is.",
+          "Combined with a second technique, it allows a planet's density to be estimated."
+        ],
+        "explanation": "The astronomer explains that a transiting planet 'blocks a tiny fraction of the light', that the method alone 'doesn't tell you … the mass', and that adding the wobble technique gives 'size and mass together … density'. One per cent is the figure for a Jupiter-sized planet (Earth is one hundredth of that); Sun-like stars are only an example; only 'a small fraction' of systems are aligned; and he says space telescopes are needed for small planets."
+      },
+      {
+        "id": "pte-l-1-03",
+        "type": "pte-l-fib",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "So, one argument you'll hear a lot is that farmers could help with climate change simply by ploughing less. The reasoning goes like this. When you turn the soil over, you expose organic matter to oxygen, and microbes decompose it, releasing carbon dioxide. Leave the soil undisturbed, and more of that carbon stays put. Now, the evidence here is genuinely mixed. Several long-term trials found that no-till fields store more carbon near the surface but less further down, so the overall gain is smaller than it first appears. Yields can also fall in cooler, wetter climates. So it's a useful practice, but it's certainly not a substitute for cutting emissions.",
+            "audio": "pte/audio/9b4fcc174b1ce5a68e3ad18bd876ca70.mp3"
+          }
+        ],
+        "transcript": "So, one argument you'll hear a lot is that farmers could help with climate change simply by ploughing less. The reasoning goes like this. When you turn the soil over, you expose {1} matter to oxygen, and {2} {3} it, releasing carbon dioxide. Leave the soil {4}, and more of that carbon stays put. Now, the evidence here is genuinely mixed. Several long-term {5} found that no-till fields store more carbon near the surface but less further down, so the overall gain is smaller than it first appears. Yields can also fall in cooler, wetter climates. So it's a useful practice, but it's certainly not a {6} for cutting emissions.",
+        "answers": {
+          "1": "organic",
+          "2": "microbes",
+          "3": "decompose",
+          "4": "undisturbed",
+          "5": "trials",
+          "6": "substitute"
+        },
+        "explanation": "The missing words are organic, microbes, decompose, undisturbed, trials and substitute. Watch the spelling of 'undisturbed' (one word, prefix un-) and the plural 'microbes' and 'trials', which are signalled by the plural verbs 'decompose' and 'found'."
+      },
+      {
+        "id": "pte-l-1-04",
+        "type": "pte-l-fib",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Right, coral bleaching. The first thing to understand is that a coral isn't really a single organism in the way we normally think of one. It lives in partnership with microscopic algae that sit inside its tissues and supply most of its energy through photosynthesis. When the water gets too warm, and it only takes about one degree above the usual summer maximum, held for a few weeks, that partnership breaks down. The coral expels the algae, and because they're what give it its colour, the white skeleton shows through. Now, bleached coral isn't dead. If temperatures drop quickly enough, it can recover. The problem is that marine heatwaves are now so frequent that reefs have less and less time to recuperate between them.",
+            "audio": "pte/audio/543f9fed207543a017eaaed4316b270c.mp3"
+          }
+        ],
+        "transcript": "Right, coral bleaching. The first thing to understand is that a coral isn't really a single organism in the way we normally think of one. It lives in partnership with {1} algae that sit inside its {2} and supply most of its energy through photosynthesis. When the water gets too warm, and it only takes about one degree above the usual summer {3}, held for a few weeks, that partnership breaks down. The coral {4} the algae, and because they're what give it its colour, the white {5} shows through. Now, bleached coral isn't dead. If temperatures drop quickly enough, it can recover. The problem is that marine heatwaves are now so frequent that reefs have less and less time to {6} between them.",
+        "answers": {
+          "1": "microscopic",
+          "2": "tissues",
+          "3": "maximum",
+          "4": "expels",
+          "5": "skeleton",
+          "6": "recuperate"
+        },
+        "explanation": "The missing words are microscopic, tissues, maximum, expels, skeleton and recuperate. Note the plural 'tissues', the third-person -s on 'expels', and the spelling of 'recuperate' (not 'recouperate')."
+      },
+      {
+        "id": "pte-l-1-05",
+        "type": "pte-hcs",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "So why are cities hotter than the countryside around them? Part of it's obvious. Asphalt and concrete soak up sunlight during the day. But what people often overlook is that the real difference shows up at night. A rural field cools down fairly quickly after sunset, whereas a city keeps releasing the heat it's stored in its roads and buildings for hours. Add in waste heat from air conditioners and traffic, and a lack of vegetation, which would otherwise cool the air by evaporating water, and you can end up with night-time temperatures several degrees higher in the centre. Now, that matters for health, because the body relies on cooler nights to recover during a heatwave. So the most effective responses, things like planting street trees or using lighter roofing materials, are really about helping the city shed its heat after dark, not just about keeping it cooler at midday.",
+            "audio": "pte/audio/9f189bcfd09f3047b5780d533a319020.mp3"
+          }
+        ],
+        "options": [
+          "Cities are warmer than rural areas mainly because their roads and buildings store heat and release it overnight, a problem made worse by waste heat and a lack of vegetation. Because warm nights stop people recovering during heatwaves, measures such as street trees and lighter roofs matter chiefly because they help cities lose heat after dark.",
+          "Cities are hotter than the countryside mainly because air conditioners and traffic produce large amounts of waste heat. The speaker argues that reducing traffic in city centres is the most effective way to protect health during heatwaves, since vegetation has only a minor effect on urban temperatures.",
+          "The biggest temperature difference between cities and the countryside occurs at midday, when asphalt and concrete absorb the most sunlight. The speaker recommends lighter roofing materials so that buildings stay cool during the hottest hours, and suggests that night-time temperatures have relatively little effect on people's health.",
+          "Urban heat is caused almost entirely by the absence of trees, which would otherwise absorb heat from roads and buildings. The speaker claims that planting street trees is the only reliable solution, and that once cities have been made greener, heatwaves will no longer pose a serious risk to health."
+        ],
+        "answer": "Cities are warmer than rural areas mainly because their roads and buildings store heat and release it overnight, a problem made worse by waste heat and a lack of vegetation. Because warm nights stop people recovering during heatwaves, measures such as street trees and lighter roofs matter chiefly because they help cities lose heat after dark.",
+        "explanation": "The speaker's central point is that the urban-rural gap is greatest at night because stored heat is released after sunset, and that cooling measures matter because warm nights harm recovery. Option 2 inflates a minor factor and contradicts the role of vegetation; option 3 reverses the night/midday point; option 4 overgeneralises trees as the sole cause and cure."
+      },
+      {
+        "id": "pte-l-1-06",
+        "type": "pte-hcs",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Now, we've known since the nineteen-sixties that migratory birds can sense the Earth's magnetic field. The puzzle has always been how. For a long time the leading idea was that tiny particles of iron, of magnetite, in the upper beak acted rather like a compass needle. But when researchers looked more closely, a lot of those iron-rich cells turned out to be immune cells, so, white blood cells essentially, with nothing to do with navigation at all. The explanation that's gained ground since then is, frankly, a good deal stranger. It involves a protein in the eye called cryptochrome. When light strikes it, it produces pairs of molecules whose behaviour is influenced by the direction of the magnetic field. So, in principle, a bird might quite literally see the field, as a kind of pattern laid over its normal vision. And, intriguingly, robins lose their sense of direction when they're exposed to very weak radio noise, which is exactly what this quantum mechanism would predict.",
+            "audio": "pte/audio/927098f656fc8b33121152055852acb4.mp3"
+          }
+        ],
+        "options": [
+          "Although birds' ability to sense magnetic fields has long been known, how it works is debated. The older theory of iron particles in the beak weakened when many of those cells proved to be immune cells. A light-sensitive protein in the eye now seems more likely, supported by evidence that weak radio noise disrupts robins' orientation.",
+          "Researchers have confirmed that birds navigate using magnetite in their beaks, which functions like a compass needle. Experiments with robins have shown that radio noise has no effect on this system, which suggests that the magnetic sense is entirely independent of vision and does not rely on light at all.",
+          "The speaker focuses on the discovery that birds' beaks contain large numbers of white blood cells. She explains how these immune cells protect migratory birds from infection during long journeys, and why this finding surprised the researchers who first studied bird navigation in the nineteen-sixties.",
+          "Scientists now fully understand how all animals sense magnetic fields: a protein in the eye allows them to see the field directly. This discovery has replaced every earlier theory and proves that magnetic navigation depends entirely on quantum effects, which explains why every migratory species uses exactly the same mechanism."
+        ],
+        "answer": "Although birds' ability to sense magnetic fields has long been known, how it works is debated. The older theory of iron particles in the beak weakened when many of those cells proved to be immune cells. A light-sensitive protein in the eye now seems more likely, supported by evidence that weak radio noise disrupts robins' orientation.",
+        "explanation": "The talk moves from the discredited magnetite-in-the-beak idea (many cells were immune cells) to the cryptochrome theory, supported by robins' disorientation under weak radio noise. Option 2 reverses both the magnetite finding and the radio-noise evidence; option 3 turns a minor detail into the main topic; option 4 overstates the certainty and extends it to all animals."
+      },
+      {
+        "id": "pte-l-1-07",
+        "type": "pte-l-mcsa",
+        "cast": {
+          "Presenter": "male",
+          "Glaciologist": "female"
+        },
+        "script": [
+          {
+            "speaker": "Presenter",
+            "text": "You've been studying the lakes that form at the edges of retreating glaciers. Why exactly are they a concern?",
+            "audio": "pte/audio/6a89ccf80122a3be67f558baa111dcbc.mp3"
+          },
+          {
+            "speaker": "Glaciologist",
+            "text": "As a glacier melts back, the meltwater often pools behind a ridge of loose rock and debris that the ice itself pushed up long ago. These lakes have grown in number quite dramatically in the Himalaya and the Andes, and on a sunny day they look lovely. The problem is the dam. It isn't solid bedrock; it's essentially a heap of rubble. If an avalanche or a landslide drops into the lake, you can get a wave that overtops the ridge, the ridge erodes, and the whole lake can empty in a matter of hours. Communities downstream may have very little warning. So, actually, the number of lakes isn't the main thing we track. It's how stable each dam is, and how many people live in the valley below it.",
+            "audio": "pte/audio/df493b2bcf1cf850e0860d7dbc4b08aa.mp3"
+          }
+        ],
+        "prompt": "What is the glaciologist's main point about glacial lakes?",
+        "options": [
+          "Their increasing number is the most reliable indicator of the danger they pose.",
+          "The risk they pose depends chiefly on how weak their natural dams are and how many people live downstream.",
+          "They are most dangerous on sunny days, when the glaciers melt fastest.",
+          "They have formed mainly in the Himalaya because avalanches are more frequent there."
+        ],
+        "answer": "The risk they pose depends chiefly on how weak their natural dams are and how many people live downstream.",
+        "explanation": "She concludes that 'the number of lakes isn't the main thing we track. It's how stable each dam is, and how many people live in the valley below'. Option 1 reverses this; sunny days are mentioned only for how the lakes look; and the Himalaya and Andes are given as examples, with no link drawn to avalanche frequency."
+      },
+      {
+        "id": "pte-l-1-08",
+        "type": "pte-l-mcsa",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Think about almonds. Almost all of the world's almonds come from one region of California, and almond trees need insects to pollinate them. So every spring, something like two thirds of the managed honeybee colonies in the United States are trucked in for a few weeks. Now, that's often held up as proof of how dependent we are on bees, and that's true as far as it goes. But what's really interesting to me is what it reveals about the system itself. You've got a vast area of a single crop that flowers for a very short window, with almost nothing for bees to feed on before or after. So the landscape can't support pollinators on its own, which means farmers have to import them, and the bees, crowded together, swap diseases and parasites. The crop doesn't just rely on bees; it's organised in a way that actively wears them down.",
+            "audio": "pte/audio/54b79bc71b02416442429b282b6555f1.mp3"
+          }
+        ],
+        "prompt": "What is the speaker's main point about almond farming in California?",
+        "options": [
+          "It shows that honeybees are more efficient pollinators than wild insects.",
+          "Its dependence on a single crop forces growers to import bees while also damaging the bees' health.",
+          "It produces around two thirds of all the honey made in the United States.",
+          "Its short flowering season is the main reason almond prices vary from year to year."
+        ],
+        "answer": "Its dependence on a single crop forces growers to import bees while also damaging the bees' health.",
+        "explanation": "The speaker moves beyond 'we depend on bees' to argue that the monoculture cannot feed pollinators, so bees must be imported, and crowding them spreads disease: the crop 'actively wears them down'. 'Two thirds' refers to honeybee colonies, not honey; wild insects and almond prices are never discussed."
+      },
+      {
+        "id": "pte-l-1-09",
+        "type": "pte-smw",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Cane toads were brought to Queensland in the nineteen-thirties to control beetles that were damaging the sugar cane. They didn't control the beetles, but they certainly spread, and they're now moving west across northern Australia at something like fifty kilometres a year. What's fascinating is that the toads at the invasion front are physically different from the ones further back. They have longer legs, they travel further each night, and they're more likely to move in straight lines. And that makes sense if you think about it, because the fastest individuals keep ending up together at the front, where they breed with each other. In other words, the invasion isn't simply spreading; it's steadily speeding itself up.",
+            "audio": "pte/audio/e5157464f04d835a7c6f1199c652be2d.mp3"
+          }
+        ],
+        "missing": "speeding itself up",
+        "options": [
+          "speeding itself up",
+          "slowing itself down",
+          "running out of toads",
+          "returning towards Queensland",
+          "becoming harder to detect"
+        ],
+        "answer": "speeding itself up",
+        "explanation": "The talk explains that the fastest toads gather at the front and breed together, so each generation at the front is faster still; the logical conclusion is that the invasion is accelerating. 'Slowing itself down' contradicts the argument, and the other options are not supported by anything said.",
+        "beep": "pte/audio/beep.mp3"
+      },
+      {
+        "id": "pte-l-1-10",
+        "type": "pte-hiw",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Most people know that the Moon causes the tides, but fewer realise that there are two high tides each day, not one. The Moon's gravity pulls the ocean towards it on the near side of the Earth, while on the far side the water is effectively left behind, forming a second bulge. When the Sun and Moon line up, their effects combine and we get especially large spring tides, which, despite the name, have nothing to do with the season.",
+            "audio": "pte/audio/7405e2dfc0ffbc948abd89e42432eb76.mp3"
+          }
+        ],
+        "shown": "Most people know that the Moon causes the tides, but fewer realise that there are two high tides each month, not one. The Moon's gravity drags the ocean towards it on the near side of the Earth, while on the far side the water is effectively left behind, forming a smaller bulge. When the Sun and Moon line up, their effects cancel and we get especially high spring tides, which, despite the name, have nothing to do with the weather.",
+        "explanation": "The speaker said 'each day' (shown: month), 'pulls' (drags), 'second' (smaller), 'combine' (cancel), 'large' (high) and 'season' (weather). Each shown word fits grammatically, so only careful listening reveals the difference."
+      },
+      {
+        "id": "pte-l-1-11",
+        "type": "pte-hiw",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Crops such as maize and sugar cane use a modified form of photosynthesis that concentrates carbon dioxide inside the leaf. This allows them to grow efficiently in hot, bright conditions where wheat and rice tend to struggle. Researchers are now attempting to engineer rice to use the same pathway, which could raise yields substantially. However, the project requires changes to leaf anatomy as well as to enzymes, and progress has been slower than originally hoped.",
+            "audio": "pte/audio/ef053f93aa72f7d0b788921cd986295d.mp3"
+          }
+        ],
+        "shown": "Crops such as maize and sugar cane use a simplified form of photosynthesis that conserves carbon dioxide inside the leaf. This allows them to grow efficiently in hot, humid conditions where wheat and rice tend to struggle. Researchers are now planning to engineer rice to use the same pathway, which could raise yields slightly. However, the project requires changes to leaf anatomy as well as to enzymes, and progress has been steadier than originally hoped.",
+        "explanation": "The speaker said 'modified' (shown: simplified), 'concentrates' (conserves), 'bright' (humid), 'attempting' (planning), 'substantially' (slightly) and 'slower' (steadier). Several shown words share sounds or meaning with the originals, which is what makes them easy to miss."
+      },
+      {
+        "id": "pte-l-1-12",
+        "type": "pte-wfd",
+        "cast": {
+          "Speaker": "male"
+        },
+        "script": [
+          {
+            "speaker": "Speaker",
+            "text": "Seed banks store genetic material from crops that might otherwise disappear entirely.",
+            "audio": "pte/audio/2ea2e224530fcf351d0cf5275b782809.mp3"
+          }
+        ],
+        "sentence": "Seed banks store genetic material from crops that might otherwise disappear entirely.",
+        "explanation": "Seed banks (agriculture). Note the plural 'banks' and 'crops', and 'otherwise' as one word."
+      },
+      {
+        "id": "pte-l-1-13",
+        "type": "pte-wfd",
+        "cast": {
+          "Speaker": "female"
+        },
+        "script": [
+          {
+            "speaker": "Speaker",
+            "text": "The telescope's observations confirmed that the comet's tail had split in two.",
+            "audio": "pte/audio/71bca3bd559c9cfc403d0bbc5c0f93c4.mp3"
+          }
+        ],
+        "sentence": "The telescope's observations confirmed that the comet's tail had split in two.",
+        "explanation": "Comet observation (astronomy). Both possessives ('telescope's', 'comet's') are singular, and 'had split' is past perfect."
+      },
+      {
+        "id": "pte-l-1-14",
+        "type": "pte-wfd",
+        "cast": {
+          "Speaker": "male"
+        },
+        "script": [
+          {
+            "speaker": "Speaker",
+            "text": "Restored wetlands absorb floodwaters and provide vital habitats for migrating waterbirds.",
+            "audio": "pte/audio/aa306eec910ffcf0a4e30538a59294b2.mp3"
+          }
+        ],
+        "sentence": "Restored wetlands absorb floodwaters and provide vital habitats for migrating waterbirds.",
+        "explanation": "Wetland restoration (environment). Listen for the plural endings on 'wetlands', 'floodwaters', 'habitats' and 'waterbirds'."
+      }
+    ]
+  },
+  {
+    "id": "pte-l-2",
+    "exam": "pte",
+    "title": "PTE Listening test 2",
+    "items": [
+      {
+        "id": "pte-l-2-01",
+        "type": "pte-l-mcma",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Right, so today I want to pick up where we left off last week, with minimum wages. Now, the textbook story, and you'll all have seen the diagram, is very simple. You set a price floor above the market wage, employers demand less labour, and some people lose their jobs. Full stop. And for a long time that was more or less the consensus. What changed things, really, was a set of studies in the early nineties that compared neighbouring areas, places either side of a state border, essentially, where one side raised its minimum wage and the other didn't. And the striking thing was that employment in, say, fast-food restaurants didn't fall on the side that raised it. In some cases it actually rose slightly. So how do you explain that? The most persuasive answer, I think, is monopsony. If there are only a handful of employers in a local labour market, they have the power to set wages below what workers would earn in a competitive market. And in that situation a modest minimum wage can, if you think about it, pull wages up towards the competitive level without reducing employment at all. But, and this is the part people tend to skip over, that argument only holds up to a point. Push the minimum too high, well beyond what local productivity can support, and the textbook prediction comes straight back into play. So the honest conclusion isn't that minimum wages never cost jobs. It's that the effect depends on how concentrated employers are, and on where the floor is set relative to local wages.",
+            "audio": "pte/audio/f274c254a2b68ca58fae406d1fc38ab0.mp3"
+          }
+        ],
+        "prompt": "According to the lecturer, which of the following statements are true?",
+        "options": [
+          "Studies comparing neighbouring areas found that employment did not fall where the minimum wage was raised.",
+          "Monopsony allows employers to set wages below the level a competitive market would produce.",
+          "A minimum wage set well above local productivity is likely to reduce employment.",
+          "Research has shown that minimum wages never reduce employment.",
+          "The border studies were mainly concerned with manufacturing firms.",
+          "Monopsony is most likely where many employers compete for the same workers.",
+          "Economists abandoned the textbook model entirely in the early nineties."
+        ],
+        "answers": [
+          "Studies comparing neighbouring areas found that employment did not fall where the minimum wage was raised.",
+          "Monopsony allows employers to set wages below the level a competitive market would produce.",
+          "A minimum wage set well above local productivity is likely to reduce employment."
+        ],
+        "explanation": "The lecturer says employment in fast-food restaurants 'didn't fall' on the side of the border that raised its minimum wage, that a handful of employers can 'set wages below what workers would earn in a competitive market', and that pushing the minimum 'well beyond what local productivity can support' brings job losses back. She explicitly rejects 'never cost jobs', the studies concerned fast food not manufacturing, monopsony means few employers not many, and the textbook view was challenged rather than abandoned."
+      },
+      {
+        "id": "pte-l-2-02",
+        "type": "pte-l-mcma",
+        "cast": {
+          "Presenter": "male",
+          "Researcher": "female"
+        },
+        "script": [
+          {
+            "speaker": "Presenter",
+            "text": "My guest today studies how people actually find work. So, this idea of weak ties. Where does it come from?",
+            "audio": "pte/audio/ea71af831a900178156efef825f892ba.mp3"
+          },
+          {
+            "speaker": "Researcher",
+            "text": "Well, it goes back to the early seventies. A sociologist interviewed people who'd recently changed jobs and found that, surprisingly, most of them hadn't heard about the new job from close friends or family. They'd heard about it from acquaintances: people they saw now and then, an old colleague, a friend of a friend. And the reasoning was that your close friends tend to know the same things you already know. Acquaintances move in different circles, so they carry information you wouldn't otherwise get.",
+            "audio": "pte/audio/202c2f8a3a1cdf3bda45a5918abe8cc5.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "And has that held up?",
+            "audio": "pte/audio/c11726478bce5169e22a77b03c762943.mp3"
+          },
+          {
+            "speaker": "Researcher",
+            "text": "Mostly, yes, but with an important refinement. A few years ago there was a very large study, using data from a professional networking site, millions of users. And what it showed was that it isn't simply a case of the weaker the tie, the better. The most useful contacts were moderately weak ones. Extremely weak ties, people you've basically never interacted with, were actually less helpful, probably because there's no trust there. Nobody's willing to vouch for you. So it's more of an inverted U than a straight line.",
+            "audio": "pte/audio/d43a4e3c0bca1e808798497342aba5a0.mp3"
+          },
+          {
+            "speaker": "Presenter",
+            "text": "Does it matter what sector you're in?",
+            "audio": "pte/audio/b3cb1b4fd873fcebb33412ef2f578f05.mp3"
+          },
+          {
+            "speaker": "Researcher",
+            "text": "It does, actually. The benefit of weak ties was strongest in, um, digital and more technology-intensive industries, and much smaller in sectors where hiring tends to be more local and more formal.",
+            "audio": "pte/audio/6b10baeaab3851cf1c94a1d02188afb0.mp3"
+          }
+        ],
+        "prompt": "Which of the following points does the researcher make?",
+        "options": [
+          "Acquaintances are valuable because they have access to information outside a person's immediate circle.",
+          "The link between the strength of a tie and its usefulness in finding work is not a simple straight line.",
+          "How much weak ties help job seekers varies from one industry to another.",
+          "Close friends and family were the most common source of job information in the original study.",
+          "The weakest possible ties are the most helpful contacts a job seeker can have.",
+          "The original study in the seventies relied on data from a professional networking site.",
+          "Formal hiring procedures have made personal contacts irrelevant in most sectors."
+        ],
+        "answers": [
+          "Acquaintances are valuable because they have access to information outside a person's immediate circle.",
+          "The link between the strength of a tie and its usefulness in finding work is not a simple straight line.",
+          "How much weak ties help job seekers varies from one industry to another."
+        ],
+        "explanation": "The researcher says acquaintances 'carry information you wouldn't otherwise get', that the relationship is 'more of an inverted U than a straight line', and that the benefit was strongest in digital industries and smaller elsewhere. The original study found close friends were NOT the main source, extremely weak ties were 'less helpful', the networking-site data came from the recent study, and she never says contacts are irrelevant."
+      },
+      {
+        "id": "pte-l-2-03",
+        "type": "pte-l-fib",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Now, when linguists talk about language shift, they mean the process by which a community gradually gives up one language in favour of another. And what's interesting is that it rarely happens through any kind of formal prohibition. It's usually a matter of prestige. Parents decide, quite rationally from their point of view, that the dominant language offers better economic prospects, so that's what they speak to their children at home. Within about three generations, and this pattern is remarkably consistent, the original language survives mainly among the grandparents. The heritage speakers in the middle generation often understand it perfectly well, but they're reluctant to use it, partly out of embarrassment about their own fluency.",
+            "audio": "pte/audio/eb525488bb2ff72a890aab2e2082cc69.mp3"
+          }
+        ],
+        "explanation": "The missing words are prohibition, prestige, consistent, heritage and reluctant: academic vocabulary with tricky spellings (the weakly pronounced 'h' in prohibition, the French-style ending of prestige, -ent not -ant in consistent, and -ant in reluctant).",
+        "transcript": "Now, when linguists talk about language shift, they mean the process by which a community gradually gives up one language in favour of another. And what's interesting is that it rarely happens through any kind of formal {1}. It's usually a matter of {2}. Parents decide, quite rationally from their point of view, that the dominant language offers better economic prospects, so that's what they speak to their children at home. Within about three generations, and this pattern is remarkably {3}, the original language survives mainly among the grandparents. The {4} speakers in the middle generation often understand it perfectly well, but they're {5} to use it, partly out of embarrassment about their own fluency.",
+        "answers": {
+          "1": "prohibition",
+          "2": "prestige",
+          "3": "consistent",
+          "4": "heritage",
+          "5": "reluctant"
+        }
+      },
+      {
+        "id": "pte-l-2-04",
+        "type": "pte-l-fib",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "So, it's tempting to assume that the printing press created mass literacy more or less overnight. It didn't. For at least a century after Gutenberg, most printed material was in Latin and aimed at a fairly small clerical and scholarly readership. What really drove literacy, at least in parts of northern Europe, was the Reformation, with its insistence that ordinary believers should read scripture for themselves. Historians have used some quite ingenious evidence here, for instance the proportion of people who could sign their names in marriage registers. It's an imperfect measure, admittedly, because reading was often taught before writing, but it does allow comparisons across parishes and over time.",
+            "audio": "pte/audio/741af4bb9a745fdf1153bb8656944ac7.mp3"
+          }
+        ],
+        "explanation": "The missing words are clerical, insistence, ingenious, registers and parishes. Note the -ence ending of insistence, ingenious (clever) rather than ingenuous, and the plurals registers and parishes, which are easy to mishear as singular.",
+        "transcript": "So, it's tempting to assume that the printing press created mass literacy more or less overnight. It didn't. For at least a century after Gutenberg, most printed material was in Latin and aimed at a fairly small {1} and scholarly readership. What really drove literacy, at least in parts of northern Europe, was the Reformation, with its {2} that ordinary believers should read scripture for themselves. Historians have used some quite {3} evidence here, for instance the proportion of people who could sign their names in marriage {4}. It's an imperfect measure, admittedly, because reading was often taught before writing, but it does allow comparisons across {5} and over time.",
+        "answers": {
+          "1": "clerical",
+          "2": "insistence",
+          "3": "ingenious",
+          "4": "registers",
+          "5": "parishes"
+        }
+      },
+      {
+        "id": "pte-l-2-05",
+        "type": "pte-hcs",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "I want to use ego depletion as a bit of a cautionary tale. The original idea was very appealing: self-control works like a muscle, so if you use it up on one task, resisting a plate of biscuits, say, you'll have less of it left for the next one. Dozens of small laboratory studies seemed to confirm it, and it found its way into popular books and, um, management training courses. Then, in the mid-2010s, researchers ran a coordinated replication across more than twenty labs, all following exactly the same protocol, and the effect was close to zero. Now, that doesn't necessarily prove the theory was wrong. Some people argue the replication task was simply too mild to deplete anyone. But what it does show is that a large body of small, flexible studies can build a convincing consensus that just doesn't survive a rigorous, pre-registered test.",
+            "audio": "pte/audio/b3015926381b96c2732a164192d59b12.mp3"
+          }
+        ],
+        "options": [
+          "The lecturer uses ego depletion to show how an effect that seemed well supported by many small studies almost vanished when it was tested in a large, coordinated replication using a common protocol, although he notes this result does not, on its own, conclusively disprove the original theory.",
+          "The lecturer argues that the multi-lab replication definitively proved that self-control does not behave like a muscle, and that popular books and management courses based on ego depletion should be withdrawn because the original laboratory studies were deliberately falsified by the researchers involved.",
+          "The lecturer mainly describes how early ego depletion experiments worked, with participants resisting tempting food such as biscuits before attempting a second task, and explains why this design became the standard method for studying self-control in psychology laboratories during the 2010s.",
+          "The lecturer explains that ego depletion was initially dismissed by most psychologists, but a coordinated replication involving more than twenty laboratories eventually confirmed it, demonstrating that small, flexible studies tend to underestimate effects which larger pre-registered tests are able to reveal more clearly."
+        ],
+        "answer": "The lecturer uses ego depletion to show how an effect that seemed well supported by many small studies almost vanished when it was tested in a large, coordinated replication using a common protocol, although he notes this result does not, on its own, conclusively disprove the original theory.",
+        "explanation": "The talk's point is that a seemingly solid effect from many small studies came out 'close to zero' in a 20-plus-lab replication, while the lecturer concedes this 'doesn't necessarily prove the theory was wrong'. The other summaries overstate the result (and invent fraud), focus on the minor biscuit example, or reverse the outcome."
+      },
+      {
+        "id": "pte-l-2-06",
+        "type": "pte-hcs",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "So, Jane Jacobs's famous phrase was eyes on the street. Her argument, back in the sixties, was that streets feel safe not because of police or fences, but because there are always people around, shopkeepers, residents at their windows, people passing through, who are informally keeping watch. For decades that was really more of an intuition than a finding. More recently, though, researchers have been able to test it, using mobile phone data and crime records at the level of individual street segments. And the results are, well, partly supportive. Streets with a mix of uses that keep them active throughout the day, not just at rush hour, do tend to have less street crime. But sheer numbers of people aren't enough. Some of the busiest places, major transport hubs for example, have high crime rates, because the crowds are mostly strangers passing through rather than people with any stake in the place.",
+            "audio": "pte/audio/a14503a29d26f4013a88c0f5207ddb92.mp3"
+          }
+        ],
+        "options": [
+          "Recent research using phone and crime data partly supports Jacobs's view that informal watching makes streets safer: streets kept busy throughout the day by a mix of uses tend to have less crime, but large numbers of people alone are not enough, particularly where crowds are strangers with no stake in the area.",
+          "Studies using mobile phone data have shown that the busier a street is, the safer it becomes, which fully confirms Jacobs's belief that large crowds of people, wherever they gather and whoever they are, provide the most effective protection against street crime in modern cities.",
+          "The speaker argues that Jacobs's idea of eyes on the street has now been disproved, since recent studies of individual street segments found that police patrols and physical barriers such as fences, rather than residents and shopkeepers, are what actually reduce levels of crime.",
+          "The speaker concentrates on transport hubs, explaining that their high crime rates in the sixties led Jacobs to propose that stations be redesigned with more shops and housing so that commuters would take a greater personal interest in keeping these areas safe."
+        ],
+        "answer": "Recent research using phone and crime data partly supports Jacobs's view that informal watching makes streets safer: streets kept busy throughout the day by a mix of uses tend to have less crime, but large numbers of people alone are not enough, particularly where crowds are strangers with no stake in the area.",
+        "explanation": "The lecturer calls the evidence 'partly supportive': mixed-use streets active all day have less crime, but 'sheer numbers of people aren't enough', as busy transport hubs show. The other options overgeneralise (busier is always safer), reverse the finding (police and fences), or build an invented story around the minor transport-hub example."
+      },
+      {
+        "id": "pte-l-2-07",
+        "type": "pte-l-mcsa",
+        "cast": {
+          "Student": "female",
+          "Tutor": "male"
+        },
+        "script": [
+          {
+            "speaker": "Student",
+            "text": "So the reading suggested that holding children back a year doesn't really help them. But surely, if a child hasn't mastered the material, repeating it makes sense?",
+            "audio": "pte/audio/d21212c4636aba8580c181161aac84de.mp3"
+          },
+          {
+            "speaker": "Tutor",
+            "text": "That's the intuition, and it's not unreasonable. The difficulty is what the evidence shows over time. Retained pupils often do look better in that first year. They're older than their classmates and they've seen the content before. But by the time you've followed them for three or four years, most of that advantage has faded, and they're noticeably more likely to leave school early. So the question isn't really whether struggling pupils need extra support. They clearly do. It's whether repeating a whole year is the right form of it.",
+            "audio": "pte/audio/11f407235176d03f497e9df7f2d65ba0.mp3"
+          }
+        ],
+        "prompt": "What is the tutor's main point about making pupils repeat a school year?",
+        "options": [
+          "Short-term gains from repeating a year tend to fade, so a different kind of support may be more effective.",
+          "Pupils who are struggling academically do not generally need extra support at school.",
+          "Pupils who repeat a year perform worse than their classmates even in the first year.",
+          "Being older than their classmates is the main reason retained pupils leave school early."
+        ],
+        "answer": "Short-term gains from repeating a year tend to fade, so a different kind of support may be more effective.",
+        "explanation": "The tutor says initial gains have 'faded' after three or four years and that the real question is 'whether repeating a whole year is the right form' of support. He says struggling pupils 'clearly do' need support, that retained pupils look better in the first year, and he never names age as the cause of leaving early."
+      },
+      {
+        "id": "pte-l-2-08",
+        "type": "pte-l-mcsa",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "One explanation that's attracted a lot of attention is the so-called high-wage argument. The claim is that eighteenth-century Britain had unusually high wages relative to the cost of energy, because coal was cheap and plentiful. Now, if labour is expensive and fuel is cheap, it pays to invent machines that replace workers with coal-powered energy. In France or India, where labour was cheaper, the same machines simply wouldn't have been profitable, at least not at first. Critics have questioned the wage figures, it's true, and argue that British wages weren't as exceptional as claimed. But the core logic is worth holding on to, because it explains not just why the inventions appeared, but why they appeared in Britain rather than somewhere with an equally strong scientific culture.",
+            "audio": "pte/audio/cf4ba6cc3e2f8b989d7506f8e1fd2a90.mp3"
+          }
+        ],
+        "prompt": "According to the speaker, what is the main strength of the high-wage argument?",
+        "options": [
+          "It explains why mechanisation began in Britain rather than in places with an equally strong scientific culture.",
+          "It rests on wage data that historians now accept without question.",
+          "It shows that Britain's scientific culture was stronger than that of France or India.",
+          "It proves that machines could never have been profitable outside Britain."
+        ],
+        "answer": "It explains why mechanisation began in Britain rather than in places with an equally strong scientific culture.",
+        "explanation": "The speaker ends by saying the argument's value is that it explains why inventions appeared 'in Britain rather than somewhere with an equally strong scientific culture'. The wage figures are disputed, Britain's science is not claimed to be stronger, and machines were unprofitable elsewhere only 'at least not at first'."
+      },
+      {
+        "id": "pte-l-2-09",
+        "type": "pte-smw",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "For a long time the standard view of shared resources, fisheries, grazing land, forests, was that they were more or less doomed. Each user has an incentive to take a little bit more, and so the resource gets overused until it collapses. The only solutions, supposedly, were to privatise it or to hand control to the state. What Elinor Ostrom did was go out and actually look at real communities, from Swiss alpine pastures to irrigation systems in Nepal, that had managed shared resources successfully for centuries. And what they had in common were locally agreed rules, ways of monitoring one another, and penalties that increased for repeat offenders. In other words, the tragedy of the commons isn't inevitable. Neither the market nor the state is required, because communities can avoid it by governing themselves.",
+            "audio": "pte/audio/e0d2cd91679a69dd8a695b4c531d4776.mp3"
+          }
+        ],
+        "missing": "by governing themselves",
+        "options": [
+          "by governing themselves",
+          "by privatising the resource",
+          "through state ownership",
+          "by abandoning the land",
+          "by importing more food"
+        ],
+        "answer": "by governing themselves",
+        "explanation": "The talk rejects the idea that only privatisation or state control can save shared resources, and describes communities with local rules, mutual monitoring and penalties. 'Neither the market nor the state is required' rules out the privatisation and state options, so the ending must be self-governance.",
+        "beep": "pte/audio/beep.mp3"
+      },
+      {
+        "id": "pte-l-2-10",
+        "type": "pte-hiw",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Code-switching, where bilingual speakers move between two languages within a single conversation, was once seen as evidence that they hadn't fully mastered either. Research has largely overturned that view. Speakers tend to switch at grammatically predictable points, and they often do so deliberately, to signal solidarity, to quote someone, or to emphasise a particular point.",
+            "audio": "pte/audio/01da61864163b55b70609c7f546dcb58.mp3"
+          }
+        ],
+        "shown": "Code-switching, where bilingual speakers move between two languages within a simple conversation, was once seen as evidence that they hadn't fully managed either. Research has lately overturned that view. Speakers tend to switch at grammatically preferable points, and they often do so desperately, to signal similarity, to quote someone, or to emphasise a particular point.",
+        "explanation": "The speaker says: single (shown 'simple'), mastered ('managed'), largely ('lately'), predictable ('preferable'), deliberately ('desperately') and solidarity ('similarity'). Each shown word fits the grammar but sounds different from what is said."
+      },
+      {
+        "id": "pte-l-2-11",
+        "type": "pte-hiw",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "After the Black Death swept through Europe in the mid-fourteenth century, roughly a third of the population had died. With far fewer labourers available, surviving workers could demand higher wages, and many landlords found it increasingly difficult to keep tenants tied to their estates. Governments responded with laws capping wages, but these proved almost impossible to enforce.",
+            "audio": "pte/audio/100bf8da1a83a7a3b3417c49057c926a.mp3"
+          }
+        ],
+        "shown": "After the Black Death spread through Europe in the mid-fourteenth century, roughly a quarter of the population had died. With far fewer labourers available, surviving workers could command higher wages, and many landlords found it increasingly difficult to keep servants tied to their estates. Governments responded with laws capping wages, but these proved almost impossible to endorse.",
+        "explanation": "The speaker says: swept (shown 'spread'), third ('quarter'), demand ('command'), tenants ('servants') and enforce ('endorse'). All shown words are plausible in context, so only careful listening identifies them."
+      },
+      {
+        "id": "pte-l-2-12",
+        "type": "pte-wfd",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Participants who slept after learning recalled significantly more of the word pairs.",
+            "audio": "pte/audio/8d68966c3be112ff3eef9e61e06b7424.mp3"
+          }
+        ],
+        "sentence": "Participants who slept after learning recalled significantly more of the word pairs.",
+        "explanation": "Psychology (sleep and memory). Watch the plural 'pairs' and the linked 'slept after', where the final t of 'slept' blends into 'after'; 'significantly' must be spelled in full."
+      },
+      {
+        "id": "pte-l-2-13",
+        "type": "pte-wfd",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "The university's admissions criteria have changed considerably over the past two decades.",
+            "audio": "pte/audio/bca8d09aa2c188d3ff4d560b93eec424.mp3"
+          }
+        ],
+        "sentence": "The university's admissions criteria have changed considerably over the past two decades.",
+        "explanation": "Education. Note the possessive 'university's', the plural 'criteria' (not 'criterion'), and 'considerably' with -ably; 'past two decades' is plural."
+      },
+      {
+        "id": "pte-l-2-14",
+        "type": "pte-wfd",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Rising rents in inner suburbs have pushed many key workers towards the city's outskirts.",
+            "audio": "pte/audio/2363501f3d5dcc167c9f1ba2fda7a576.mp3"
+          }
+        ],
+        "sentence": "Rising rents in inner suburbs have pushed many key workers towards the city's outskirts.",
+        "explanation": "Urban studies. Several plurals run together ('rents', 'suburbs', 'workers', 'outskirts'), and 'city's' is possessive; 'towards' takes the British -s."
+      }
+    ]
+  },
+  {
+    "id": "pte-l-3",
+    "title": "PTE Listening test 3",
+    "exam": "pte",
+    "items": [
+      {
+        "id": "pte-l-3-01",
+        "type": "pte-l-mcma",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Right, so today I want to pick up on something that, frankly, unsettles a lot of people when they first hear about it, and that's what we call open-label placebo. Now, the traditional assumption, and you'll find it in pretty much every textbook, is that a placebo only works if the patient is deceived, if they genuinely believe they're taking an active drug. But over the last fifteen years or so, a series of trials has challenged that. Patients with, say, irritable bowel syndrome or chronic lower back pain were handed pills and told, quite openly, these contain no active ingredient. And a surprising proportion of them still reported meaningful relief. Not cured, I should stress, but relief. So what's going on? Well, one explanation is conditioning: the body has learned, over a lifetime, to associate the ritual of taking a tablet with feeling better. Another is expectation, though it's a subtler kind. Patients weren't expecting a drug effect; they'd been told that the placebo response itself might help. Now, what's interesting here is that the benefits showed up mainly in self-reported symptoms, things like pain and fatigue, rather than in objective measures. Tumours don't shrink. Blood tests don't change. And that matters, because it tells us where open-label placebo might, ethically, have a role: as a complement to treatment for conditions where the experience of symptoms is the main burden, not as a replacement for, er, for medicine that actually acts on the underlying disease.",
+            "audio": "pte/audio/f494fe0c1e2be001d48d404a1e8a79ec.mp3"
+          }
+        ],
+        "prompt": "According to the lecturer, which of the following are true of open-label placebo trials?",
+        "options": [
+          "Patients reported improvement even though they knew the pills were inactive.",
+          "The trials showed that deceiving patients makes a placebo less effective.",
+          "The improvements were largely confined to symptoms that patients report themselves.",
+          "Objective measures such as blood tests improved alongside the symptoms.",
+          "Conditioning from a lifetime of taking medicine may partly explain the effect.",
+          "Open-label placebo could replace conventional drugs for chronic pain.",
+          "Most textbooks now accept that patients need not be deceived."
+        ],
+        "answers": [
+          "Patients reported improvement even though they knew the pills were inactive.",
+          "The improvements were largely confined to symptoms that patients report themselves.",
+          "Conditioning from a lifetime of taking medicine may partly explain the effect."
+        ],
+        "explanation": "Patients were told 'quite openly' the pills had no active ingredient yet reported relief; benefits appeared 'mainly in self-reported symptoms'; and conditioning is offered as one explanation. Blood tests 'don't change', the role is 'a complement… not a replacement', the textbooks still hold the traditional view, and no comparison with deception was reported."
+      },
+      {
+        "id": "pte-l-3-02",
+        "type": "pte-l-mcma",
+        "cast": {
+          "Interviewer": "male",
+          "Architect": "female"
+        },
+        "script": [
+          {
+            "speaker": "Interviewer",
+            "text": "You've spent most of your career converting old industrial buildings rather than designing new ones. Why is that?",
+            "audio": "pte/audio/aba148ec4561167ab8eb0c37f71542d9.mp3"
+          },
+          {
+            "speaker": "Architect",
+            "text": "Well, partly it's the carbon argument, which people are only really starting to grasp now. When you demolish a building and put up a new one, a huge share of its lifetime emissions are spent before anyone even moves in: in the concrete, the steel, the transport. We call that embodied carbon. Keeping the structure means you keep most of that, um, that investment. But honestly, if you'd asked me twenty years ago, I'd have given you a completely different answer. I'd have said it was about character. The brickwork, the big windows, the sense of history.",
+            "audio": "pte/audio/8be7fc767459bc5f8e869485c91b57d0.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "And that's no longer the point?",
+            "audio": "pte/audio/64491f313acc109dab3890c7d8dcf96e.mp3"
+          },
+          {
+            "speaker": "Architect",
+            "text": "It's still part of it, but I think it can be a trap, actually. Some developers keep the façade, gut everything behind it, and call it heritage. That's not reuse, that's scenery. The real difficulty is that these buildings weren't designed for people. A warehouse floor is very deep, so daylight never reaches the middle, and the floors were built for heavy loads but not for, you know, modern fire regulations or insulation standards. So most of the design work is invisible: cutting light wells through the centre, upgrading the envelope without destroying whatever made the building worth saving.",
+            "audio": "pte/audio/68a02fa496cee4c07c2e11508f5aedb1.mp3"
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "Is it cheaper, though?",
+            "audio": "pte/audio/1a3ad127e36e2f7b1abdbc4b4467d4f8.mp3"
+          },
+          {
+            "speaker": "Architect",
+            "text": "Not always. People assume it is. Sometimes the surveys turn up problems that make it more expensive than starting again. The case for it is really environmental, not financial.",
+            "audio": "pte/audio/275c76a1b9254d7d07d0456068156629.mp3"
+          }
+        ],
+        "prompt": "Which of the following points does the architect make?",
+        "options": [
+          "Converting industrial buildings is generally cheaper than rebuilding.",
+          "A large proportion of a new building's emissions occur before it is occupied.",
+          "Her main motivation has always been the historic character of old buildings.",
+          "Retaining only a building's façade does not count as genuine reuse.",
+          "Old industrial floors are too weak to meet modern standards.",
+          "Deep warehouse floors make it difficult to bring daylight into the interior.",
+          "Developers are now legally required to preserve heritage façades."
+        ],
+        "answers": [
+          "A large proportion of a new building's emissions occur before it is occupied.",
+          "Retaining only a building's façade does not count as genuine reuse.",
+          "Deep warehouse floors make it difficult to bring daylight into the interior."
+        ],
+        "explanation": "She says a huge share of lifetime emissions are spent 'before anyone even moves in', that keeping a façade and gutting the rest is 'not reuse, that's scenery', and that daylight 'never reaches the middle' of deep floors. Character was her answer 'twenty years ago', it is 'not always' cheaper, the floors were built for heavy loads (the problem is fire and insulation, not strength), and no legal requirement is mentioned."
+      },
+      {
+        "id": "pte-l-3-03",
+        "type": "pte-l-fib",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "So, why does your phone battery hold less charge after a couple of years? The short answer is that every cycle of charging and discharging causes small, irreversible changes inside the cell. On the surface of the electrode, a thin layer forms. It's actually protective at first, but it keeps growing, and as it does, it traps lithium that would otherwise carry charge. Heat accelerates this process considerably, which is why leaving a device in a hot car is, well, about the worst thing you can do. Keeping a battery at a hundred per cent for long periods adds mechanical strain as well. That's why many manufacturers now deliberately stop charging at around eighty per cent overnight. It's a compromise between convenience and longevity.",
+            "audio": "pte/audio/6a75c287f3248f95c9ef7c12bbab3691.mp3"
+          }
+        ],
+        "transcript": "So, why does your phone battery hold less charge after a couple of years? The short answer is that every cycle of charging and discharging causes small, {1} changes inside the cell. On the surface of the {2}, a thin layer forms. It's actually protective at first, but it keeps growing, and as it does, it traps lithium that would otherwise carry charge. Heat {3} this process considerably, which is why leaving a device in a hot car is, well, about the worst thing you can do. Keeping a battery at a hundred per cent for long periods adds mechanical strain as well. That's why many manufacturers now {4} stop charging at around eighty per cent overnight. It's a {5} between convenience and {6}.",
+        "answers": {
+          "1": "irreversible",
+          "2": "electrode",
+          "3": "accelerates",
+          "4": "deliberately",
+          "5": "compromise",
+          "6": "longevity"
+        },
+        "explanation": "Each gap is the exact word spoken: irreversible (permanent changes), electrode (where the layer forms), accelerates (heat speeds degradation), deliberately (manufacturers choose to stop at 80%), compromise and longevity (the trade-off). Watch the spelling of 'irreversible' (-ible) and 'electrode'."
+      },
+      {
+        "id": "pte-l-3-04",
+        "type": "pte-l-fib",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "Now, the phrase filter bubble gets used a lot, but the empirical evidence is, if anything, rather mixed. Several large studies have found that people who get their news through social platforms actually encounter a more diverse range of sources than people who rely on a single newspaper. So the problem may not be exposure as such. What seems to matter more is engagement. People do see opposing views, but they scroll straight past them, or they share them only to mock them. In other words, the algorithm isn't necessarily hiding information from you. It's rewarding whatever content provokes the strongest reaction, and that tends to reinforce what people believed to begin with.",
+            "audio": "pte/audio/81ce20eb61c6eeb180e2e1281775fe0c.mp3"
+          }
+        ],
+        "transcript": "Now, the phrase filter bubble gets used a lot, but the {1} evidence is, if anything, rather mixed. Several large studies have found that people who get their news through social platforms actually encounter a more {2} range of sources than people who rely on a single newspaper. So the problem may not be exposure as such. What seems to matter more is {3}. People do see opposing views, but they scroll straight past them, or they share them only to mock them. In other words, the algorithm isn't {4} hiding information from you. It's rewarding whatever content provokes the strongest reaction, and that tends to {5} what people believed to begin with.",
+        "answers": {
+          "1": "empirical",
+          "2": "diverse",
+          "3": "engagement",
+          "4": "necessarily",
+          "5": "reinforce"
+        },
+        "explanation": "The missing words are empirical (evidence based on observation), diverse (a wider range of sources), engagement (how people interact with content), necessarily and reinforce. 'Necessarily' (one c, double s) and 'reinforce' are common spelling traps."
+      },
+      {
+        "id": "pte-l-3-05",
+        "type": "pte-hcs",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "If you go up to the observation deck of some very tall towers, you'll find, hanging right in the middle of the building, an enormous steel ball. Hundreds of tonnes of it. Visitors tend to assume it's there for safety in an earthquake, and, well, it does help a little, but that's not really its job. Its main purpose is comfort. Tall, slender buildings sway in strong wind, and although the structure is perfectly safe, the movement can make people on the upper floors feel seasick. The damper is tuned so that it swings at the same natural frequency as the building, but out of step with it. So when the tower leans one way, the mass is effectively pulling the other way, and it soaks up the energy of the motion. And the clever part is that you're not making the building stiffer, which would mean far more steel and concrete. You're simply cancelling out the movement that people would notice.",
+            "audio": "pte/audio/6558e162c0250e5bee092bcd7c75e802.mp3"
+          }
+        ],
+        "options": [
+          "Tall towers contain heavy steel dampers chiefly to protect them during earthquakes. The mass swings in time with the building, which increases its stiffness and prevents structural failure, although visitors on the observation decks sometimes feel uncomfortable when the damper moves in strong wind.",
+          "Large suspended masses in some tall buildings exist mainly to reduce wind-induced sway that would make upper-floor occupants uncomfortable. By swinging at the building's own frequency but out of step with it, the mass absorbs the energy of the movement, avoiding the need to make the structure much stiffer.",
+          "Because slender skyscrapers are structurally unsafe in strong winds, engineers add hundreds of tonnes of extra steel and concrete to their upper floors. This additional weight lowers the building's natural frequency, so that occupants no longer experience the seasickness that was common in early tall buildings.",
+          "Observation decks in tall buildings often display large steel balls that visitors find impressive. The speaker explains that these were originally installed as earthquake safety devices but are now kept mainly as tourist attractions, since modern towers are stiff enough not to sway noticeably in wind."
+        ],
+        "answer": "Large suspended masses in some tall buildings exist mainly to reduce wind-induced sway that would make upper-floor occupants uncomfortable. By swinging at the building's own frequency but out of step with it, the mass absorbs the energy of the movement, avoiding the need to make the structure much stiffer.",
+        "explanation": "The speaker says the damper's 'main purpose is comfort', it swings at the building's frequency 'but out of step', soaks up energy, and avoids making the building stiffer. The others make earthquakes the main purpose, claim the structure is unsafe, or invent a tourist-attraction role."
+      },
+      {
+        "id": "pte-l-3-06",
+        "type": "pte-hcs",
+        "cast": {
+          "Presenter": "female",
+          "Economist": "male"
+        },
+        "script": [
+          {
+            "speaker": "Presenter",
+            "text": "The four-day week trials have had a lot of coverage. What do the results actually show?",
+            "audio": "pte/audio/950f07b174c13495ee4810e9da1ec046.mp3"
+          },
+          {
+            "speaker": "Economist",
+            "text": "Well, the headline is that most of the companies that tried it kept it, and productivity, measured as output, mostly held steady. But I'd be careful about the interpretation. The firms that volunteered were, by and large, office-based and already fairly flexible. They're exactly the firms you'd expect to succeed. And a lot of the gain came not from people working harder, but from cutting things out: fewer meetings, shorter meetings, less, frankly, pointless email. So the real lesson might be that a lot of organisations waste a day a week anyway. Whether it would work in a hospital or a warehouse, where output is tied to hours on site, well, that's a completely open question.",
+            "audio": "pte/audio/6232d24c9fbd52882849d233b88bab01.mp3"
+          }
+        ],
+        "options": [
+          "The trials proved that a four-day week raises productivity in every sector, because staff work harder when they have a longer weekend. The economist believes hospitals and warehouses should adopt the model next, since their output depends heavily on how motivated employees feel.",
+          "The economist's main concern is that office workers send too many emails and attend too many meetings. He argues that companies should reduce internal communication before considering any change to working hours, as this is the only reliable way to improve productivity.",
+          "Although most firms in the trials kept the shorter week and maintained output, the economist cautions that participants were self-selected, flexible office businesses, and that gains came largely from eliminating wasted time such as meetings. It remains unclear whether the model would suit sectors where output depends on hours on site.",
+          "Most companies abandoned the four-day week after the trials because output fell, although office-based firms with flexible cultures performed slightly better. The economist suggests the trials were poorly designed overall, since participating firms were chosen at random rather than volunteering."
+        ],
+        "answer": "Although most firms in the trials kept the shorter week and maintained output, the economist cautions that participants were self-selected, flexible office businesses, and that gains came largely from eliminating wasted time such as meetings. It remains unclear whether the model would suit sectors where output depends on hours on site.",
+        "explanation": "The economist reports that most firms kept the policy with output 'mostly held steady', but warns the firms 'volunteered' and were office-based, gains came from 'cutting things out', and hospitals or warehouses remain 'a completely open question'. The other summaries overgeneralise, fixate on the minor email point, or reverse the findings."
+      },
+      {
+        "id": "pte-l-3-07",
+        "type": "pte-l-mcsa",
+        "cast": {
+          "Lecturer": "male"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "When a painting comes into the conservation studio looking dull and yellow, the cause is very often the varnish, not the paint itself. Varnish was applied to protect the surface and to, er, saturate the colours, but natural resins discolour as they age. And removing it can be spectacular. Suddenly a grey sky turns blue again. The trouble is that we can't always be sure what the artist intended. Some painters mixed varnish into their final glazes, so if you clean too far, you're stripping away part of the original work. That's why the debate in the profession is no longer really about whether to clean, but about where to stop.",
+            "audio": "pte/audio/e11b6c40269d08d407560b812fee1888.mp3"
+          }
+        ],
+        "prompt": "What is the speaker's main point?",
+        "options": [
+          "Conservators now agree that old varnish should never be removed from paintings.",
+          "The central question in conservation is how far to clean, since some varnish may belong to the original work.",
+          "Yellowed varnish is the most common cause of damage to a painting's paint layer.",
+          "Artists deliberately used discoloured varnish to make their skies appear grey."
+        ],
+        "answer": "The central question in conservation is how far to clean, since some varnish may belong to the original work.",
+        "explanation": "The talk ends: the debate is 'no longer really about whether to clean, but about where to stop', because some painters mixed varnish into their glazes. Cleaning still happens, the varnish dulls rather than damages the paint, and the grey sky resulted from ageing, not intention."
+      },
+      {
+        "id": "pte-l-3-08",
+        "type": "pte-l-mcsa",
+        "cast": {
+          "Student": "male",
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Student",
+            "text": "I read that self-healing concrete could make repairs to bridges unnecessary. Is that realistic?",
+            "audio": "pte/audio/dfe7b90314614c946cb0c25d2868ad8c.mp3"
+          },
+          {
+            "speaker": "Lecturer",
+            "text": "Hmm, I'd put it rather more modestly. The idea is that you mix dormant bacteria into the concrete along with a food source. When a crack lets water in, the bacteria become active and produce limestone, which seals the gap. And it does work, but only on fine cracks, under about a millimetre. Now, that still matters a great deal, because it's those tiny cracks that let water reach the steel reinforcement and start corrosion. So the real value isn't replacing repairs. It's delaying the point at which major repairs become necessary.",
+            "audio": "pte/audio/1adf853ef46803f356dbe282fecb27d9.mp3"
+          }
+        ],
+        "prompt": "According to the lecturer, what is the main benefit of self-healing concrete?",
+        "options": [
+          "It removes the need for steel reinforcement in bridges.",
+          "It can seal large structural cracks caused by heavy loads.",
+          "It slows deterioration by sealing small cracks before water reaches the steel.",
+          "It makes routine bridge repairs completely unnecessary."
+        ],
+        "answer": "It slows deterioration by sealing small cracks before water reaches the steel.",
+        "explanation": "The lecturer says it works 'only on fine cracks' but these are what let water reach the reinforcement, so its value is 'delaying the point at which major repairs become necessary'. She explicitly rejects the student's claim that repairs become unnecessary, and steel is still present."
+      },
+      {
+        "id": "pte-l-3-09",
+        "type": "pte-smw",
+        "cast": {
+          "Lecturer": "female"
+        },
+        "script": [
+          {
+            "speaker": "Lecturer",
+            "text": "There's a widespread belief in business that the first company into a new market enjoys a decisive advantage. And it's easy to see why. Think of the brands that became the everyday name for the product itself. But when researchers looked systematically at whole markets, including the firms that entered first and then quietly disappeared, the picture changed. Many pioneers failed precisely because they had to educate customers, build supply chains from scratch, and make expensive mistakes that later entrants could simply observe and avoid. The companies that ended up dominating were frequently the second or third to arrive, which suggests that the real advantage often belongs to the fast follower.",
+            "audio": "pte/audio/0b90e41b6c828b32cda4fcceda16311a.mp3"
+          }
+        ],
+        "missing": "the fast follower",
+        "options": [
+          "the original inventor",
+          "the fast follower",
+          "the first entrant",
+          "the largest investor",
+          "the boldest pioneer"
+        ],
+        "answer": "the fast follower",
+        "explanation": "The argument is that pioneers bear the costs while later entrants learn from their mistakes and come to dominate, so the advantage goes to the company that follows quickly. 'The first entrant' and 'the boldest pioneer' restate the belief being challenged; investment size and invention are never discussed.",
+        "beep": "pte/audio/beep.mp3"
+      },
+      {
+        "id": "pte-l-3-10",
+        "type": "pte-hiw",
+        "cast": {
+          "Presenter": "male"
+        },
+        "script": [
+          {
+            "speaker": "Presenter",
+            "text": "Podcast advertising works differently from most media. Because listeners often feel a personal connection with the host, an advert read by that host can be remarkably persuasive. Advertisers have noticed, and spending has grown rapidly over the past decade. The difficulty is measurement. Unlike online banners, audio rarely produces a click, so companies rely on discount codes and listener surveys to estimate what they are actually getting for their money.",
+            "audio": "pte/audio/97c6836029a3af80dedf5328e7f616e7.mp3"
+          }
+        ],
+        "shown": "Podcast advertising works differently from most media. Because listeners often feel a professional connection with the host, an advert read by that host can be reasonably persuasive. Advertisers have noticed, and spending has grown steadily over the past decade. The difficulty is management. Unlike online banners, audio never produces a click, so companies rely on discount codes and listener services to estimate what they are actually getting for their money.",
+        "explanation": "Said vs shown: personal/professional, remarkably/reasonably, rapidly/steadily, measurement/management, rarely/never, surveys/services. Each shown word fits the sentence on paper, so only careful listening catches the change."
+      },
+      {
+        "id": "pte-l-3-11",
+        "type": "pte-hiw",
+        "cast": {
+          "Speaker": "female"
+        },
+        "script": [
+          {
+            "speaker": "Speaker",
+            "text": "Telemedicine was once seen as a convenience for busy city professionals, but its greatest impact has arguably been in remote communities. Patients who previously travelled several hours to see a specialist can now consult one from a local clinic. However, video appointments have limits. A doctor cannot examine a patient physically, and poor internet connections in rural areas can make the experience frustrating for everyone involved.",
+            "audio": "pte/audio/2b3c3da46f0ba1831a5910a5b0632613.mp3"
+          }
+        ],
+        "shown": "Telemedicine was once seen as a luxury for busy city professionals, but its earliest impact has arguably been in coastal communities. Patients who previously travelled several hours to see a surgeon can now consult one from a local clinic. However, video appointments have limits. A doctor cannot examine a patient thoroughly, and poor internet connections in rural areas can make the experience exhausting for everyone involved.",
+        "explanation": "Said vs shown: convenience/luxury, greatest/earliest, remote/coastal, specialist/surgeon, physically/thoroughly, frustrating/exhausting. All the shown words are plausible in context, which is why the swap must be heard rather than reasoned out."
+      },
+      {
+        "id": "pte-l-3-12",
+        "type": "pte-wfd",
+        "cast": {
+          "Speaker": "male"
+        },
+        "script": [
+          {
+            "speaker": "Speaker",
+            "text": "Many modern libraries are designed as social spaces rather than quiet reading rooms.",
+            "audio": "pte/audio/f92cd1d7946201027e1c33408a559457.mp3"
+          }
+        ],
+        "sentence": "Many modern libraries are designed as social spaces rather than quiet reading rooms.",
+        "explanation": "Listen for the plurals 'libraries', 'spaces' and 'rooms', and the linked phrase 'designed as'. 13 words."
+      },
+      {
+        "id": "pte-l-3-13",
+        "type": "pte-wfd",
+        "cast": {
+          "Speaker": "female"
+        },
+        "script": [
+          {
+            "speaker": "Speaker",
+            "text": "Quantum computers remain highly sensitive to fluctuations in temperature and electromagnetic interference.",
+            "audio": "pte/audio/8f53ca5b91bbd2e5419c4e299f5b95fc.mp3"
+          }
+        ],
+        "sentence": "Quantum computers remain highly sensitive to fluctuations in temperature and electromagnetic interference.",
+        "explanation": "Tricky spellings: 'fluctuations', 'electromagnetic', 'interference'; 'computers' is plural. 12 words."
+      },
+      {
+        "id": "pte-l-3-14",
+        "type": "pte-wfd",
+        "cast": {
+          "Speaker": "male"
+        },
+        "script": [
+          {
+            "speaker": "Speaker",
+            "text": "The exhibition explores how photographers have documented rapid urban change since the nineteenth century.",
+            "audio": "pte/audio/c79ea05efe502525ac5ec7b8ba57f169.mp3"
+          }
+        ],
+        "sentence": "The exhibition explores how photographers have documented rapid urban change since the nineteenth century.",
+        "explanation": "Note the plural 'photographers', the past participle 'documented', and the spelling of 'nineteenth' (with 'e' before 'nth'). 14 words."
+      }
+    ]
+  }
+]

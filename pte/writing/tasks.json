@@ -1,0 +1,383 @@
+{
+  "swt": [
+    {
+      "id": "pte-swt-1",
+      "title": "Peatlands as Carbon Stores",
+      "text": "Peatlands cover barely three per cent of the Earth's land surface, yet they hold roughly twice as much carbon as all the world's forests combined. This disproportionate capacity arises from waterlogging: because saturated soils are starved of oxygen, the microbes that would ordinarily break down dead mosses and sedges work extremely slowly, so plant matter accumulates as peat over thousands of years. A healthy bog may add only a millimetre of depth annually, but across millennia this modest rate has locked away vast reserves. The same mechanism, however, makes these ecosystems acutely vulnerable. When peatlands are drained for agriculture, forestry or fuel extraction, oxygen penetrates the exposed layers and decomposition accelerates sharply, converting a long-term sink into a persistent source of carbon dioxide. Drained peat also becomes highly flammable; fires in Indonesian peat swamps during drought years have, on occasion, released emissions comparable to the annual output of entire industrialised nations, while blanketing neighbouring countries in hazardous smoke. Restoration is technically straightforward in principle, since blocking drainage ditches allows the water table to rise again, and pilot schemes in the Scottish Flow Country and parts of northern Germany have shown that emissions can fall within a few years. Yet recovery of the full ecological function, including the return of Sphagnum mosses, can take decades, and landowners often require compensation for income lost when fields are rewetted. Some ecologists therefore argue that protecting intact peatlands should take precedence over expensive repair, because preventing damage is far cheaper than reversing it.",
+      "keyPoints": [
+        "Peatlands store a disproportionately large amount of carbon relative to their small area because waterlogging slows decomposition",
+        "Draining them speeds up decomposition and fire risk, turning them from carbon sinks into major emission sources",
+        "Rewetting can cut emissions fairly quickly, but full recovery is slow and costly for landowners",
+        "Protecting intact peatlands is therefore more cost-effective than restoring damaged ones"
+      ],
+      "modelAnswer": "Although peatlands occupy a tiny fraction of land, waterlogged conditions that slow decay allow them to store more carbon than all forests, yet drainage turns them into emission sources and fire hazards, and because rewetting brings slow and costly recovery, protecting undamaged bogs is preferable to repairing them.",
+      "explanation": "The summary captures the main idea (huge carbon storage explained by slow decomposition), the key threat (drainage reverses this), the limits of restoration and the writer's conclusion, all in one complex sentence of 48 words. Peripheral details such as the millimetre-per-year growth rate, Indonesian smoke and the specific Scottish and German sites are rightly omitted."
+    },
+    {
+      "id": "pte-swt-2",
+      "title": "Minimum Wages and Employer Power",
+      "text": "For much of the twentieth century, the dominant view among economists was that raising the minimum wage inevitably destroys jobs. The reasoning followed from a simple competitive model: if labour becomes more expensive, firms will hire fewer workers, and those with the least experience will be the first to be priced out of the market. This consensus began to fracture in the 1990s, when a series of empirical studies compared neighbouring regions in which only one side had increased its wage floor and found little or no reduction in employment. One influential explanation for these findings is monopsony, a situation in which a small number of employers dominate a local labour market. Where workers have few alternative employers, perhaps because they live in a small town or cannot afford long commutes, firms can pay below the value of what each employee produces without losing staff. In such conditions, a moderate minimum wage may actually raise employment, since higher pay attracts people who were previously unwilling to work at the prevailing rate and reduces costly staff turnover. Researchers caution, nevertheless, that this effect has limits. A wage floor set far above local productivity, particularly in poorer regions with low living costs, is still likely to reduce hiring or encourage automation. Debates have also been complicated by measurement problems, as some studies rely on payroll surveys while others use tax records, and the two sources do not always agree. The emerging view is therefore conditional: the employment impact depends on how concentrated employers are and how high the floor is set relative to typical local wages.",
+      "keyPoints": [
+        "The traditional view held that minimum wage increases always reduce employment",
+        "Studies since the 1990s found little job loss, explained by monopsony power of dominant local employers",
+        "Under monopsony a moderate minimum wage can even raise employment, but very high floors still cost jobs",
+        "The modern consensus is conditional on employer concentration and the level of the wage floor"
+      ],
+      "modelAnswer": "Whereas economists once assumed that minimum wages always cut jobs, evidence since the 1990s suggests that where a few employers dominate local labour markets, a moderate wage floor can preserve or even increase employment, although excessively high floors still reduce hiring, so the effect depends on market concentration and the level chosen.",
+      "explanation": "This one-sentence summary moves from the old consensus to the new evidence, its monopsony explanation, the important limit, and the conditional conclusion. Minor details such as the data-source disagreement and turnover costs are left out because they are supporting rather than central."
+    },
+    {
+      "id": "pte-swt-3",
+      "title": "Print and the Rise of Vernacular Languages",
+      "text": "When movable-type printing spread across Europe in the second half of the fifteenth century, most scholarly and religious writing was still produced in Latin, a language shared by educated elites from Lisbon to Kraków. Early printers, unsurprisingly, concentrated on Latin titles, because these could be sold to an international readership and the market for them was already established. Within a few decades, however, the economics of the trade began to favour local languages. Printing demanded large runs to recover the cost of setting type, and once the relatively small Latin-reading public had been saturated, publishers turned to the far larger audience who could read only their mother tongue. Almanacs, devotional pamphlets, ballads and practical manuals on subjects such as surgery and accounting poured from the presses in German, French, English and Italian. This shift had consequences that went beyond commerce. Because printers needed a single form of each language that would be understood across a wide territory, they tended to choose one regional dialect, often that of a capital or major trading city, and to fix its spelling and grammar. Over time, these printed standards acquired prestige, while competing dialects came to be regarded as provincial or incorrect. Some historians have gone further, arguing that the shared reading of vernacular print helped people imagine themselves as members of a nation rather than of a parish or a realm defined by a monarch. Others regard this claim as overstated, noting that literacy rates remained low for centuries and that oral culture continued to shape most people's sense of belonging.",
+      "keyPoints": [
+        "Early printing initially favoured Latin, but commercial pressure soon shifted production to vernacular languages",
+        "Printers standardised one dialect per language, which gained prestige over others",
+        "Some historians link vernacular print to the emergence of national identity, though others think this is overstated given low literacy"
+      ],
+      "modelAnswer": "After an initial focus on Latin, the commercial need for larger markets pushed early printers towards vernacular languages, which led them to standardise particular dialects that then gained prestige, while some historians, though not all, believe that shared vernacular reading also fostered a sense of national identity.",
+      "explanation": "The model answer synthesises the economic cause, the standardising effect and the contested claim about national identity, preserving the writer's hedging ('though not all'). Lists of genres and place names are peripheral and correctly omitted."
+    },
+    {
+      "id": "pte-swt-4",
+      "title": "Social Prescribing in Primary Care",
+      "text": "A considerable proportion of the patients who visit family doctors present with problems that are not, strictly speaking, medical. Loneliness, debt, poor housing and unemployment frequently lie behind complaints such as persistent fatigue, low mood or recurrent headaches, and conventional treatment, typically a prescription, does little to address these underlying causes. Social prescribing has emerged as one response to this mismatch. Under such schemes, a general practitioner refers the patient to a link worker, who spends time identifying what matters to that individual and then connects them with community resources, which might include walking groups, gardening projects, debt advice services or volunteering opportunities. Advocates claim that the approach reduces repeat appointments, relieves pressure on overstretched clinics and improves wellbeing in ways that medication cannot. Several evaluations have reported encouraging outcomes, including fewer emergency admissions and higher self-reported quality of life among participants. However, the evidence base remains weaker than enthusiasm for the model might suggest. Many studies have involved small samples, lacked control groups or relied on participants who chose to take part, who may already have been more motivated to improve their circumstances. There is also a structural concern: social prescribing depends on a functioning network of voluntary organisations, many of which have themselves suffered funding cuts, so referring patients to activities that are oversubscribed or that have closed altogether achieves little. Researchers therefore recommend more rigorous trials, alongside sustained investment in the community sector, before the approach is expanded further or presented as a substitute for adequately resourced health and social services.",
+      "keyPoints": [
+        "Many primary-care patients have non-medical problems that prescriptions cannot solve",
+        "Social prescribing links them via link workers to community activities and services, with some promising results",
+        "The evidence is methodologically weak and the model depends on an underfunded voluntary sector",
+        "More rigorous research and investment are needed before expansion"
+      ],
+      "modelAnswer": "Social prescribing, which connects patients whose ill health stems from social problems with community support, has shown promising results, but because the supporting studies are methodologically weak and the scheme relies on an underfunded voluntary sector, researchers urge rigorous trials and investment before it is expanded.",
+      "explanation": "The summary covers the problem, the solution, its promise and the two main reservations, ending with the recommendation. Examples like gardening projects and specific symptoms are peripheral."
+    },
+    {
+      "id": "pte-swt-5",
+      "title": "Recycling Lithium-ion Batteries",
+      "text": "The rapid adoption of electric vehicles has created an obvious environmental benefit in reducing tailpipe emissions, but it has also generated a less visible challenge: what to do with millions of lithium-ion batteries when they reach the end of their useful life. A typical car battery retains around seventy to eighty per cent of its original capacity when it is no longer suitable for driving, and one proposed solution is to give these packs a second life as stationary storage for solar or wind farms, where weight and energy density matter far less. Eventually, though, every battery will need to be recycled, and here the technology remains immature. The two established methods each have drawbacks. Pyrometallurgy, which involves smelting the cells at high temperatures, is robust and can handle mixed inputs, yet it consumes large amounts of energy and loses much of the lithium in slag. Hydrometallurgy dissolves the materials in acids and recovers a greater share of valuable metals such as cobalt and nickel, but it produces chemical waste that must be treated carefully. A third approach, known as direct recycling, aims to refurbish the cathode material without breaking it down into its constituent elements, potentially saving both energy and cost; however, it works only when batteries of the same chemistry are processed together, which is difficult because manufacturers use a wide and constantly changing range of designs. Analysts argue that standardised labelling and designs that allow easier disassembly would make all three methods more viable, and some governments have begun to require minimum recycled content in new batteries.",
+      "keyPoints": [
+        "Electric vehicles create a growing problem of end-of-life lithium-ion batteries",
+        "Second-life use in stationary storage can delay but not avoid recycling",
+        "Current recycling methods each involve trade-offs in energy use, recovery rates or waste, and direct recycling requires uniform chemistry",
+        "Standardised design and labelling, plus regulation, would make recycling more viable"
+      ],
+      "modelAnswer": "The spread of electric vehicles is creating a mounting volume of spent batteries which, even after second-life use in energy storage, must be recycled using methods that all involve trade-offs in energy, recovery or waste, so standardised designs and labelling, supported by regulation, are seen as essential to improving the process.",
+      "explanation": "The model answer connects the problem, the temporary solution, the limitations of current recycling and the proposed remedy. Technical details about specific metals and slag are subordinate and omitted."
+    },
+    {
+      "id": "pte-swt-6",
+      "title": "The Paradox of Choice",
+      "text": "It seems intuitive that people benefit from having more options: a wider selection should make it more likely that each individual finds something that suits their preferences exactly. Classical economic theory makes precisely this assumption, treating additional choice as either beneficial or, at worst, harmless. A body of psychological research, however, has challenged this view. In one widely cited field experiment, shoppers who encountered a tasting stand displaying a large assortment of jams were more likely to stop and sample than those who saw a small assortment, but they were considerably less likely to make a purchase. Researchers proposed that extensive choice can produce a form of paralysis, as the effort of comparing many alternatives becomes burdensome, and that even when a decision is made, people feel less satisfied because they are more aware of the attractive options they rejected. This idea, often labelled choice overload, has been applied to areas ranging from pension schemes, where a larger menu of funds has been associated with lower enrolment, to online dating. More recent meta-analyses have nonetheless complicated the picture. Taken together, studies show that the average effect of large assortments is close to zero, and that overload appears only under particular conditions: when options are difficult to compare, when people lack clear preferences, or when the decision feels consequential. Where choices are well organised or consumers already know what they want, abundance causes no harm and may help. The practical lesson, therefore, is not that choice should be restricted, but that it should be structured so that it remains manageable.",
+      "keyPoints": [
+        "Economic theory assumes more choice is always beneficial",
+        "Psychological research suggested that extensive choice can cause decision paralysis and lower satisfaction (choice overload)",
+        "Meta-analyses show the effect is not universal and appears only under specific conditions",
+        "The lesson is to structure choice rather than restrict it"
+      ],
+      "modelAnswer": "While classical economics holds that more options are always beneficial, research on choice overload suggests that abundant choice can deter decisions and reduce satisfaction, although later meta-analyses indicate that this happens only when options are hard to compare or preferences are unclear, implying that choice should be structured rather than restricted.",
+      "explanation": "This sentence moves logically from the traditional assumption to the challenge, the qualification and the practical lesson. The jam experiment and the pension and dating examples are illustrations, not main ideas."
+    },
+    {
+      "id": "pte-swt-7",
+      "title": "Why Languages Disappear",
+      "text": "Of the roughly seven thousand languages spoken today, linguists estimate that as many as half may no longer be spoken by the end of this century. Popular accounts sometimes imply that languages die because their speakers die, and in a few historical cases, epidemics or violence did indeed eliminate entire communities. Far more commonly, however, a language disappears while its speakers survive, through a gradual process known as language shift. Parents who believe that a dominant national or global language offers their children better access to education, employment and social mobility may stop using the ancestral language at home, sometimes encouraged by schools that once actively punished pupils for speaking it. Within two or three generations, the older language may be used only by the elderly and in limited settings such as religious ceremonies, after which it ceases to be transmitted at all. The loss matters for reasons that extend beyond sentiment. Each language encodes distinctive ways of classifying the natural world, and some contain detailed ecological knowledge, such as names for medicinal plants or the seasonal behaviour of fish, which is rarely recorded elsewhere. For linguists, moreover, rare grammatical structures test theories about what human languages can and cannot do. Revitalisation efforts have had mixed results. Hebrew, which was revived as an everyday spoken language, is often cited as a success, as are immersion preschools for Māori and Hawaiian, yet such projects require sustained institutional support and, crucially, a community that genuinely wishes to use the language in daily life rather than merely preserving it in archives.",
+      "keyPoints": [
+        "Many languages are endangered, mostly through language shift rather than the death of speakers",
+        "Shift occurs when parents and institutions favour a dominant language for socio-economic reasons, breaking intergenerational transmission",
+        "Language loss destroys unique knowledge and data valuable to science",
+        "Revitalisation can succeed but needs institutional support and genuine community commitment"
+      ],
+      "modelAnswer": "Most endangered languages vanish not because their speakers die but because families and institutions abandon them for dominant languages, which erodes unique cultural, ecological and linguistic knowledge, and although revival is possible, it succeeds only with sustained institutional backing and a community willing to use the language daily.",
+      "explanation": "The summary identifies the cause (language shift), the consequence (loss of knowledge) and the condition for successful revitalisation. Statistics and specific examples like Hebrew and Māori support the argument but are not essential."
+    },
+    {
+      "id": "pte-swt-8",
+      "title": "Horizontal Gene Transfer in Bacteria",
+      "text": "In most animals and plants, genetic information is passed vertically, from parents to offspring, and evolutionary change accumulates slowly across generations. Bacteria, by contrast, routinely acquire genes from organisms that are not their ancestors, a phenomenon known as horizontal gene transfer. This can occur in several ways. In transformation, a cell takes up fragments of DNA released into its surroundings when other bacteria die and break apart. In transduction, viruses that infect bacteria accidentally package a piece of their host's genome and deliver it to the next cell they invade. In conjugation, perhaps the most significant route, two cells form a temporary physical connection through which a small circular DNA molecule called a plasmid is copied and transferred. Because plasmids frequently carry genes that confer resistance to antibiotics, conjugation allows resistance to spread not only within a single species but between entirely unrelated ones, sometimes within hours. Hospitals, farms that use antibiotics to promote animal growth, and wastewater treatment plants, where bacteria from many sources mix at high density, are considered particular hotspots. The discovery of widespread horizontal transfer has also forced biologists to reconsider the traditional image of evolution as a branching tree, since the movement of genes between branches makes the history of microbial life look more like a web. Some researchers see a possible advantage in this flexibility, investigating whether engineered viruses or plasmids could deliver genes that restore drug sensitivity, but such approaches remain experimental and raise questions about unintended ecological consequences.",
+      "keyPoints": [
+        "Unlike vertical inheritance, bacteria acquire genes horizontally through transformation, transduction and conjugation",
+        "Conjugation via plasmids spreads antibiotic resistance rapidly, even between species, especially in hotspots such as hospitals and farms",
+        "Horizontal transfer challenges the tree model of evolution, suggesting a web",
+        "It might be exploited to restore drug sensitivity, but this is experimental and risky"
+      ],
+      "modelAnswer": "Bacteria can acquire genes from unrelated organisms through horizontal transfer, which enables antibiotic resistance to spread rapidly between species and challenges the tree-like model of evolution, whereas attempts to harness the same mechanism to reverse resistance remain experimental and carry ecological risks.",
+      "explanation": "The model answer combines the mechanism, its most serious consequence, its theoretical implication and the tentative application in one sentence. The detailed description of each transfer route is peripheral at this level of summary."
+    }
+  ],
+  "essay": [
+    {
+      "id": "pte-essay-1",
+      "title": "Free University Education",
+      "prompt": "Some people believe that university education should be free for all students, funded entirely by the government. Others argue that students should pay at least part of the cost themselves. Discuss both views and give your own opinion, supporting it with reasons and examples from your own experience or observation.",
+      "keyPoints": [
+        "Clear position stated in the introduction",
+        "Arguments for free education: equal opportunity, wider social benefits, a skilled workforce",
+        "Arguments for contributions: fairness to non-graduates, sustainable funding, student commitment",
+        "Specific examples (e.g. countries, income-linked repayment schemes)",
+        "Conclusion that restates a balanced or nuanced position"
+      ],
+      "modelAnswer": "Whether higher education should be financed entirely by the state or partly by students themselves is a question that touches on fairness, economic efficiency and social mobility. Although free tuition is an attractive ideal, I believe that a modest, income-contingent contribution from graduates is the more equitable and sustainable model.\n\nThose who favour free tuition argue that education is a public good. Graduates become doctors, engineers and teachers whose skills benefit society as a whole, so it seems reasonable that society should pay. Moreover, fees can deter talented young people from low-income families, who may be reluctant to accumulate debt. Germany, which abolished tuition fees, is often cited as evidence that a free system can coexist with high-quality universities.\n\nNevertheless, a fully state-funded system raises its own problems of fairness. Taxpayers who never attend university, many of whom earn modest wages, would be subsidising people who will, on average, earn considerably more over their lifetimes. In addition, when budgets are tight, governments that bear the entire cost tend to cap student numbers or allow teaching quality to decline, which ultimately restricts access rather than widening it.\n\nA balanced solution is a system in which graduates repay a proportion of their fees only once their income exceeds a certain threshold. In my own experience, friends who studied under such a scheme were not discouraged from enrolling, because repayments were linked to what they could afford rather than to the size of the debt.\n\nIn conclusion, while the aspiration of free university education is understandable, a model of shared, income-linked contribution better balances individual benefit, public interest and long-term financial stability.",
+      "explanation": "The essay states a clear position, develops both sides with reasons and an example, offers a nuanced personal solution and concludes coherently. It uses varied complex structures and precise academic vocabulary within the 200–300 word range."
+    },
+    {
+      "id": "pte-essay-2",
+      "title": "Artificial Intelligence in the Classroom",
+      "prompt": "Artificial intelligence tools that can write essays and solve problems are now widely available to students. Some people think schools should ban them, while others believe they should be integrated into teaching. What is your opinion? Support your view with reasons and relevant examples.",
+      "keyPoints": [
+        "Clear opinion on banning versus integrating AI",
+        "Risks: plagiarism, loss of foundational skills, unequal access",
+        "Benefits: personalised support, preparation for the workplace, efficiency",
+        "Practical measures: redesigned assessment, teaching critical evaluation of AI output",
+        "Examples from classroom or workplace practice"
+      ],
+      "modelAnswer": "The arrival of artificial intelligence tools capable of drafting essays and solving mathematical problems has prompted many educators to call for outright bans. In my view, however, prohibition is neither practical nor desirable; schools should instead integrate these tools carefully while redesigning the way learning is assessed.\n\nThe concerns behind a ban are certainly legitimate. If pupils can generate a polished essay in seconds, they may never develop the ability to organise their own ideas or to persevere with difficult problems. There is also a risk of dishonesty, since work submitted for assessment may not reflect a student's genuine understanding, which undermines the credibility of qualifications.\n\nYet banning such technology is likely to fail. Students already have access to these tools on their phones at home, so restrictions would mainly penalise those who follow the rules. More importantly, the workplaces that today's pupils will enter increasingly expect employees to use artificial intelligence effectively. A teacher I know, for instance, asks her students to critique an AI-generated answer, identifying factual errors and weak reasoning, which develops exactly the analytical skills that critics fear will be lost.\n\nFor integration to work, assessment must change. Supervised writing in class, oral examinations and projects that require students to explain their process would make it far harder to pass off machine-generated work as one's own, while still allowing the technology to be used for feedback and practice.\n\nIn conclusion, rather than attempting to exclude a technology that is already part of everyday life, schools should teach students to use it critically and responsibly, ensuring that it supports rather than replaces genuine learning.",
+      "explanation": "A clear position is given and sustained, counter-arguments are acknowledged and rebutted, and a concrete example supports the main argument. Paragraphing, cohesion and lexical range meet the top band descriptors."
+    },
+    {
+      "id": "pte-essay-3",
+      "title": "The Four-day Working Week",
+      "prompt": "Several companies have experimented with a four-day working week without reducing employees' pay. Discuss the advantages and disadvantages of this arrangement for workers, employers and society.",
+      "keyPoints": [
+        "Advantages: wellbeing, reduced burnout, productivity, recruitment and retention, lower commuting",
+        "Disadvantages: unsuitable for some sectors, compressed workloads, customer coverage, costs",
+        "Consideration of all three stakeholders",
+        "Examples from trials or particular industries",
+        "Balanced conclusion with a view on applicability"
+      ],
+      "modelAnswer": "In recent years, a number of organisations have trialled a four-day working week while maintaining full salaries. Although this arrangement offers significant benefits for employees and, in many cases, for employers, it also presents challenges that make it unsuitable as a universal model.\n\nThe most obvious advantage is improved wellbeing. An additional day off allows employees to rest, care for family members and pursue interests, which reduces stress and the risk of burnout. Employers can benefit as well: several trials have reported that productivity remained stable or even rose, because staff eliminated unnecessary meetings and concentrated more effectively. Furthermore, a shorter week can be a powerful recruitment tool in competitive industries, and fewer commuting days reduce traffic congestion and emissions, which benefits society as a whole.\n\nOn the other hand, the model is far easier to adopt in some sectors than others. Hospitals, schools and public transport must operate continuously, so a shorter week for each employee would require additional staff, considerably increasing costs. Even in office settings, some workers find that squeezing five days of tasks into four leads to longer, more intense days, which may cancel out the intended benefits. Businesses that serve customers every weekday must also arrange rotating schedules, which can complicate communication.\n\nOverall, the evidence suggests that the four-day week can deliver genuine gains in wellbeing and efficiency, particularly in knowledge-based work where output is not tied to hours. However, its success depends on careful planning and the nature of the job, so it should be adopted selectively rather than imposed as a single solution for every workplace.",
+      "explanation": "The essay addresses both advantages and disadvantages for all three groups named in the prompt, uses examples from trials and sectors, and reaches a reasoned conclusion. Sentence structures are varied and cohesive devices are used naturally."
+    },
+    {
+      "id": "pte-essay-4",
+      "title": "Responsibility for Protecting the Environment",
+      "prompt": "Some people believe that environmental problems are too large for individuals to solve and that only governments and large corporations can make a real difference. To what extent do you agree or disagree? Support your opinion with reasons and examples.",
+      "keyPoints": [
+        "Clear extent of agreement",
+        "Scale argument: regulation, infrastructure, corporate emissions",
+        "Role of individuals: consumer pressure, voting, social norms, cumulative behaviour",
+        "Interdependence of individual and collective action",
+        "Specific examples (e.g. renewable energy policy, plastic bag charges)"
+      ],
+      "modelAnswer": "It is often argued that problems such as climate change and plastic pollution are so vast that individual efforts are insignificant compared with the actions of governments and corporations. I agree that large institutions hold the greatest power to bring about change, but I would argue that individual behaviour remains essential, because it shapes the decisions those institutions make.\n\nThere is no doubt that the scale of environmental damage requires collective action. A single household that recycles diligently cannot offset the emissions of a coal-fired power station, and only governments can fund renewable energy infrastructure, introduce carbon pricing or enforce limits on industrial pollution. Similarly, a handful of multinational companies are responsible for a substantial share of global emissions, so changes in their supply chains have an impact that no individual could match.\n\nHowever, institutions rarely act in isolation from public opinion. Politicians respond to voters, and businesses respond to consumers. The rapid growth of plant-based food ranges in supermarkets, for example, reflects shifting customer demand rather than corporate idealism. Moreover, individual choices create social norms: when people see their neighbours installing solar panels or cycling to work, such behaviour gradually becomes normal and is easier to support through policy.\n\nIndeed, the most successful environmental measures usually combine both levels. In my country, a small charge on plastic bags, introduced by the government, quickly changed shoppers' habits and cut bag use dramatically, which shows how policy and personal behaviour reinforce each other.\n\nIn conclusion, while governments and corporations undoubtedly have the greatest capacity to tackle environmental problems, individuals are not powerless, since their votes, purchases and habits drive the collective changes that are needed.",
+      "explanation": "The essay takes a nuanced 'partly agree' position, develops each side with relevant examples and draws them together with an illustration of interdependence. Language is precise, varied and error-free."
+    },
+    {
+      "id": "pte-essay-5",
+      "title": "Car-free City Centres",
+      "prompt": "A growing number of cities are banning private cars from their central areas. Do the advantages of this policy outweigh the disadvantages? Give reasons for your answer and include relevant examples.",
+      "keyPoints": [
+        "Clear judgement on whether advantages outweigh disadvantages",
+        "Advantages: air quality, safety, public space, local business footfall",
+        "Disadvantages: accessibility for disabled and elderly people, deliveries, displaced traffic, impact on some retailers",
+        "Mitigating measures: public transport, exemptions, phased introduction",
+        "Examples of cities or personal observation"
+      ],
+      "modelAnswer": "Across the world, from Oslo to Madrid, city authorities are removing private cars from their historic centres. While this policy undoubtedly creates difficulties for some groups, I believe its advantages clearly outweigh its drawbacks, provided that it is accompanied by reliable public transport.\n\nThe most significant benefit concerns public health. Vehicle exhaust is a major source of the fine particles and nitrogen dioxide linked to asthma and heart disease, and cities that have restricted traffic have recorded measurable improvements in air quality. Car-free streets are also considerably safer for pedestrians and cyclists, especially children. Furthermore, space previously devoted to parking can be transformed into squares, trees and outdoor seating, making city centres more attractive places to spend time. Contrary to early fears, many retailers in pedestrianised areas have reported higher footfall, since people on foot tend to linger and browse.\n\nNevertheless, the policy has genuine disadvantages. Elderly and disabled residents may find it harder to reach shops and medical appointments, and businesses that depend on deliveries can face higher costs. There is also a risk that traffic is simply displaced to surrounding neighbourhoods, worsening congestion there.\n\nThese problems, however, can largely be addressed through careful design. Exemptions for blue-badge holders, delivery windows in the early morning and frequent, affordable buses or trams ensure that the centre remains accessible to everyone. When I visited a pedestrianised town centre recently, small electric shuttles carried older visitors between car parks and shops, which illustrated how inclusion and environmental goals can be combined.\n\nIn conclusion, provided that authorities invest in alternatives and protect vulnerable groups, car-free city centres deliver substantial benefits to health, safety and urban life.",
+      "explanation": "The essay gives a clear verdict, weighs the advantages against the disadvantages, explains how the drawbacks can be mitigated and illustrates with examples. It shows full control of complex grammar and a wide vocabulary range."
+    },
+    {
+      "id": "pte-essay-6",
+      "title": "Taxing Unhealthy Food",
+      "prompt": "Some governments have introduced taxes on sugary drinks and unhealthy foods in order to reduce obesity. Do you think this is an effective way to improve public health? Support your opinion with reasons and examples from your own experience.",
+      "keyPoints": [
+        "Clear opinion on effectiveness",
+        "Evidence that price signals change behaviour and prompt reformulation",
+        "Criticisms: regressive impact on low-income households, personal freedom, substitution",
+        "Need for complementary measures such as education and access to healthy food",
+        "Examples (e.g. reformulated drinks, personal observation)"
+      ],
+      "modelAnswer": "Rising rates of obesity and diabetes have led a number of governments to impose taxes on sugary drinks and, in some cases, on other unhealthy foods. In my opinion, such taxes can be an effective public health tool, but only when they form part of a broader strategy rather than being used in isolation.\n\nThe main argument in favour of these taxes is that price influences behaviour. When sugary products become more expensive, consumers tend to buy fewer of them, particularly young people with limited budgets. Perhaps more importantly, taxes give manufacturers a strong incentive to change their recipes. After a levy on high-sugar soft drinks was introduced in Britain, many companies reduced the sugar content of their products to avoid the charge, which lowered consumption even among people who did not change their purchasing habits. Revenue raised can also be invested in school sports or nutrition programmes.\n\nCritics, however, raise valid objections. Because low-income households spend a larger share of their income on food, such taxes are regressive and can increase financial pressure on the poorest families. Some people also regard them as an unjustified intrusion into personal choice. Moreover, consumers may simply switch to other unhealthy products that are not taxed.\n\nFor these reasons, taxation works best alongside measures that make healthy options easier and cheaper. In my local area, for example, subsidised fruit for schoolchildren and clearer food labelling have encouraged families to change their diets far more than price rises alone.\n\nIn conclusion, taxes on unhealthy food and drink can meaningfully improve public health, particularly by prompting reformulation, but they must be combined with education and better access to nutritious food to be fair and fully effective.",
+      "explanation": "The essay presents a conditional opinion, supports it with a specific real-world mechanism (reformulation), addresses counter-arguments fairly and proposes complementary measures. Structure and linguistic range are of a full-marks standard."
+    },
+    {
+      "id": "pte-essay-7",
+      "title": "Social Media as a News Source",
+      "prompt": "An increasing number of people, especially young adults, now get most of their news from social media rather than from newspapers or television. Is this a positive or negative development? Support your answer with reasons and examples.",
+      "keyPoints": [
+        "Clear evaluation (positive, negative or mixed)",
+        "Positives: speed, diversity of voices, accessibility, citizen reporting",
+        "Negatives: misinformation, algorithmic filter bubbles, decline of funded journalism",
+        "Role of media literacy and platform responsibility",
+        "Relevant examples"
+      ],
+      "modelAnswer": "Over the past decade, social media platforms have overtaken newspapers and television as the main source of news for many young adults. Although this shift has made information more immediate and diverse, I consider it a largely negative development, because it weakens the reliability of the information on which democratic debate depends.\n\nAdmittedly, social media has some clear advantages. News spreads within minutes, and ordinary citizens can share footage of events that traditional outlets might overlook or be unable to reach. During natural disasters, for instance, posts from people on the ground have often provided the earliest and most detailed accounts. Platforms also give a voice to communities whose perspectives are under-represented in mainstream media.\n\nHowever, these benefits are outweighed by serious drawbacks. Content on social media is rarely checked by professional editors, so rumours and deliberately misleading stories can circulate as widely as accurate reporting, sometimes more so because they provoke strong emotions. In addition, recommendation algorithms tend to show users material that confirms their existing views, gradually narrowing their understanding of complex issues. A friend of mine, for example, realised that almost every political post in her feed came from a single perspective, even though she had never deliberately chosen it.\n\nFurthermore, as advertising revenue moves to technology companies, many local newspapers have closed, leaving fewer journalists to investigate public institutions.\n\nIn conclusion, while social media has democratised the sharing of information, its tendency to spread misinformation and reinforce existing beliefs makes it a poor substitute for professional journalism, so improving media literacy and supporting quality news organisations should be urgent priorities.",
+      "explanation": "The essay concedes the advantages before arguing persuasively that the disadvantages are greater, using a personal example and a wider structural point. The conclusion follows logically and offers a practical recommendation."
+    },
+    {
+      "id": "pte-essay-8",
+      "title": "Globalisation and Local Cultures",
+      "prompt": "Globalisation has made it easier for products, ideas and lifestyles to spread around the world. Some people believe this threatens local cultures and traditions, while others think it enriches them. Discuss both views and give your own opinion.",
+      "keyPoints": [
+        "Both views discussed and a clear personal opinion",
+        "Threat: homogenisation, dominance of global brands and English, loss of small businesses and languages",
+        "Enrichment: exchange, fusion, global audiences for local culture, tourism and diaspora",
+        "Conditions under which cultures thrive (agency, policy)",
+        "Specific examples"
+      ],
+      "modelAnswer": "The global circulation of goods, media and ideas has transformed daily life in almost every country. While some fear that this process is eroding local traditions, others argue that it allows cultures to grow richer through exchange. In my view, globalisation poses real risks, but cultures that adapt actively are more often strengthened than destroyed.\n\nThose who see globalisation as a threat point to the increasing uniformity of modern cities. The same coffee chains, clothing brands and films can be found from Lima to Seoul, and local shops and crafts often struggle to compete with multinational companies. The dominance of English in business and entertainment can also discourage young people from using minority languages, which may gradually disappear along with the traditions they express.\n\nOn the other hand, cultural exchange is not a recent phenomenon, and many traditions now regarded as authentic are themselves the result of earlier contact. Today, globalisation enables local culture to reach audiences that were previously unimaginable. South Korean television dramas and music, for example, have gained enormous international popularity, which has in turn increased pride in Korean language and cuisine at home. Similarly, diaspora communities keep their festivals alive while introducing them to new countries.\n\nThe decisive factor, I believe, is whether communities and governments actively support their heritage. Investment in local-language education, cultural festivals and independent producers allows traditions to evolve without being overwhelmed.\n\nIn conclusion, although globalisation can encourage uniformity, it also offers unprecedented opportunities for cultural exchange and recognition, and societies that value and promote their own traditions are well placed to benefit from these opportunities rather than lose their identity.",
+      "explanation": "Both views are developed with concrete examples, followed by a reasoned personal opinion and a condition that resolves the tension. The essay is cohesive and demonstrates a sophisticated range of vocabulary."
+    },
+    {
+      "id": "pte-essay-9",
+      "title": "Spending on Space Exploration",
+      "prompt": "Governments spend large sums of money on space exploration. Some people believe this money would be better spent on solving problems on Earth, such as poverty and climate change. Do you agree or disagree? Support your opinion with reasons and examples.",
+      "keyPoints": [
+        "Clear position on the prompt",
+        "Opportunity-cost argument: urgent needs, scale of budgets",
+        "Benefits of space research: satellites for climate monitoring and agriculture, technological spin-offs, inspiration and education",
+        "Proportion of spending relative to other budgets",
+        "Specific examples"
+      ],
+      "modelAnswer": "With millions of people still living in poverty and the effects of climate change intensifying, it is understandable that many question why governments invest heavily in space exploration. Nevertheless, I disagree with the view that this money would be better spent elsewhere, because space research makes a direct contribution to solving problems on Earth.\n\nIt must be acknowledged that the cost of space programmes is considerable. A single mission can cost billions, and such sums could fund hospitals, schools or clean water projects in developing countries. For a family struggling to afford food, the launch of a rocket may seem a remote and even insulting priority.\n\nHowever, this argument overlooks the practical value of space technology. Satellites are essential for monitoring deforestation, melting ice sheets and rising sea levels, providing the data on which climate policy depends. They also enable accurate weather forecasting, which helps farmers plan harvests and allows authorities to evacuate communities before hurricanes strike. Furthermore, research carried out for space missions has produced numerous everyday innovations, ranging from improved water filtration systems to medical imaging techniques.\n\nIt is also worth noting that space budgets are relatively small in proportion to overall government spending. In most countries that run space agencies, the amount devoted to space is a tiny fraction of what is spent on health, welfare or defence, so cancelling these programmes would make little difference to poverty while sacrificing valuable scientific capability.\n\nIn conclusion, although the needs of people on Earth must always come first, space exploration is not a distraction from those needs; rather, it provides tools and knowledge that help address them, and it therefore deserves continued public investment.",
+      "explanation": "The essay acknowledges the opposing view and then rebuts it with specific, relevant examples and a proportionality argument. It maintains a clear position throughout and uses a wide range of complex structures accurately."
+    },
+    {
+      "id": "pte-essay-10",
+      "title": "Mass Tourism",
+      "prompt": "International tourism has grown rapidly, and some popular destinations now receive millions of visitors every year. Discuss the advantages and disadvantages of mass tourism for local communities, and suggest how any problems could be reduced.",
+      "keyPoints": [
+        "Advantages: jobs, income, infrastructure, cultural preservation funding",
+        "Disadvantages: overcrowding, housing costs, environmental damage, seasonal low-paid work, cultural commodification",
+        "Practical solutions: tourist taxes, visitor caps, regulation of short-term rentals, spreading visitors across seasons and regions",
+        "Examples of destinations or personal experience",
+        "Conclusion that answers all parts of the prompt"
+      ],
+      "modelAnswer": "Cheaper flights and rising incomes have turned many beautiful cities and coastlines into destinations for millions of visitors each year. Mass tourism brings undeniable economic benefits to local communities, yet it can also damage the very places and ways of life that attract visitors, which is why careful management is essential.\n\nOn the positive side, tourism is a major source of employment and income. Hotels, restaurants, guides and craftspeople all depend on visitor spending, and in regions with few other industries, tourism may be the main alternative to emigration. Revenue from visitors can also fund the restoration of historic buildings and the protection of natural sites, while improved airports and roads benefit residents as well as tourists.\n\nHowever, the disadvantages can be severe. In some popular cities, large numbers of apartments have been converted into short-term holiday rentals, pushing up rents and forcing long-standing residents out of their neighbourhoods. Crowds of visitors can erode fragile environments such as coral reefs and mountain paths, and much tourism work is seasonal and poorly paid. When I visited a famous coastal town in summer, the narrow streets were so crowded that local people avoided the centre altogether.\n\nThese problems can be reduced through sensible regulation. Tourist taxes can help pay for infrastructure and conservation, while limits on short-term rentals protect housing for residents. Authorities can also cap visitor numbers at the most fragile sites and promote lesser-known regions and off-peak seasons, spreading the benefits more evenly.\n\nIn conclusion, mass tourism offers valuable economic opportunities, but without deliberate management it threatens local communities, so governments must ensure that growth is balanced with the wellbeing of residents and the environment.",
+      "explanation": "All three parts of the prompt (advantages, disadvantages, solutions) are addressed in dedicated paragraphs with relevant examples and a personal observation. The conclusion synthesises the argument, and language is accurate and varied."
+    }
+  ],
+  "sst": [
+    {
+      "id": "pte-sst-1",
+      "title": "Urban Heat Islands",
+      "script": [
+        {
+          "speaker": "Lecturer",
+          "text": "Okay, so today I want to talk about something you've almost certainly experienced without perhaps knowing the name for it, and that's the urban heat island. Now, if you measure air temperature in the centre of a large city on a summer evening and then drive, say, twenty kilometres out into the countryside, you'll often find the city is several degrees warmer. Why is that? Well, there are a few reasons. First, materials like asphalt and concrete absorb a great deal of the sun's energy during the day and then release it slowly at night, so cities don't cool down the way fields do. Second, there's much less vegetation, and plants actually cool the air by releasing water vapour. And third, we've got waste heat from air conditioners, vehicles and industry. So why does it matter? Because during heatwaves, those extra degrees at night can be dangerous, especially for elderly people, and heat-related deaths tend to be concentrated in the hottest, often poorest, neighbourhoods. The good news is that cities can respond. Planting street trees, creating green roofs and using lighter, reflective surfaces on roads and buildings have all been shown to bring temperatures down measurably.",
+          "audio": "pte/audio/950d850946e3a8140f9b32c397bde685.mp3"
+        }
+      ],
+      "cast": {
+        "Lecturer": "female"
+      },
+      "keyPoints": [
+        "Cities are noticeably warmer than surrounding countryside, especially at night (urban heat island)",
+        "Causes: heat-absorbing materials, lack of vegetation, waste heat",
+        "Consequences: health risks during heatwaves, concentrated in poorer areas",
+        "Solutions: trees, green roofs, reflective surfaces"
+      ],
+      "modelAnswer": "The lecturer explains the urban heat island effect, whereby cities are several degrees warmer than the countryside, particularly at night. This is caused by heat-absorbing asphalt and concrete, limited vegetation and waste heat from machines and vehicles. The effect endangers vulnerable people during heatwaves, especially in poorer areas, but trees, green roofs and reflective surfaces can reduce temperatures.",
+      "explanation": "The summary covers the definition, the three causes, the health consequence and the solutions in clear, well-linked sentences within 50–70 words."
+    },
+    {
+      "id": "pte-sst-2",
+      "title": "The Power of Defaults",
+      "script": [
+        {
+          "speaker": "Lecturer",
+          "text": "Right, let's move on to one of the most robust findings in behavioural economics, which is the power of defaults. A default is simply what happens if you don't make an active choice. Now, traditional economics would say defaults shouldn't matter much. If saving for retirement is in your interest, you'll sign up, whatever the form says. But the evidence tells a very different story. When companies switched their pension schemes from opt-in, where you have to tick a box to join, to opt-out, where you're enrolled automatically unless you leave, participation jumped dramatically, in some studies from below fifty per cent to around ninety. And we see the same pattern with organ donation. Countries with opt-out systems typically have much higher registration rates. So why do defaults have this effect? Partly it's inertia, we put off decisions, especially complicated ones. Partly people read the default as a recommendation, as if someone's saying, this is the sensible choice. Now, that raises an ethical question, doesn't it? Because whoever sets the default has real influence over behaviour. So most researchers argue that defaults should be designed in people's genuine interests, and that opting out must always remain easy and transparent.",
+          "audio": "pte/audio/2afb3dfbc09ddae5494ccef61a0b8ba4.mp3"
+        }
+      ],
+      "cast": {
+        "Lecturer": "male"
+      },
+      "keyPoints": [
+        "Defaults strongly influence behaviour, contrary to traditional economic assumptions",
+        "Evidence: automatic pension enrolment and opt-out organ donation raise participation sharply",
+        "Reasons: inertia and defaults being seen as recommendations",
+        "Ethical concern: defaults should serve people's interests and opting out must be easy"
+      ],
+      "modelAnswer": "The lecturer argues that, contrary to traditional economic theory, defaults strongly shape behaviour. Switching pension schemes to automatic enrolment and adopting opt-out organ donation both raise participation substantially. This happens because people delay decisions and treat defaults as recommendations. Since those who set defaults wield considerable influence, they should design them in people's interests and keep opting out simple.",
+      "explanation": "The model answer includes the main claim, both examples, the two explanations and the ethical conclusion, using the candidate's own wording within the word limit."
+    },
+    {
+      "id": "pte-sst-3",
+      "title": "The Durability of Roman Concrete",
+      "script": [
+        {
+          "speaker": "Lecturer",
+          "text": "So, here's a puzzle that's occupied materials scientists for quite a while. Modern concrete, the sort we use in bridges and car parks, often starts to crack and crumble within fifty or a hundred years. And yet there are Roman harbour walls, built two thousand years ago and battered by seawater ever since, that are still standing. How did they manage that? Well, part of the answer is the ingredients. Roman builders mixed lime with volcanic ash, and when seawater seeped into that mixture, it actually triggered chemical reactions that grew new minerals inside the cracks, so the structure became stronger over time rather than weaker. More recently, researchers noticed small white lumps of lime scattered through Roman concrete, which had long been dismissed as evidence of sloppy mixing. But it now seems those lumps were useful. When water gets into a crack, it dissolves some of the lime, which then recrystallises and seals the gap. In other words, a kind of self-healing. Now, I should be clear that we can't simply copy Roman methods, because their concrete sets slowly and isn't as strong under heavy loads. But engineers are exploring how these ideas might make modern concrete last longer and, importantly, reduce its large carbon footprint.",
+          "audio": "pte/audio/6563f877719751421b05625a7b72525c.mp3"
+        }
+      ],
+      "cast": {
+        "Lecturer": "female"
+      },
+      "keyPoints": [
+        "Roman marine concrete has lasted far longer than modern concrete",
+        "Volcanic ash reacting with seawater formed new minerals that strengthened it",
+        "Lime lumps enabled self-healing of cracks",
+        "Roman methods cannot be copied directly but may inspire more durable, lower-carbon modern concrete"
+      ],
+      "modelAnswer": "The lecture explains why Roman sea walls have survived for two millennia while modern concrete often fails within a century. Volcanic ash reacted with seawater to form strengthening minerals, and lime lumps allowed cracks to heal themselves. Although Roman concrete is too slow-setting and weak to copy directly, engineers hope its principles can make modern concrete more durable and less carbon-intensive.",
+      "explanation": "The summary identifies the puzzle, both explanations, the limitation and the application, faithfully reflecting the lecturer's hedging."
+    },
+    {
+      "id": "pte-sst-4",
+      "title": "Rethinking the Placebo Effect",
+      "script": [
+        {
+          "speaker": "Lecturer",
+          "text": "Now, most of you will have heard of the placebo effect, where patients feel better after receiving a treatment that has no active ingredient, like a sugar pill. Traditionally, in medical research, the placebo has been seen as a kind of nuisance, something you need to subtract from your results to work out whether a drug really works. But I'd like to suggest that's a rather narrow way of looking at it. Because what the research shows is that placebo responses are real, measurable changes, particularly for symptoms like pain, nausea and fatigue. Brain imaging studies, for example, have found that when people expect pain relief, the brain releases its own natural painkillers. And interestingly, the context matters enormously. Larger pills, more expensive-looking packaging, even an injection rather than a tablet, can all produce stronger effects. Perhaps most surprising of all, some studies have found that placebos work even when patients are told openly that they're taking a placebo. So what does this mean for doctors? Well, I'm not suggesting we hand out sugar pills. Deception raises obvious ethical problems. But it does suggest that the way care is delivered, a doctor's warmth, the time they spend explaining a treatment, can genuinely influence how well patients recover.",
+          "audio": "pte/audio/665965e3e550c167d9779167f422ca19.mp3"
+        }
+      ],
+      "cast": {
+        "Lecturer": "male"
+      },
+      "keyPoints": [
+        "The placebo effect is traditionally treated as a nuisance in research but produces real physiological changes",
+        "Expectation triggers measurable brain responses such as natural pain relief; context strengthens effects",
+        "Open-label placebos can work even without deception",
+        "Implication: the manner of care delivery affects recovery, without resorting to deception"
+      ],
+      "modelAnswer": "The lecturer argues that the placebo effect, usually treated as a research nuisance, involves genuine physiological changes, such as the brain releasing natural painkillers when relief is expected. Its strength depends on context, and placebos can work even when patients know about them. Rather than prescribing fake pills, doctors should recognise that warmth and clear explanation can improve recovery.",
+      "explanation": "The model answer captures the lecturer's central reframing, the supporting evidence, the open-label finding and the practical conclusion in 59 words."
+    },
+    {
+      "id": "pte-sst-5",
+      "title": "The Birth of a Sign Language",
+      "script": [
+        {
+          "speaker": "Lecturer",
+          "text": "Okay, so linguists rarely get the chance to watch a language being born. Most languages have histories stretching back thousands of years. But in the late nineteen seventies and eighties, something remarkable happened in Nicaragua. New schools for deaf children were opened, and for the first time hundreds of deaf children, who had previously lived quite isolated lives at home, were brought together. Now, the teachers focused on lip-reading and spoken Spanish, which, frankly, wasn't very successful. But in the playground and on the buses, the children started communicating with each other using gestures, and over just a few years these gestures developed into a full sign language. What's really fascinating is what happened next. Each new group of younger children who arrived picked up the signing system from the older ones, but they didn't just copy it. They made it more systematic, adding grammatical features, for instance consistent ways of marking who did what to whom, that the first generation hadn't used. So why does this matter? Because it suggests that children aren't only learners of language, they're actually builders of it. And it supports the idea that the human brain is predisposed to create grammatical structure, even when no adult provides a model.",
+          "audio": "pte/audio/09e1bf78645c55a3bcb78a620e902e0e.mp3"
+        }
+      ],
+      "cast": {
+        "Lecturer": "female"
+      },
+      "keyPoints": [
+        "In Nicaragua, deaf children brought together in new schools spontaneously created a sign language",
+        "This happened despite teaching that focused on lip-reading and spoken Spanish",
+        "Each younger generation made the language more systematic and grammatical",
+        "This suggests children build language and the brain is predisposed to create grammar"
+      ],
+      "modelAnswer": "The lecture describes how deaf children brought together in Nicaraguan schools created a new sign language from shared gestures, despite being taught to lip-read Spanish. Successive groups of younger children made it increasingly systematic by adding grammatical features. The lecturer concludes that children actively build languages and that the human brain seems naturally inclined to create grammatical structure.",
+      "explanation": "The summary covers the context, the emergence of the language, the generational refinement and the theoretical significance in 58 words."
+    },
+    {
+      "id": "pte-sst-6",
+      "title": "The Hidden Water Cost of Data Centres",
+      "script": [
+        {
+          "speaker": "Lecturer",
+          "text": "Right, when we talk about the environmental impact of digital technology, the discussion usually focuses on electricity and carbon emissions. And that's important, of course. But there's another resource that gets far less attention, and that's water. So, data centres, the huge buildings full of servers that store our photos and run our searches, generate an enormous amount of heat. And one of the cheapest ways to keep them cool is evaporative cooling, which essentially means evaporating water to carry the heat away. A single large facility can use millions of litres a day, which is comparable to a small town. Now, why is this a problem? Well, many data centres have been built in places like the American Southwest, partly because land and energy are cheap there, but those are exactly the regions already facing serious drought. And the growth of artificial intelligence, which demands far more computing power, is likely to increase water use considerably. So what can be done? Some companies are experimenting with air cooling in colder climates, or with recycled wastewater instead of drinking water. Others are cooling chips directly with liquid in closed loops, where the water is reused. But really, the key point is that water needs to be part of the conversation when we plan where these facilities go.",
+          "audio": "pte/audio/0b5ad8efe5371da866a6498203ba2b3c.mp3"
+        }
+      ],
+      "cast": {
+        "Lecturer": "male"
+      },
+      "keyPoints": [
+        "Discussion of digital technology's environmental impact neglects water use",
+        "Data centres use large volumes of water for evaporative cooling",
+        "Many are located in drought-prone regions, and AI growth will increase demand",
+        "Solutions include air cooling, recycled water and closed-loop liquid cooling; water must inform siting decisions"
+      ],
+      "modelAnswer": "The lecturer highlights the often overlooked water consumption of data centres, which use evaporative cooling and can consume as much water as a small town. Many are located in drought-affected regions, and the expansion of artificial intelligence will increase demand. Alternatives include air cooling, recycled wastewater and closed-loop systems, but water should be considered when deciding where facilities are built.",
+      "explanation": "The model answer covers the main argument, the cause, the aggravating factors and the solutions, ending with the lecturer's key point."
+    }
+  ]
+}
