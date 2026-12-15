@@ -14,7 +14,7 @@
           {
             "speaker": "Lecturer",
             "text": "Okay, so let's move on to what's sometimes called the 'wood wide web', the idea that trees in a forest are connected underground by fungal networks. Now, the basic biology isn't controversial. Mycorrhizal fungi colonise plant roots, and the arrangement is, broadly speaking, a trade. The fungus extends the reach of the root system, so the plant gets better access to water and to nutrients like phosphorus, and in return the plant hands over sugars it's produced through photosynthesis. Roughly, and the estimates vary a lot, somewhere around a fifth of a plant's carbon may end up going to its fungal partners. What's become contentious, and this is where you need to be a bit careful with the popular books, is the claim that these networks let so-called mother trees deliberately nurture their seedlings, or, you know, warn their neighbours about insect attack. A review published a few years ago went back through the field studies and found that, actually, the evidence was a lot thinner than the headlines suggested. Many of the experiments couldn't rule out that carbon, or chemical signals, had simply moved through the soil itself rather than along the fungal threads. And very few of the studies had been replicated, sorry, independently replicated, by other teams. So the more defensible position, I'd say, is this: shared networks clearly exist in some forests, and resources can move through them, but whether that transfer is large enough to matter for seedling survival, let alone whether it's in any sense cooperative, is still an open question. Which, if you think about it, is exactly the kind of thing good science should be prepared to say out loud.",
-            "audio": "pte/audio/e9bf625afa5f4061ec34dbacf1c81cf5.mp3"
+            "audio": "pte/audio/5296ce78f8027c5ab9e1a418b840195f.mp3"
           }
         ],
         "prompt": "According to the lecturer, which of the following statements are accurate? Select all that apply.",
@@ -45,7 +45,7 @@
           {
             "speaker": "Presenter",
             "text": "With me in the studio is an astronomer who spends his nights, well, mostly his days actually, analysing data on planets around other stars. So, how do you find a planet you can't actually see?",
-            "audio": "pte/audio/1350142acb17a30b5e245280625be598.mp3"
+            "audio": "pte/audio/643b79beb19bbb2e31254cee9bbef6c0.mp3"
           },
           {
             "speaker": "Astronomer",
@@ -55,7 +55,7 @@
           {
             "speaker": "Presenter",
             "text": "And from that dip you can work out what, exactly?",
-            "audio": "pte/audio/d0c143cbee06bf604fed0ed1d9c2bbbb.mp3"
+            "audio": "pte/audio/e218dba98c4e5ce4e2c5c1c1d4a79061.mp3"
           },
           {
             "speaker": "Astronomer",
@@ -114,7 +114,7 @@
           {
             "speaker": "Lecturer",
             "text": "Right, coral bleaching. The first thing to understand is that a coral isn't really a single organism in the way we normally think of one. It lives in partnership with microscopic algae that sit inside its tissues and supply most of its energy through photosynthesis. When the water gets too warm, and it only takes about one degree above the usual summer maximum, held for a few weeks, that partnership breaks down. The coral expels the algae, and because they're what give it its colour, the white skeleton shows through. Now, bleached coral isn't dead. If temperatures drop quickly enough, it can recover. The problem is that marine heatwaves are now so frequent that reefs have less and less time to recuperate between them.",
-            "audio": "pte/audio/543f9fed207543a017eaaed4316b270c.mp3"
+            "audio": "pte/audio/fcefe249a353da9d5fe6ef403cc36ba4.mp3"
           }
         ],
         "transcript": "Right, coral bleaching. The first thing to understand is that a coral isn't really a single organism in the way we normally think of one. It lives in partnership with {1} algae that sit inside its {2} and supply most of its energy through photosynthesis. When the water gets too warm, and it only takes about one degree above the usual summer {3}, held for a few weeks, that partnership breaks down. The coral {4} the algae, and because they're what give it its colour, the white {5} shows through. Now, bleached coral isn't dead. If temperatures drop quickly enough, it can recover. The problem is that marine heatwaves are now so frequent that reefs have less and less time to {6} between them.",
@@ -160,7 +160,7 @@
           {
             "speaker": "Lecturer",
             "text": "Now, we've known since the nineteen-sixties that migratory birds can sense the Earth's magnetic field. The puzzle has always been how. For a long time the leading idea was that tiny particles of iron, of magnetite, in the upper beak acted rather like a compass needle. But when researchers looked more closely, a lot of those iron-rich cells turned out to be immune cells, so, white blood cells essentially, with nothing to do with navigation at all. The explanation that's gained ground since then is, frankly, a good deal stranger. It involves a protein in the eye called cryptochrome. When light strikes it, it produces pairs of molecules whose behaviour is influenced by the direction of the magnetic field. So, in principle, a bird might quite literally see the field, as a kind of pattern laid over its normal vision. And, intriguingly, robins lose their sense of direction when they're exposed to very weak radio noise, which is exactly what this quantum mechanism would predict.",
-            "audio": "pte/audio/927098f656fc8b33121152055852acb4.mp3"
+            "audio": "pte/audio/d4b9c8e5674cf51208ca998a36525d00.mp3"
           }
         ],
         "options": [
@@ -188,7 +188,7 @@
           {
             "speaker": "Glaciologist",
             "text": "As a glacier melts back, the meltwater often pools behind a ridge of loose rock and debris that the ice itself pushed up long ago. These lakes have grown in number quite dramatically in the Himalaya and the Andes, and on a sunny day they look lovely. The problem is the dam. It isn't solid bedrock; it's essentially a heap of rubble. If an avalanche or a landslide drops into the lake, you can get a wave that overtops the ridge, the ridge erodes, and the whole lake can empty in a matter of hours. Communities downstream may have very little warning. So, actually, the number of lakes isn't the main thing we track. It's how stable each dam is, and how many people live in the valley below it.",
-            "audio": "pte/audio/df493b2bcf1cf850e0860d7dbc4b08aa.mp3"
+            "audio": "pte/audio/15ad55cfbf1ae5e8760d9d68c9d8701d.mp3"
           }
         ],
         "prompt": "What is the glaciologist's main point about glacial lakes?",
@@ -234,7 +234,7 @@
           {
             "speaker": "Lecturer",
             "text": "Cane toads were brought to Queensland in the nineteen-thirties to control beetles that were damaging the sugar cane. They didn't control the beetles, but they certainly spread, and they're now moving west across northern Australia at something like fifty kilometres a year. What's fascinating is that the toads at the invasion front are physically different from the ones further back. They have longer legs, they travel further each night, and they're more likely to move in straight lines. And that makes sense if you think about it, because the fastest individuals keep ending up together at the front, where they breed with each other. In other words, the invasion isn't simply spreading; it's steadily speeding itself up.",
-            "audio": "pte/audio/e5157464f04d835a7c6f1199c652be2d.mp3"
+            "audio": "pte/audio/9ec193f71af3a1580a1f81bf1b353017.mp3"
           }
         ],
         "missing": "speeding itself up",
@@ -275,7 +275,7 @@
           {
             "speaker": "Lecturer",
             "text": "Crops such as maize and sugar cane use a modified form of photosynthesis that concentrates carbon dioxide inside the leaf. This allows them to grow efficiently in hot, bright conditions where wheat and rice tend to struggle. Researchers are now attempting to engineer rice to use the same pathway, which could raise yields substantially. However, the project requires changes to leaf anatomy as well as to enzymes, and progress has been slower than originally hoped.",
-            "audio": "pte/audio/ef053f93aa72f7d0b788921cd986295d.mp3"
+            "audio": "pte/audio/6a44802d146588235c3af41ac4cc062d.mp3"
           }
         ],
         "shown": "Crops such as maize and sugar cane use a simplified form of photosynthesis that conserves carbon dioxide inside the leaf. This allows them to grow efficiently in hot, humid conditions where wheat and rice tend to struggle. Researchers are now planning to engineer rice to use the same pathway, which could raise yields slightly. However, the project requires changes to leaf anatomy as well as to enzymes, and progress has been steadier than originally hoped.",
@@ -307,7 +307,7 @@
           {
             "speaker": "Speaker",
             "text": "The telescope's observations confirmed that the comet's tail had split in two.",
-            "audio": "pte/audio/71bca3bd559c9cfc403d0bbc5c0f93c4.mp3"
+            "audio": "pte/audio/1c3b4157d0089a00dac95950388f39fa.mp3"
           }
         ],
         "sentence": "The telescope's observations confirmed that the comet's tail had split in two.",
@@ -346,7 +346,7 @@
           {
             "speaker": "Lecturer",
             "text": "Right, so today I want to pick up where we left off last week, with minimum wages. Now, the textbook story, and you'll all have seen the diagram, is very simple. You set a price floor above the market wage, employers demand less labour, and some people lose their jobs. Full stop. And for a long time that was more or less the consensus. What changed things, really, was a set of studies in the early nineties that compared neighbouring areas, places either side of a state border, essentially, where one side raised its minimum wage and the other didn't. And the striking thing was that employment in, say, fast-food restaurants didn't fall on the side that raised it. In some cases it actually rose slightly. So how do you explain that? The most persuasive answer, I think, is monopsony. If there are only a handful of employers in a local labour market, they have the power to set wages below what workers would earn in a competitive market. And in that situation a modest minimum wage can, if you think about it, pull wages up towards the competitive level without reducing employment at all. But, and this is the part people tend to skip over, that argument only holds up to a point. Push the minimum too high, well beyond what local productivity can support, and the textbook prediction comes straight back into play. So the honest conclusion isn't that minimum wages never cost jobs. It's that the effect depends on how concentrated employers are, and on where the floor is set relative to local wages.",
-            "audio": "pte/audio/f274c254a2b68ca58fae406d1fc38ab0.mp3"
+            "audio": "pte/audio/1fff92d6a48b080c86f338be90feba32.mp3"
           }
         ],
         "prompt": "According to the lecturer, which of the following statements are true?",
@@ -382,7 +382,7 @@
           {
             "speaker": "Researcher",
             "text": "Well, it goes back to the early seventies. A sociologist interviewed people who'd recently changed jobs and found that, surprisingly, most of them hadn't heard about the new job from close friends or family. They'd heard about it from acquaintances: people they saw now and then, an old colleague, a friend of a friend. And the reasoning was that your close friends tend to know the same things you already know. Acquaintances move in different circles, so they carry information you wouldn't otherwise get.",
-            "audio": "pte/audio/202c2f8a3a1cdf3bda45a5918abe8cc5.mp3"
+            "audio": "pte/audio/b84125bd766983fc7208deb15f40016c.mp3"
           },
           {
             "speaker": "Presenter",
@@ -392,7 +392,7 @@
           {
             "speaker": "Researcher",
             "text": "Mostly, yes, but with an important refinement. A few years ago there was a very large study, using data from a professional networking site, millions of users. And what it showed was that it isn't simply a case of the weaker the tie, the better. The most useful contacts were moderately weak ones. Extremely weak ties, people you've basically never interacted with, were actually less helpful, probably because there's no trust there. Nobody's willing to vouch for you. So it's more of an inverted U than a straight line.",
-            "audio": "pte/audio/d43a4e3c0bca1e808798497342aba5a0.mp3"
+            "audio": "pte/audio/e2b7dfff8701ca4ba184a8c2d7924d6f.mp3"
           },
           {
             "speaker": "Presenter",
@@ -402,7 +402,7 @@
           {
             "speaker": "Researcher",
             "text": "It does, actually. The benefit of weak ties was strongest in, um, digital and more technology-intensive industries, and much smaller in sectors where hiring tends to be more local and more formal.",
-            "audio": "pte/audio/6b10baeaab3851cf1c94a1d02188afb0.mp3"
+            "audio": "pte/audio/738087048cad2b9bb43c94ae290104ef.mp3"
           }
         ],
         "prompt": "Which of the following points does the researcher make?",
@@ -455,7 +455,7 @@
           {
             "speaker": "Lecturer",
             "text": "So, it's tempting to assume that the printing press created mass literacy more or less overnight. It didn't. For at least a century after Gutenberg, most printed material was in Latin and aimed at a fairly small clerical and scholarly readership. What really drove literacy, at least in parts of northern Europe, was the Reformation, with its insistence that ordinary believers should read scripture for themselves. Historians have used some quite ingenious evidence here, for instance the proportion of people who could sign their names in marriage registers. It's an imperfect measure, admittedly, because reading was often taught before writing, but it does allow comparisons across parishes and over time.",
-            "audio": "pte/audio/741af4bb9a745fdf1153bb8656944ac7.mp3"
+            "audio": "pte/audio/d9f7f7bb829ba6e69496da5f0104703a.mp3"
           }
         ],
         "explanation": "The missing words are clerical, insistence, ingenious, registers and parishes. Note the -ence ending of insistence, ingenious (clever) rather than ingenuous, and the plurals registers and parishes, which are easy to mishear as singular.",
@@ -500,7 +500,7 @@
           {
             "speaker": "Lecturer",
             "text": "So, Jane Jacobs's famous phrase was eyes on the street. Her argument, back in the sixties, was that streets feel safe not because of police or fences, but because there are always people around, shopkeepers, residents at their windows, people passing through, who are informally keeping watch. For decades that was really more of an intuition than a finding. More recently, though, researchers have been able to test it, using mobile phone data and crime records at the level of individual street segments. And the results are, well, partly supportive. Streets with a mix of uses that keep them active throughout the day, not just at rush hour, do tend to have less street crime. But sheer numbers of people aren't enough. Some of the busiest places, major transport hubs for example, have high crime rates, because the crowds are mostly strangers passing through rather than people with any stake in the place.",
-            "audio": "pte/audio/a14503a29d26f4013a88c0f5207ddb92.mp3"
+            "audio": "pte/audio/60d392d7dd729b18a14dd444d24dafec.mp3"
           }
         ],
         "options": [
@@ -523,7 +523,7 @@
           {
             "speaker": "Student",
             "text": "So the reading suggested that holding children back a year doesn't really help them. But surely, if a child hasn't mastered the material, repeating it makes sense?",
-            "audio": "pte/audio/d21212c4636aba8580c181161aac84de.mp3"
+            "audio": "pte/audio/4f82bc8c1dd7ab5a8d6220154d219211.mp3"
           },
           {
             "speaker": "Tutor",
@@ -574,7 +574,7 @@
           {
             "speaker": "Lecturer",
             "text": "For a long time the standard view of shared resources, fisheries, grazing land, forests, was that they were more or less doomed. Each user has an incentive to take a little bit more, and so the resource gets overused until it collapses. The only solutions, supposedly, were to privatise it or to hand control to the state. What Elinor Ostrom did was go out and actually look at real communities, from Swiss alpine pastures to irrigation systems in Nepal, that had managed shared resources successfully for centuries. And what they had in common were locally agreed rules, ways of monitoring one another, and penalties that increased for repeat offenders. In other words, the tragedy of the commons isn't inevitable. Neither the market nor the state is required, because communities can avoid it by governing themselves.",
-            "audio": "pte/audio/e0d2cd91679a69dd8a695b4c531d4776.mp3"
+            "audio": "pte/audio/435f6e15b133137b5bc9d8016143403a.mp3"
           }
         ],
         "missing": "by governing themselves",
@@ -615,7 +615,7 @@
           {
             "speaker": "Lecturer",
             "text": "After the Black Death swept through Europe in the mid-fourteenth century, roughly a third of the population had died. With far fewer labourers available, surviving workers could demand higher wages, and many landlords found it increasingly difficult to keep tenants tied to their estates. Governments responded with laws capping wages, but these proved almost impossible to enforce.",
-            "audio": "pte/audio/100bf8da1a83a7a3b3417c49057c926a.mp3"
+            "audio": "pte/audio/391c94bbe07855f852455b8f0723b3d5.mp3"
           }
         ],
         "shown": "After the Black Death spread through Europe in the mid-fourteenth century, roughly a quarter of the population had died. With far fewer labourers available, surviving workers could command higher wages, and many landlords found it increasingly difficult to keep servants tied to their estates. Governments responded with laws capping wages, but these proved almost impossible to endorse.",
@@ -647,7 +647,7 @@
           {
             "speaker": "Lecturer",
             "text": "The university's admissions criteria have changed considerably over the past two decades.",
-            "audio": "pte/audio/bca8d09aa2c188d3ff4d560b93eec424.mp3"
+            "audio": "pte/audio/0259f3c604d760a205da6407abf39b35.mp3"
           }
         ],
         "sentence": "The university's admissions criteria have changed considerably over the past two decades.",
@@ -686,7 +686,7 @@
           {
             "speaker": "Lecturer",
             "text": "Right, so today I want to pick up on something that, frankly, unsettles a lot of people when they first hear about it, and that's what we call open-label placebo. Now, the traditional assumption, and you'll find it in pretty much every textbook, is that a placebo only works if the patient is deceived, if they genuinely believe they're taking an active drug. But over the last fifteen years or so, a series of trials has challenged that. Patients with, say, irritable bowel syndrome or chronic lower back pain were handed pills and told, quite openly, these contain no active ingredient. And a surprising proportion of them still reported meaningful relief. Not cured, I should stress, but relief. So what's going on? Well, one explanation is conditioning: the body has learned, over a lifetime, to associate the ritual of taking a tablet with feeling better. Another is expectation, though it's a subtler kind. Patients weren't expecting a drug effect; they'd been told that the placebo response itself might help. Now, what's interesting here is that the benefits showed up mainly in self-reported symptoms, things like pain and fatigue, rather than in objective measures. Tumours don't shrink. Blood tests don't change. And that matters, because it tells us where open-label placebo might, ethically, have a role: as a complement to treatment for conditions where the experience of symptoms is the main burden, not as a replacement for, er, for medicine that actually acts on the underlying disease.",
-            "audio": "pte/audio/f494fe0c1e2be001d48d404a1e8a79ec.mp3"
+            "audio": "pte/audio/f62e81fde11607c2a82e30768a597d20.mp3"
           }
         ],
         "prompt": "According to the lecturer, which of the following are true of open-label placebo trials?",
@@ -722,7 +722,7 @@
           {
             "speaker": "Architect",
             "text": "Well, partly it's the carbon argument, which people are only really starting to grasp now. When you demolish a building and put up a new one, a huge share of its lifetime emissions are spent before anyone even moves in: in the concrete, the steel, the transport. We call that embodied carbon. Keeping the structure means you keep most of that, um, that investment. But honestly, if you'd asked me twenty years ago, I'd have given you a completely different answer. I'd have said it was about character. The brickwork, the big windows, the sense of history.",
-            "audio": "pte/audio/8be7fc767459bc5f8e869485c91b57d0.mp3"
+            "audio": "pte/audio/0ced78822df37faf668c5d14ef4c516a.mp3"
           },
           {
             "speaker": "Interviewer",
@@ -732,7 +732,7 @@
           {
             "speaker": "Architect",
             "text": "It's still part of it, but I think it can be a trap, actually. Some developers keep the façade, gut everything behind it, and call it heritage. That's not reuse, that's scenery. The real difficulty is that these buildings weren't designed for people. A warehouse floor is very deep, so daylight never reaches the middle, and the floors were built for heavy loads but not for, you know, modern fire regulations or insulation standards. So most of the design work is invisible: cutting light wells through the centre, upgrading the envelope without destroying whatever made the building worth saving.",
-            "audio": "pte/audio/68a02fa496cee4c07c2e11508f5aedb1.mp3"
+            "audio": "pte/audio/d10edcb750bb08431528176e13f8248d.mp3"
           },
           {
             "speaker": "Interviewer",
@@ -742,7 +742,7 @@
           {
             "speaker": "Architect",
             "text": "Not always. People assume it is. Sometimes the surveys turn up problems that make it more expensive than starting again. The case for it is really environmental, not financial.",
-            "audio": "pte/audio/275c76a1b9254d7d07d0456068156629.mp3"
+            "audio": "pte/audio/8380c168eb209b1b8c4c31e36f017be5.mp3"
           }
         ],
         "prompt": "Which of the following points does the architect make?",
@@ -796,7 +796,7 @@
           {
             "speaker": "Lecturer",
             "text": "Now, the phrase filter bubble gets used a lot, but the empirical evidence is, if anything, rather mixed. Several large studies have found that people who get their news through social platforms actually encounter a more diverse range of sources than people who rely on a single newspaper. So the problem may not be exposure as such. What seems to matter more is engagement. People do see opposing views, but they scroll straight past them, or they share them only to mock them. In other words, the algorithm isn't necessarily hiding information from you. It's rewarding whatever content provokes the strongest reaction, and that tends to reinforce what people believed to begin with.",
-            "audio": "pte/audio/81ce20eb61c6eeb180e2e1281775fe0c.mp3"
+            "audio": "pte/audio/d1daaf7f8852fe7fa211bff0c8111edb.mp3"
           }
         ],
         "transcript": "Now, the phrase filter bubble gets used a lot, but the {1} evidence is, if anything, rather mixed. Several large studies have found that people who get their news through social platforms actually encounter a more {2} range of sources than people who rely on a single newspaper. So the problem may not be exposure as such. What seems to matter more is {3}. People do see opposing views, but they scroll straight past them, or they share them only to mock them. In other words, the algorithm isn't {4} hiding information from you. It's rewarding whatever content provokes the strongest reaction, and that tends to {5} what people believed to begin with.",
@@ -842,7 +842,7 @@
           {
             "speaker": "Presenter",
             "text": "The four-day week trials have had a lot of coverage. What do the results actually show?",
-            "audio": "pte/audio/950f07b174c13495ee4810e9da1ec046.mp3"
+            "audio": "pte/audio/8e9e6f8cddeade4210115cbd6d8b9820.mp3"
           },
           {
             "speaker": "Economist",
@@ -898,7 +898,7 @@
           {
             "speaker": "Lecturer",
             "text": "Hmm, I'd put it rather more modestly. The idea is that you mix dormant bacteria into the concrete along with a food source. When a crack lets water in, the bacteria become active and produce limestone, which seals the gap. And it does work, but only on fine cracks, under about a millimetre. Now, that still matters a great deal, because it's those tiny cracks that let water reach the steel reinforcement and start corrosion. So the real value isn't replacing repairs. It's delaying the point at which major repairs become necessary.",
-            "audio": "pte/audio/1adf853ef46803f356dbe282fecb27d9.mp3"
+            "audio": "pte/audio/f20e4e8549d419023ae8bf05c57d1403.mp3"
           }
         ],
         "prompt": "According to the lecturer, what is the main benefit of self-healing concrete?",
@@ -921,7 +921,7 @@
           {
             "speaker": "Lecturer",
             "text": "There's a widespread belief in business that the first company into a new market enjoys a decisive advantage. And it's easy to see why. Think of the brands that became the everyday name for the product itself. But when researchers looked systematically at whole markets, including the firms that entered first and then quietly disappeared, the picture changed. Many pioneers failed precisely because they had to educate customers, build supply chains from scratch, and make expensive mistakes that later entrants could simply observe and avoid. The companies that ended up dominating were frequently the second or third to arrive, which suggests that the real advantage often belongs to the fast follower.",
-            "audio": "pte/audio/0b90e41b6c828b32cda4fcceda16311a.mp3"
+            "audio": "pte/audio/e12d2386707f5f1e2ce27e4260d3cf58.mp3"
           }
         ],
         "missing": "the fast follower",
@@ -962,7 +962,7 @@
           {
             "speaker": "Speaker",
             "text": "Telemedicine was once seen as a convenience for busy city professionals, but its greatest impact has arguably been in remote communities. Patients who previously travelled several hours to see a specialist can now consult one from a local clinic. However, video appointments have limits. A doctor cannot examine a patient physically, and poor internet connections in rural areas can make the experience frustrating for everyone involved.",
-            "audio": "pte/audio/2b3c3da46f0ba1831a5910a5b0632613.mp3"
+            "audio": "pte/audio/17db9a4790eeb71dcde9b208d7707c3e.mp3"
           }
         ],
         "shown": "Telemedicine was once seen as a luxury for busy city professionals, but its earliest impact has arguably been in coastal communities. Patients who previously travelled several hours to see a surgeon can now consult one from a local clinic. However, video appointments have limits. A doctor cannot examine a patient thoroughly, and poor internet connections in rural areas can make the experience exhausting for everyone involved.",
@@ -994,7 +994,7 @@
           {
             "speaker": "Speaker",
             "text": "Quantum computers remain highly sensitive to fluctuations in temperature and electromagnetic interference.",
-            "audio": "pte/audio/8f53ca5b91bbd2e5419c4e299f5b95fc.mp3"
+            "audio": "pte/audio/5a52b09eebb4417317de751e83df625f.mp3"
           }
         ],
         "sentence": "Quantum computers remain highly sensitive to fluctuations in temperature and electromagnetic interference.",

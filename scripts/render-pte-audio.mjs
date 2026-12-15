@@ -19,9 +19,9 @@ const SETTINGS = { stability: 0.5, similarity_boost: 0.85, style: 0.1, use_speak
 const DRY = process.argv.includes("--dry");
 const KEY = process.env.ELEVENLABS_API_KEY;
 // Charlie = premade Australian male. Female: no Australian voice on this key yet → British
-// Lily + Alice until PTE_FEMALE is given (Voice Library ids).
+// Female = Emily + Anne (Australian, Voice Library ids, usable by id via the API).
 const MALE = (process.env.PTE_MALE || "IKne3meq5aSn9XLyUdCD").split(",").filter(Boolean);
-const FEMALE = (process.env.PTE_FEMALE || "pFZP5JQG7iQjIQuC4Bku,Xb7hH8MSUJpSbSDYk0k2").split(",").filter(Boolean);
+const FEMALE = (process.env.PTE_FEMALE || "zMK1eWY5DTw3Jjb8efU8,ZkDZ5VCyH0GGbxO7o4aO").split(",").filter(Boolean);
 if (!existsSync(AUDIO_DIR)) mkdirSync(AUDIO_DIR, { recursive: true });
 const sha = (v, text) => createHash("sha256").update(`${v}|${MODEL}|${text}`).digest("hex").slice(0, 32);
 
